@@ -1,0 +1,465 @@
+time,phase,count_N,count_S,count_E,count_W,phase_elapsed,state,table_hit,entry_id,action,source,rationale
+0.1,NS_GREEN,0,0,0,0,0.0,NS|MIN|EMPTY|EMPTY|EMPTY|EMPTY,True,1,KEEP,table row #1,Minimum green not reached: hold phase
+1.1,NS_GREEN,0,0,1,0,1.0,NS|MIN|EMPTY|EMPTY|LOW|EMPTY,True,5,KEEP,table row #5,Minimum green not reached: hold phase
+2.1,NS_GREEN,0,0,1,0,2.0,NS|MIN|EMPTY|EMPTY|LOW|EMPTY,True,5,KEEP,table row #5,Minimum green not reached: hold phase
+3.1,NS_GREEN,1,0,1,0,3.0,NS|MIN|LOW|EMPTY|LOW|EMPTY,True,69,KEEP,table row #69,Minimum green not reached: hold phase
+4.1,NS_GREEN,1,0,1,0,4.0,NS|MIN|LOW|EMPTY|LOW|EMPTY,True,69,KEEP,table row #69,Minimum green not reached: hold phase
+5.1,NS_GREEN,4,1,1,0,5.0,NS|MIN|MEDIUM|LOW|LOW|EMPTY,True,149,KEEP,table row #149,Minimum green not reached: hold phase
+6.1,NS_GREEN,3,2,1,1,6.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+7.1,NS_GREEN,4,3,1,1,7.0,NS|NORMAL|MEDIUM|LOW|LOW|LOW,True,406,KEEP,table row #406,N-S demand (3) still comparable to E-W (2): hold
+8.1,NS_GREEN,4,2,1,2,8.0,NS|NORMAL|MEDIUM|LOW|LOW|LOW,True,406,KEEP,table row #406,N-S demand (3) still comparable to E-W (2): hold
+9.1,NS_GREEN,3,1,1,2,9.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+10.1,NS_GREEN,3,2,2,2,10.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+11.1,NS_GREEN,2,2,2,2,11.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+12.1,NS_GREEN,1,3,2,3,12.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+13.1,NS_GREEN,2,2,2,3,13.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+14.1,NS_GREEN,2,2,2,3,14.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+15.1,NS_GREEN,2,1,2,3,15.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+16.1,NS_GREEN,1,1,2,3,16.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+17.1,NS_GREEN,1,0,2,3,17.0,NS|NORMAL|LOW|EMPTY|LOW|LOW,True,326,KEEP,table row #326,N-S demand (1) still comparable to E-W (2): hold
+18.1,NS_GREEN,0,0,2,3,18.0,NS|NORMAL|EMPTY|EMPTY|LOW|LOW,True,262,SWITCH,table row #262,N-S empty while E-W waits: switch
+23.1,EW_GREEN,0,3,2,4,0.0,EW|MIN|EMPTY|LOW|LOW|MEDIUM,True,1047,KEEP,table row #1047,Minimum green not reached: hold phase
+24.1,EW_GREEN,0,3,2,3,1.0,EW|MIN|EMPTY|LOW|LOW|LOW,True,1046,KEEP,table row #1046,Minimum green not reached: hold phase
+25.1,EW_GREEN,0,3,1,2,2.0,EW|MIN|EMPTY|LOW|LOW|LOW,True,1046,KEEP,table row #1046,Minimum green not reached: hold phase
+26.1,EW_GREEN,0,3,1,2,3.0,EW|MIN|EMPTY|LOW|LOW|LOW,True,1046,KEEP,table row #1046,Minimum green not reached: hold phase
+27.1,EW_GREEN,0,3,0,1,4.0,EW|MIN|EMPTY|LOW|EMPTY|LOW,True,1042,KEEP,table row #1042,Minimum green not reached: hold phase
+28.1,EW_GREEN,1,3,1,1,5.0,EW|MIN|LOW|LOW|LOW|LOW,True,1110,KEEP,table row #1110,Minimum green not reached: hold phase
+29.1,EW_GREEN,1,3,2,0,6.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+30.1,EW_GREEN,1,3,2,0,7.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+31.1,EW_GREEN,2,3,1,0,8.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+32.1,EW_GREEN,2,3,1,0,9.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+33.1,EW_GREEN,2,3,1,0,10.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+34.1,EW_GREEN,3,3,1,0,11.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+35.1,EW_GREEN,3,3,1,0,12.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+36.1,EW_GREEN,4,3,0,0,13.0,EW|NORMAL|MEDIUM|LOW|EMPTY|EMPTY,True,1425,SWITCH,table row #1425,E-W empty while N-S waits: switch
+41.1,NS_GREEN,7,3,4,0,0.0,NS|MIN|MEDIUM|LOW|MEDIUM|EMPTY,True,153,KEEP,table row #153,Minimum green not reached: hold phase
+42.1,NS_GREEN,6,1,4,0,1.0,NS|MIN|MEDIUM|LOW|MEDIUM|EMPTY,True,153,KEEP,table row #153,Minimum green not reached: hold phase
+43.1,NS_GREEN,5,1,4,0,2.0,NS|MIN|MEDIUM|LOW|MEDIUM|EMPTY,True,153,KEEP,table row #153,Minimum green not reached: hold phase
+44.1,NS_GREEN,4,0,4,0,3.0,NS|MIN|MEDIUM|EMPTY|MEDIUM|EMPTY,True,137,KEEP,table row #137,Minimum green not reached: hold phase
+45.1,NS_GREEN,4,0,4,0,4.0,NS|MIN|MEDIUM|EMPTY|MEDIUM|EMPTY,True,137,KEEP,table row #137,Minimum green not reached: hold phase
+46.1,NS_GREEN,3,0,5,0,5.0,NS|MIN|LOW|EMPTY|MEDIUM|EMPTY,True,73,KEEP,table row #73,Minimum green not reached: hold phase
+47.1,NS_GREEN,3,1,5,1,6.0,NS|NORMAL|LOW|LOW|MEDIUM|LOW,True,346,KEEP,table row #346,N-S demand (2) still comparable to E-W (3): hold
+48.1,NS_GREEN,6,2,5,1,7.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|LOW,True,410,KEEP,table row #410,N-S demand (3) still comparable to E-W (3): hold
+49.1,NS_GREEN,5,1,6,1,8.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|LOW,True,410,KEEP,table row #410,N-S demand (3) still comparable to E-W (3): hold
+50.1,NS_GREEN,4,1,6,1,9.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|LOW,True,410,KEEP,table row #410,N-S demand (3) still comparable to E-W (3): hold
+51.1,NS_GREEN,4,1,6,1,10.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|LOW,True,410,KEEP,table row #410,N-S demand (3) still comparable to E-W (3): hold
+52.1,NS_GREEN,3,2,6,1,11.0,NS|NORMAL|LOW|LOW|MEDIUM|LOW,True,346,KEEP,table row #346,N-S demand (2) still comparable to E-W (3): hold
+53.1,NS_GREEN,3,2,7,1,12.0,NS|NORMAL|LOW|LOW|MEDIUM|LOW,True,346,KEEP,table row #346,N-S demand (2) still comparable to E-W (3): hold
+54.1,NS_GREEN,4,2,7,1,13.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|LOW,True,410,KEEP,table row #410,N-S demand (3) still comparable to E-W (3): hold
+55.1,NS_GREEN,3,2,8,1,14.0,NS|NORMAL|LOW|LOW|HIGH|LOW,True,350,SWITCH,table row #350,E-W demand (4) well above N-S (2): switch
+60.1,EW_GREEN,4,3,10,1,0.0,EW|MIN|MEDIUM|LOW|HIGH|LOW,True,1182,KEEP,table row #1182,Minimum green not reached: hold phase
+61.1,EW_GREEN,4,4,9,0,1.0,EW|MIN|MEDIUM|MEDIUM|HIGH|EMPTY,True,1197,KEEP,table row #1197,Minimum green not reached: hold phase
+62.1,EW_GREEN,4,5,8,0,2.0,EW|MIN|MEDIUM|MEDIUM|HIGH|EMPTY,True,1197,KEEP,table row #1197,Minimum green not reached: hold phase
+63.1,EW_GREEN,5,5,7,0,3.0,EW|MIN|MEDIUM|MEDIUM|MEDIUM|EMPTY,True,1193,KEEP,table row #1193,Minimum green not reached: hold phase
+64.1,EW_GREEN,6,5,6,0,4.0,EW|MIN|MEDIUM|MEDIUM|MEDIUM|EMPTY,True,1193,KEEP,table row #1193,Minimum green not reached: hold phase
+65.1,EW_GREEN,7,5,6,0,5.0,EW|MIN|MEDIUM|MEDIUM|MEDIUM|EMPTY,True,1193,KEEP,table row #1193,Minimum green not reached: hold phase
+66.1,EW_GREEN,8,5,5,0,6.0,EW|MIN|HIGH|MEDIUM|MEDIUM|EMPTY,True,1257,KEEP,table row #1257,Minimum green not reached: hold phase
+67.1,EW_GREEN,8,5,4,1,7.0,EW|NORMAL|HIGH|MEDIUM|MEDIUM|LOW,True,1514,SWITCH,table row #1514,N-S demand (5) well above E-W (3): switch
+72.1,NS_GREEN,9,7,5,1,0.0,NS|MIN|HIGH|MEDIUM|MEDIUM|LOW,True,234,KEEP,table row #234,Minimum green not reached: hold phase
+73.1,NS_GREEN,9,6,5,1,1.0,NS|MIN|HIGH|MEDIUM|MEDIUM|LOW,True,234,KEEP,table row #234,Minimum green not reached: hold phase
+74.1,NS_GREEN,9,5,5,1,2.0,NS|MIN|HIGH|MEDIUM|MEDIUM|LOW,True,234,KEEP,table row #234,Minimum green not reached: hold phase
+75.1,NS_GREEN,8,4,6,1,3.0,NS|MIN|HIGH|MEDIUM|MEDIUM|LOW,True,234,KEEP,table row #234,Minimum green not reached: hold phase
+76.1,NS_GREEN,9,3,6,2,4.0,NS|MIN|HIGH|LOW|MEDIUM|LOW,True,218,KEEP,table row #218,Minimum green not reached: hold phase
+77.1,NS_GREEN,8,3,7,2,5.0,NS|MIN|HIGH|LOW|MEDIUM|LOW,True,218,KEEP,table row #218,Minimum green not reached: hold phase
+78.1,NS_GREEN,8,2,7,3,6.0,NS|NORMAL|HIGH|LOW|MEDIUM|LOW,True,474,KEEP,table row #474,N-S demand (4) still comparable to E-W (3): hold
+79.1,NS_GREEN,8,1,7,3,7.0,NS|NORMAL|HIGH|LOW|MEDIUM|LOW,True,474,KEEP,table row #474,N-S demand (4) still comparable to E-W (3): hold
+80.1,NS_GREEN,7,2,7,3,8.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|LOW,True,410,KEEP,table row #410,N-S demand (3) still comparable to E-W (3): hold
+81.1,NS_GREEN,6,1,7,3,9.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|LOW,True,410,KEEP,table row #410,N-S demand (3) still comparable to E-W (3): hold
+82.1,NS_GREEN,5,1,7,3,10.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|LOW,True,410,KEEP,table row #410,N-S demand (3) still comparable to E-W (3): hold
+83.1,NS_GREEN,5,1,7,3,11.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|LOW,True,410,KEEP,table row #410,N-S demand (3) still comparable to E-W (3): hold
+84.1,NS_GREEN,4,0,7,3,12.0,NS|NORMAL|MEDIUM|EMPTY|MEDIUM|LOW,True,394,KEEP,table row #394,N-S demand (2) still comparable to E-W (3): hold
+85.1,NS_GREEN,3,1,7,3,13.0,NS|NORMAL|LOW|LOW|MEDIUM|LOW,True,346,KEEP,table row #346,N-S demand (2) still comparable to E-W (3): hold
+86.1,NS_GREEN,3,2,7,3,14.0,NS|NORMAL|LOW|LOW|MEDIUM|LOW,True,346,KEEP,table row #346,N-S demand (2) still comparable to E-W (3): hold
+87.1,NS_GREEN,2,2,7,3,15.0,NS|NORMAL|LOW|LOW|MEDIUM|LOW,True,346,KEEP,table row #346,N-S demand (2) still comparable to E-W (3): hold
+88.1,NS_GREEN,2,2,7,3,16.0,NS|NORMAL|LOW|LOW|MEDIUM|LOW,True,346,KEEP,table row #346,N-S demand (2) still comparable to E-W (3): hold
+89.1,NS_GREEN,1,2,7,3,17.0,NS|NORMAL|LOW|LOW|MEDIUM|LOW,True,346,KEEP,table row #346,N-S demand (2) still comparable to E-W (3): hold
+90.1,NS_GREEN,0,1,7,3,18.0,NS|NORMAL|EMPTY|LOW|MEDIUM|LOW,True,282,SWITCH,table row #282,E-W demand (3) well above N-S (1): switch
+95.1,EW_GREEN,2,3,7,3,0.0,EW|MIN|LOW|LOW|MEDIUM|LOW,True,1114,KEEP,table row #1114,Minimum green not reached: hold phase
+96.1,EW_GREEN,2,3,6,2,1.0,EW|MIN|LOW|LOW|MEDIUM|LOW,True,1114,KEEP,table row #1114,Minimum green not reached: hold phase
+97.1,EW_GREEN,3,4,5,1,2.0,EW|MIN|LOW|MEDIUM|MEDIUM|LOW,True,1130,KEEP,table row #1130,Minimum green not reached: hold phase
+98.1,EW_GREEN,3,4,4,1,3.0,EW|MIN|LOW|MEDIUM|MEDIUM|LOW,True,1130,KEEP,table row #1130,Minimum green not reached: hold phase
+99.1,EW_GREEN,3,5,3,1,4.0,EW|MIN|LOW|MEDIUM|LOW|LOW,True,1126,KEEP,table row #1126,Minimum green not reached: hold phase
+100.1,EW_GREEN,3,6,2,1,5.0,EW|MIN|LOW|MEDIUM|LOW|LOW,True,1126,KEEP,table row #1126,Minimum green not reached: hold phase
+101.1,EW_GREEN,3,6,2,2,6.0,EW|NORMAL|LOW|MEDIUM|LOW|LOW,True,1382,KEEP,table row #1382,E-W demand (2) still comparable to N-S (3): hold
+102.1,EW_GREEN,3,8,1,1,7.0,EW|NORMAL|LOW|HIGH|LOW|LOW,True,1398,SWITCH,table row #1398,N-S demand (4) well above E-W (2): switch
+107.1,NS_GREEN,5,10,1,1,0.0,NS|MIN|MEDIUM|HIGH|LOW|LOW,True,182,KEEP,table row #182,Minimum green not reached: hold phase
+108.1,NS_GREEN,5,8,1,1,1.0,NS|MIN|MEDIUM|HIGH|LOW|LOW,True,182,KEEP,table row #182,Minimum green not reached: hold phase
+109.1,NS_GREEN,4,8,1,1,2.0,NS|MIN|MEDIUM|HIGH|LOW|LOW,True,182,KEEP,table row #182,Minimum green not reached: hold phase
+110.1,NS_GREEN,3,8,1,1,3.0,NS|MIN|LOW|HIGH|LOW|LOW,True,118,KEEP,table row #118,Minimum green not reached: hold phase
+111.1,NS_GREEN,3,7,1,1,4.0,NS|MIN|LOW|MEDIUM|LOW|LOW,True,102,KEEP,table row #102,Minimum green not reached: hold phase
+112.1,NS_GREEN,2,8,1,1,5.0,NS|MIN|LOW|HIGH|LOW|LOW,True,118,KEEP,table row #118,Minimum green not reached: hold phase
+113.1,NS_GREEN,1,7,1,1,6.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+114.1,NS_GREEN,1,6,1,1,7.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+115.1,NS_GREEN,0,7,1,1,8.0,NS|NORMAL|EMPTY|MEDIUM|LOW|LOW,True,294,KEEP,table row #294,N-S demand (2) still comparable to E-W (2): hold
+116.1,NS_GREEN,0,7,1,1,9.0,NS|NORMAL|EMPTY|MEDIUM|LOW|LOW,True,294,KEEP,table row #294,N-S demand (2) still comparable to E-W (2): hold
+117.1,NS_GREEN,0,6,1,1,10.0,NS|NORMAL|EMPTY|MEDIUM|LOW|LOW,True,294,KEEP,table row #294,N-S demand (2) still comparable to E-W (2): hold
+118.1,NS_GREEN,0,6,1,1,11.0,NS|NORMAL|EMPTY|MEDIUM|LOW|LOW,True,294,KEEP,table row #294,N-S demand (2) still comparable to E-W (2): hold
+119.1,NS_GREEN,1,6,1,1,12.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+120.1,NS_GREEN,2,6,1,1,13.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+121.1,NS_GREEN,2,5,1,1,14.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+122.1,NS_GREEN,1,6,1,1,15.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+123.1,NS_GREEN,1,5,2,1,16.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+124.1,NS_GREEN,0,4,2,1,17.0,NS|NORMAL|EMPTY|MEDIUM|LOW|LOW,True,294,KEEP,table row #294,N-S demand (2) still comparable to E-W (2): hold
+125.1,NS_GREEN,0,3,2,1,18.0,NS|NORMAL|EMPTY|LOW|LOW|LOW,True,278,KEEP,table row #278,N-S demand (1) still comparable to E-W (2): hold
+126.1,NS_GREEN,0,3,2,1,19.0,NS|NORMAL|EMPTY|LOW|LOW|LOW,True,278,KEEP,table row #278,N-S demand (1) still comparable to E-W (2): hold
+127.1,NS_GREEN,1,2,3,2,20.0,NS|EXTENDED|LOW|LOW|LOW|LOW,True,598,SWITCH,table row #598,Extended green and E-W demand (2) >= N-S (2): switch
+132.1,EW_GREEN,1,2,3,3,0.0,EW|MIN|LOW|LOW|LOW|LOW,True,1110,KEEP,table row #1110,Minimum green not reached: hold phase
+133.1,EW_GREEN,1,2,3,2,1.0,EW|MIN|LOW|LOW|LOW|LOW,True,1110,KEEP,table row #1110,Minimum green not reached: hold phase
+134.1,EW_GREEN,1,2,2,2,2.0,EW|MIN|LOW|LOW|LOW|LOW,True,1110,KEEP,table row #1110,Minimum green not reached: hold phase
+135.1,EW_GREEN,2,3,2,1,3.0,EW|MIN|LOW|LOW|LOW|LOW,True,1110,KEEP,table row #1110,Minimum green not reached: hold phase
+136.1,EW_GREEN,2,3,3,1,4.0,EW|MIN|LOW|LOW|LOW|LOW,True,1110,KEEP,table row #1110,Minimum green not reached: hold phase
+137.1,EW_GREEN,3,3,2,0,5.0,EW|MIN|LOW|LOW|LOW|EMPTY,True,1109,KEEP,table row #1109,Minimum green not reached: hold phase
+138.1,EW_GREEN,3,4,2,0,6.0,EW|NORMAL|LOW|MEDIUM|LOW|EMPTY,True,1381,SWITCH,table row #1381,N-S demand (3) well above E-W (1): switch
+139.1,EW_GREEN,3,4,1,0,7.0,EW|NORMAL|LOW|MEDIUM|LOW|EMPTY,True,1381,SWITCH,table row #1381,N-S demand (3) well above E-W (1): switch
+144.1,NS_GREEN,5,7,2,1,0.0,NS|MIN|MEDIUM|MEDIUM|LOW|LOW,True,166,KEEP,table row #166,Minimum green not reached: hold phase
+145.1,NS_GREEN,4,6,2,1,1.0,NS|MIN|MEDIUM|MEDIUM|LOW|LOW,True,166,KEEP,table row #166,Minimum green not reached: hold phase
+146.1,NS_GREEN,3,5,2,1,2.0,NS|MIN|LOW|MEDIUM|LOW|LOW,True,102,KEEP,table row #102,Minimum green not reached: hold phase
+147.1,NS_GREEN,3,4,2,1,3.0,NS|MIN|LOW|MEDIUM|LOW|LOW,True,102,KEEP,table row #102,Minimum green not reached: hold phase
+148.1,NS_GREEN,3,3,2,1,4.0,NS|MIN|LOW|LOW|LOW|LOW,True,86,KEEP,table row #86,Minimum green not reached: hold phase
+149.1,NS_GREEN,4,4,2,1,5.0,NS|MIN|MEDIUM|MEDIUM|LOW|LOW,True,166,KEEP,table row #166,Minimum green not reached: hold phase
+150.1,NS_GREEN,3,4,2,1,6.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+151.1,NS_GREEN,2,4,3,1,7.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+152.1,NS_GREEN,2,3,3,1,8.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+153.1,NS_GREEN,1,4,3,1,9.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+154.1,NS_GREEN,1,5,3,1,10.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+155.1,NS_GREEN,1,4,3,1,11.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+156.1,NS_GREEN,1,4,4,1,12.0,NS|NORMAL|LOW|MEDIUM|MEDIUM|LOW,True,362,KEEP,table row #362,N-S demand (3) still comparable to E-W (3): hold
+157.1,NS_GREEN,1,4,4,1,13.0,NS|NORMAL|LOW|MEDIUM|MEDIUM|LOW,True,362,KEEP,table row #362,N-S demand (3) still comparable to E-W (3): hold
+158.1,NS_GREEN,0,3,4,1,14.0,NS|NORMAL|EMPTY|LOW|MEDIUM|LOW,True,282,SWITCH,table row #282,E-W demand (3) well above N-S (1): switch
+163.1,EW_GREEN,2,4,4,2,0.0,EW|MIN|LOW|MEDIUM|MEDIUM|LOW,True,1130,KEEP,table row #1130,Minimum green not reached: hold phase
+164.1,EW_GREEN,2,5,3,1,1.0,EW|MIN|LOW|MEDIUM|LOW|LOW,True,1126,KEEP,table row #1126,Minimum green not reached: hold phase
+165.1,EW_GREEN,2,7,2,1,2.0,EW|MIN|LOW|MEDIUM|LOW|LOW,True,1126,KEEP,table row #1126,Minimum green not reached: hold phase
+166.1,EW_GREEN,3,7,1,0,3.0,EW|MIN|LOW|MEDIUM|LOW|EMPTY,True,1125,KEEP,table row #1125,Minimum green not reached: hold phase
+167.1,EW_GREEN,3,9,0,0,4.0,EW|MIN|LOW|HIGH|EMPTY|EMPTY,True,1137,KEEP,table row #1137,Minimum green not reached: hold phase
+168.1,EW_GREEN,3,9,0,0,5.0,EW|MIN|LOW|HIGH|EMPTY|EMPTY,True,1137,KEEP,table row #1137,Minimum green not reached: hold phase
+169.1,EW_GREEN,3,9,0,1,6.0,EW|NORMAL|LOW|HIGH|EMPTY|LOW,True,1394,SWITCH,table row #1394,N-S demand (4) well above E-W (1): switch
+170.1,EW_GREEN,3,9,0,1,7.0,EW|NORMAL|LOW|HIGH|EMPTY|LOW,True,1394,SWITCH,table row #1394,N-S demand (4) well above E-W (1): switch
+175.1,NS_GREEN,4,13,0,1,0.0,NS|MIN|MEDIUM|HIGH|EMPTY|LOW,True,178,KEEP,table row #178,Minimum green not reached: hold phase
+176.1,NS_GREEN,3,12,0,1,1.0,NS|MIN|LOW|HIGH|EMPTY|LOW,True,114,KEEP,table row #114,Minimum green not reached: hold phase
+177.1,NS_GREEN,2,11,0,1,2.0,NS|MIN|LOW|HIGH|EMPTY|LOW,True,114,KEEP,table row #114,Minimum green not reached: hold phase
+178.1,NS_GREEN,1,11,0,2,3.0,NS|MIN|LOW|HIGH|EMPTY|LOW,True,114,KEEP,table row #114,Minimum green not reached: hold phase
+179.1,NS_GREEN,1,11,0,2,4.0,NS|MIN|LOW|HIGH|EMPTY|LOW,True,114,KEEP,table row #114,Minimum green not reached: hold phase
+180.1,NS_GREEN,0,11,0,2,5.0,NS|MIN|EMPTY|HIGH|EMPTY|LOW,True,50,KEEP,table row #50,Minimum green not reached: hold phase
+181.1,NS_GREEN,0,10,0,2,6.0,NS|NORMAL|EMPTY|HIGH|EMPTY|LOW,True,306,KEEP,table row #306,N-S demand (3) still comparable to E-W (1): hold
+182.1,NS_GREEN,1,10,1,3,7.0,NS|NORMAL|LOW|HIGH|LOW|LOW,True,374,KEEP,table row #374,N-S demand (4) still comparable to E-W (2): hold
+183.1,NS_GREEN,2,9,1,3,8.0,NS|NORMAL|LOW|HIGH|LOW|LOW,True,374,KEEP,table row #374,N-S demand (4) still comparable to E-W (2): hold
+184.1,NS_GREEN,3,8,1,3,9.0,NS|NORMAL|LOW|HIGH|LOW|LOW,True,374,KEEP,table row #374,N-S demand (4) still comparable to E-W (2): hold
+185.1,NS_GREEN,4,7,1,3,10.0,NS|NORMAL|MEDIUM|MEDIUM|LOW|LOW,True,422,KEEP,table row #422,N-S demand (4) still comparable to E-W (2): hold
+186.1,NS_GREEN,3,7,1,3,11.0,NS|NORMAL|LOW|MEDIUM|LOW|LOW,True,358,KEEP,table row #358,N-S demand (3) still comparable to E-W (2): hold
+187.1,NS_GREEN,3,7,1,4,12.0,NS|NORMAL|LOW|MEDIUM|LOW|MEDIUM,True,359,KEEP,table row #359,N-S demand (3) still comparable to E-W (3): hold
+188.1,NS_GREEN,2,6,1,4,13.0,NS|NORMAL|LOW|MEDIUM|LOW|MEDIUM,True,359,KEEP,table row #359,N-S demand (3) still comparable to E-W (3): hold
+189.1,NS_GREEN,1,6,2,5,14.0,NS|NORMAL|LOW|MEDIUM|LOW|MEDIUM,True,359,KEEP,table row #359,N-S demand (3) still comparable to E-W (3): hold
+190.1,NS_GREEN,1,5,2,5,15.0,NS|NORMAL|LOW|MEDIUM|LOW|MEDIUM,True,359,KEEP,table row #359,N-S demand (3) still comparable to E-W (3): hold
+191.1,NS_GREEN,0,4,2,5,16.0,NS|NORMAL|EMPTY|MEDIUM|LOW|MEDIUM,True,295,KEEP,table row #295,N-S demand (2) still comparable to E-W (3): hold
+192.1,NS_GREEN,0,3,3,6,17.0,NS|NORMAL|EMPTY|LOW|LOW|MEDIUM,True,279,SWITCH,table row #279,E-W demand (3) well above N-S (1): switch
+197.1,EW_GREEN,0,3,5,7,0.0,EW|MIN|EMPTY|LOW|MEDIUM|MEDIUM,True,1051,KEEP,table row #1051,Minimum green not reached: hold phase
+198.1,EW_GREEN,0,3,5,6,1.0,EW|MIN|EMPTY|LOW|MEDIUM|MEDIUM,True,1051,KEEP,table row #1051,Minimum green not reached: hold phase
+199.1,EW_GREEN,0,3,5,5,2.0,EW|MIN|EMPTY|LOW|MEDIUM|MEDIUM,True,1051,KEEP,table row #1051,Minimum green not reached: hold phase
+200.1,EW_GREEN,0,3,4,5,3.0,EW|MIN|EMPTY|LOW|MEDIUM|MEDIUM,True,1051,KEEP,table row #1051,Minimum green not reached: hold phase
+201.1,EW_GREEN,0,3,4,4,4.0,EW|MIN|EMPTY|LOW|MEDIUM|MEDIUM,True,1051,KEEP,table row #1051,Minimum green not reached: hold phase
+202.1,EW_GREEN,0,3,3,4,5.0,EW|MIN|EMPTY|LOW|LOW|MEDIUM,True,1047,KEEP,table row #1047,Minimum green not reached: hold phase
+203.1,EW_GREEN,1,3,3,3,6.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+204.1,EW_GREEN,1,3,2,2,7.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+205.1,EW_GREEN,1,3,1,2,8.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+206.1,EW_GREEN,1,3,1,2,9.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+207.1,EW_GREEN,1,3,0,1,10.0,EW|NORMAL|LOW|LOW|EMPTY|LOW,True,1362,KEEP,table row #1362,E-W demand (1) still comparable to N-S (2): hold
+208.1,EW_GREEN,1,3,1,2,11.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+209.1,EW_GREEN,2,3,1,2,12.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+210.1,EW_GREEN,2,3,1,1,13.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+211.1,EW_GREEN,2,3,0,2,14.0,EW|NORMAL|LOW|LOW|EMPTY|LOW,True,1362,KEEP,table row #1362,E-W demand (1) still comparable to N-S (2): hold
+212.1,EW_GREEN,2,3,0,2,15.0,EW|NORMAL|LOW|LOW|EMPTY|LOW,True,1362,KEEP,table row #1362,E-W demand (1) still comparable to N-S (2): hold
+213.1,EW_GREEN,2,3,1,3,16.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+214.1,EW_GREEN,2,3,1,2,17.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+215.1,EW_GREEN,2,3,1,4,18.0,EW|NORMAL|LOW|LOW|LOW|MEDIUM,True,1367,KEEP,table row #1367,E-W demand (3) still comparable to N-S (2): hold
+216.1,EW_GREEN,2,3,1,3,19.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+217.1,EW_GREEN,2,3,0,3,20.0,EW|EXTENDED|LOW|LOW|EMPTY|LOW,True,1618,SWITCH,table row #1618,Extended green and N-S demand (2) >= E-W (1): switch
+222.1,NS_GREEN,2,5,0,6,0.0,NS|MIN|LOW|MEDIUM|EMPTY|MEDIUM,True,99,KEEP,table row #99,Minimum green not reached: hold phase
+223.1,NS_GREEN,1,4,0,6,1.0,NS|MIN|LOW|MEDIUM|EMPTY|MEDIUM,True,99,KEEP,table row #99,Minimum green not reached: hold phase
+224.1,NS_GREEN,1,3,0,7,2.0,NS|MIN|LOW|LOW|EMPTY|MEDIUM,True,83,KEEP,table row #83,Minimum green not reached: hold phase
+225.1,NS_GREEN,1,2,0,7,3.0,NS|MIN|LOW|LOW|EMPTY|MEDIUM,True,83,KEEP,table row #83,Minimum green not reached: hold phase
+226.1,NS_GREEN,1,2,1,7,4.0,NS|MIN|LOW|LOW|LOW|MEDIUM,True,87,KEEP,table row #87,Minimum green not reached: hold phase
+227.1,NS_GREEN,0,2,1,7,5.0,NS|MIN|EMPTY|LOW|LOW|MEDIUM,True,23,KEEP,table row #23,Minimum green not reached: hold phase
+228.1,NS_GREEN,0,1,1,7,6.0,NS|NORMAL|EMPTY|LOW|LOW|MEDIUM,True,279,SWITCH,table row #279,E-W demand (3) well above N-S (1): switch
+229.1,NS_GREEN,0,1,1,7,7.0,NS|NORMAL|EMPTY|LOW|LOW|MEDIUM,True,279,SWITCH,table row #279,E-W demand (3) well above N-S (1): switch
+234.1,EW_GREEN,0,1,1,10,0.0,EW|MIN|EMPTY|LOW|LOW|HIGH,True,1048,KEEP,table row #1048,Minimum green not reached: hold phase
+235.1,EW_GREEN,0,1,0,8,1.0,EW|MIN|EMPTY|LOW|EMPTY|HIGH,True,1044,KEEP,table row #1044,Minimum green not reached: hold phase
+236.1,EW_GREEN,0,1,0,10,2.0,EW|MIN|EMPTY|LOW|EMPTY|HIGH,True,1044,KEEP,table row #1044,Minimum green not reached: hold phase
+237.1,EW_GREEN,1,1,0,9,3.0,EW|MIN|LOW|LOW|EMPTY|HIGH,True,1108,KEEP,table row #1108,Minimum green not reached: hold phase
+238.1,EW_GREEN,1,1,1,8,4.0,EW|MIN|LOW|LOW|LOW|HIGH,True,1112,KEEP,table row #1112,Minimum green not reached: hold phase
+239.1,EW_GREEN,1,1,1,9,5.0,EW|MIN|LOW|LOW|LOW|HIGH,True,1112,KEEP,table row #1112,Minimum green not reached: hold phase
+240.1,EW_GREEN,1,2,0,8,6.0,EW|NORMAL|LOW|LOW|EMPTY|HIGH,True,1364,KEEP,table row #1364,E-W demand (3) still comparable to N-S (2): hold
+241.1,EW_GREEN,1,2,0,7,7.0,EW|NORMAL|LOW|LOW|EMPTY|MEDIUM,True,1363,KEEP,table row #1363,E-W demand (2) still comparable to N-S (2): hold
+242.1,EW_GREEN,1,2,0,7,8.0,EW|NORMAL|LOW|LOW|EMPTY|MEDIUM,True,1363,KEEP,table row #1363,E-W demand (2) still comparable to N-S (2): hold
+243.1,EW_GREEN,1,2,3,6,9.0,EW|NORMAL|LOW|LOW|LOW|MEDIUM,True,1367,KEEP,table row #1367,E-W demand (3) still comparable to N-S (2): hold
+244.1,EW_GREEN,2,3,3,5,10.0,EW|NORMAL|LOW|LOW|LOW|MEDIUM,True,1367,KEEP,table row #1367,E-W demand (3) still comparable to N-S (2): hold
+245.1,EW_GREEN,2,3,4,5,11.0,EW|NORMAL|LOW|LOW|MEDIUM|MEDIUM,True,1371,KEEP,table row #1371,E-W demand (4) still comparable to N-S (2): hold
+246.1,EW_GREEN,2,3,3,4,12.0,EW|NORMAL|LOW|LOW|LOW|MEDIUM,True,1367,KEEP,table row #1367,E-W demand (3) still comparable to N-S (2): hold
+247.1,EW_GREEN,2,4,2,3,13.0,EW|NORMAL|LOW|MEDIUM|LOW|LOW,True,1382,KEEP,table row #1382,E-W demand (2) still comparable to N-S (3): hold
+248.1,EW_GREEN,2,4,2,5,14.0,EW|NORMAL|LOW|MEDIUM|LOW|MEDIUM,True,1383,KEEP,table row #1383,E-W demand (3) still comparable to N-S (3): hold
+249.1,EW_GREEN,2,5,1,4,15.0,EW|NORMAL|LOW|MEDIUM|LOW|MEDIUM,True,1383,KEEP,table row #1383,E-W demand (3) still comparable to N-S (3): hold
+250.1,EW_GREEN,3,5,1,4,16.0,EW|NORMAL|LOW|MEDIUM|LOW|MEDIUM,True,1383,KEEP,table row #1383,E-W demand (3) still comparable to N-S (3): hold
+251.1,EW_GREEN,3,5,0,3,17.0,EW|NORMAL|LOW|MEDIUM|EMPTY|LOW,True,1378,SWITCH,table row #1378,N-S demand (3) well above E-W (1): switch
+256.1,NS_GREEN,4,6,1,5,0.0,NS|MIN|MEDIUM|MEDIUM|LOW|MEDIUM,True,167,KEEP,table row #167,Minimum green not reached: hold phase
+257.1,NS_GREEN,4,5,3,5,1.0,NS|MIN|MEDIUM|MEDIUM|LOW|MEDIUM,True,167,KEEP,table row #167,Minimum green not reached: hold phase
+258.1,NS_GREEN,3,4,3,5,2.0,NS|MIN|LOW|MEDIUM|LOW|MEDIUM,True,103,KEEP,table row #103,Minimum green not reached: hold phase
+259.1,NS_GREEN,2,3,4,5,3.0,NS|MIN|LOW|LOW|MEDIUM|MEDIUM,True,91,KEEP,table row #91,Minimum green not reached: hold phase
+260.1,NS_GREEN,2,2,4,6,4.0,NS|MIN|LOW|LOW|MEDIUM|MEDIUM,True,91,KEEP,table row #91,Minimum green not reached: hold phase
+261.1,NS_GREEN,1,2,5,7,5.0,NS|MIN|LOW|LOW|MEDIUM|MEDIUM,True,91,KEEP,table row #91,Minimum green not reached: hold phase
+262.1,NS_GREEN,1,1,5,7,6.0,NS|NORMAL|LOW|LOW|MEDIUM|MEDIUM,True,347,SWITCH,table row #347,E-W demand (4) well above N-S (2): switch
+263.1,NS_GREEN,1,0,5,7,7.0,NS|NORMAL|LOW|EMPTY|MEDIUM|MEDIUM,True,331,SWITCH,table row #331,E-W demand (4) well above N-S (1): switch
+268.1,EW_GREEN,2,0,8,7,0.0,EW|MIN|LOW|EMPTY|HIGH|MEDIUM,True,1103,KEEP,table row #1103,Minimum green not reached: hold phase
+269.1,EW_GREEN,2,0,7,7,1.0,EW|MIN|LOW|EMPTY|MEDIUM|MEDIUM,True,1099,KEEP,table row #1099,Minimum green not reached: hold phase
+270.1,EW_GREEN,2,0,6,6,2.0,EW|MIN|LOW|EMPTY|MEDIUM|MEDIUM,True,1099,KEEP,table row #1099,Minimum green not reached: hold phase
+271.1,EW_GREEN,2,0,6,5,3.0,EW|MIN|LOW|EMPTY|MEDIUM|MEDIUM,True,1099,KEEP,table row #1099,Minimum green not reached: hold phase
+272.1,EW_GREEN,2,1,5,4,4.0,EW|MIN|LOW|LOW|MEDIUM|MEDIUM,True,1115,KEEP,table row #1115,Minimum green not reached: hold phase
+273.1,EW_GREEN,2,1,6,4,5.0,EW|MIN|LOW|LOW|MEDIUM|MEDIUM,True,1115,KEEP,table row #1115,Minimum green not reached: hold phase
+274.1,EW_GREEN,2,1,5,3,6.0,EW|NORMAL|LOW|LOW|MEDIUM|LOW,True,1370,KEEP,table row #1370,E-W demand (3) still comparable to N-S (2): hold
+275.1,EW_GREEN,2,1,4,3,7.0,EW|NORMAL|LOW|LOW|MEDIUM|LOW,True,1370,KEEP,table row #1370,E-W demand (3) still comparable to N-S (2): hold
+276.1,EW_GREEN,2,1,4,3,8.0,EW|NORMAL|LOW|LOW|MEDIUM|LOW,True,1370,KEEP,table row #1370,E-W demand (3) still comparable to N-S (2): hold
+277.1,EW_GREEN,2,1,3,3,9.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+278.1,EW_GREEN,2,1,4,2,10.0,EW|NORMAL|LOW|LOW|MEDIUM|LOW,True,1370,KEEP,table row #1370,E-W demand (3) still comparable to N-S (2): hold
+279.1,EW_GREEN,2,1,4,1,11.0,EW|NORMAL|LOW|LOW|MEDIUM|LOW,True,1370,KEEP,table row #1370,E-W demand (3) still comparable to N-S (2): hold
+280.1,EW_GREEN,2,1,5,2,12.0,EW|NORMAL|LOW|LOW|MEDIUM|LOW,True,1370,KEEP,table row #1370,E-W demand (3) still comparable to N-S (2): hold
+281.1,EW_GREEN,4,1,4,1,13.0,EW|NORMAL|MEDIUM|LOW|MEDIUM|LOW,True,1434,KEEP,table row #1434,E-W demand (3) still comparable to N-S (3): hold
+282.1,EW_GREEN,4,1,4,1,14.0,EW|NORMAL|MEDIUM|LOW|MEDIUM|LOW,True,1434,KEEP,table row #1434,E-W demand (3) still comparable to N-S (3): hold
+283.1,EW_GREEN,4,1,3,1,15.0,EW|NORMAL|MEDIUM|LOW|LOW|LOW,True,1430,KEEP,table row #1430,E-W demand (2) still comparable to N-S (3): hold
+284.1,EW_GREEN,4,1,2,2,16.0,EW|NORMAL|MEDIUM|LOW|LOW|LOW,True,1430,KEEP,table row #1430,E-W demand (2) still comparable to N-S (3): hold
+285.1,EW_GREEN,4,1,2,2,17.0,EW|NORMAL|MEDIUM|LOW|LOW|LOW,True,1430,KEEP,table row #1430,E-W demand (2) still comparable to N-S (3): hold
+286.1,EW_GREEN,4,1,1,2,18.0,EW|NORMAL|MEDIUM|LOW|LOW|LOW,True,1430,KEEP,table row #1430,E-W demand (2) still comparable to N-S (3): hold
+287.1,EW_GREEN,4,1,1,1,19.0,EW|NORMAL|MEDIUM|LOW|LOW|LOW,True,1430,KEEP,table row #1430,E-W demand (2) still comparable to N-S (3): hold
+288.1,EW_GREEN,4,1,0,1,20.0,EW|EXTENDED|MEDIUM|LOW|EMPTY|LOW,True,1682,SWITCH,table row #1682,Extended green and N-S demand (3) >= E-W (1): switch
+293.1,NS_GREEN,5,2,2,2,0.0,NS|MIN|MEDIUM|LOW|LOW|LOW,True,150,KEEP,table row #150,Minimum green not reached: hold phase
+294.1,NS_GREEN,4,1,2,2,1.0,NS|MIN|MEDIUM|LOW|LOW|LOW,True,150,KEEP,table row #150,Minimum green not reached: hold phase
+295.1,NS_GREEN,4,1,3,3,2.0,NS|MIN|MEDIUM|LOW|LOW|LOW,True,150,KEEP,table row #150,Minimum green not reached: hold phase
+296.1,NS_GREEN,3,0,3,3,3.0,NS|MIN|LOW|EMPTY|LOW|LOW,True,70,KEEP,table row #70,Minimum green not reached: hold phase
+297.1,NS_GREEN,2,0,3,3,4.0,NS|MIN|LOW|EMPTY|LOW|LOW,True,70,KEEP,table row #70,Minimum green not reached: hold phase
+298.1,NS_GREEN,2,0,3,3,5.0,NS|MIN|LOW|EMPTY|LOW|LOW,True,70,KEEP,table row #70,Minimum green not reached: hold phase
+299.1,NS_GREEN,1,0,3,3,6.0,NS|NORMAL|LOW|EMPTY|LOW|LOW,True,326,KEEP,table row #326,N-S demand (1) still comparable to E-W (2): hold
+300.1,NS_GREEN,1,0,3,3,7.0,NS|NORMAL|LOW|EMPTY|LOW|LOW,True,326,KEEP,table row #326,N-S demand (1) still comparable to E-W (2): hold
+301.1,NS_GREEN,0,0,3,3,8.0,NS|NORMAL|EMPTY|EMPTY|LOW|LOW,True,262,SWITCH,table row #262,N-S empty while E-W waits: switch
+306.1,EW_GREEN,0,0,3,5,0.0,EW|MIN|EMPTY|EMPTY|LOW|MEDIUM,True,1031,KEEP,table row #1031,Minimum green not reached: hold phase
+307.1,EW_GREEN,0,0,3,5,1.0,EW|MIN|EMPTY|EMPTY|LOW|MEDIUM,True,1031,KEEP,table row #1031,Minimum green not reached: hold phase
+308.1,EW_GREEN,0,0,2,5,2.0,EW|MIN|EMPTY|EMPTY|LOW|MEDIUM,True,1031,KEEP,table row #1031,Minimum green not reached: hold phase
+309.1,EW_GREEN,0,0,1,4,3.0,EW|MIN|EMPTY|EMPTY|LOW|MEDIUM,True,1031,KEEP,table row #1031,Minimum green not reached: hold phase
+310.1,EW_GREEN,1,0,2,3,4.0,EW|MIN|LOW|EMPTY|LOW|LOW,True,1094,KEEP,table row #1094,Minimum green not reached: hold phase
+311.1,EW_GREEN,1,0,2,3,5.0,EW|MIN|LOW|EMPTY|LOW|LOW,True,1094,KEEP,table row #1094,Minimum green not reached: hold phase
+312.1,EW_GREEN,1,0,2,2,6.0,EW|NORMAL|LOW|EMPTY|LOW|LOW,True,1350,KEEP,table row #1350,E-W demand (2) still comparable to N-S (1): hold
+313.1,EW_GREEN,1,0,1,1,7.0,EW|NORMAL|LOW|EMPTY|LOW|LOW,True,1350,KEEP,table row #1350,E-W demand (2) still comparable to N-S (1): hold
+314.1,EW_GREEN,1,0,0,2,8.0,EW|NORMAL|LOW|EMPTY|EMPTY|LOW,True,1346,KEEP,table row #1346,E-W demand (1) still comparable to N-S (1): hold
+315.1,EW_GREEN,1,0,0,1,9.0,EW|NORMAL|LOW|EMPTY|EMPTY|LOW,True,1346,KEEP,table row #1346,E-W demand (1) still comparable to N-S (1): hold
+316.1,EW_GREEN,1,0,0,2,10.0,EW|NORMAL|LOW|EMPTY|EMPTY|LOW,True,1346,KEEP,table row #1346,E-W demand (1) still comparable to N-S (1): hold
+317.1,EW_GREEN,1,0,0,1,11.0,EW|NORMAL|LOW|EMPTY|EMPTY|LOW,True,1346,KEEP,table row #1346,E-W demand (1) still comparable to N-S (1): hold
+318.1,EW_GREEN,1,0,0,1,12.0,EW|NORMAL|LOW|EMPTY|EMPTY|LOW,True,1346,KEEP,table row #1346,E-W demand (1) still comparable to N-S (1): hold
+319.1,EW_GREEN,1,0,0,1,13.0,EW|NORMAL|LOW|EMPTY|EMPTY|LOW,True,1346,KEEP,table row #1346,E-W demand (1) still comparable to N-S (1): hold
+320.1,EW_GREEN,1,1,0,0,14.0,EW|NORMAL|LOW|LOW|EMPTY|EMPTY,True,1361,SWITCH,table row #1361,E-W empty while N-S waits: switch
+325.1,NS_GREEN,1,1,4,0,0.0,NS|MIN|LOW|LOW|MEDIUM|EMPTY,True,89,KEEP,table row #89,Minimum green not reached: hold phase
+326.1,NS_GREEN,0,0,4,0,1.0,NS|MIN|EMPTY|EMPTY|MEDIUM|EMPTY,True,9,KEEP,table row #9,Minimum green not reached: hold phase
+327.1,NS_GREEN,0,0,5,0,2.0,NS|MIN|EMPTY|EMPTY|MEDIUM|EMPTY,True,9,KEEP,table row #9,Minimum green not reached: hold phase
+328.1,NS_GREEN,0,0,5,0,3.0,NS|MIN|EMPTY|EMPTY|MEDIUM|EMPTY,True,9,KEEP,table row #9,Minimum green not reached: hold phase
+329.1,NS_GREEN,0,1,5,0,4.0,NS|MIN|EMPTY|LOW|MEDIUM|EMPTY,True,25,KEEP,table row #25,Minimum green not reached: hold phase
+330.1,NS_GREEN,0,1,5,0,5.0,NS|MIN|EMPTY|LOW|MEDIUM|EMPTY,True,25,KEEP,table row #25,Minimum green not reached: hold phase
+331.1,NS_GREEN,0,1,5,0,6.0,NS|NORMAL|EMPTY|LOW|MEDIUM|EMPTY,True,281,KEEP,table row #281,N-S demand (1) still comparable to E-W (2): hold
+332.1,NS_GREEN,1,0,5,0,7.0,NS|NORMAL|LOW|EMPTY|MEDIUM|EMPTY,True,329,KEEP,table row #329,N-S demand (1) still comparable to E-W (2): hold
+333.1,NS_GREEN,1,0,5,0,8.0,NS|NORMAL|LOW|EMPTY|MEDIUM|EMPTY,True,329,KEEP,table row #329,N-S demand (1) still comparable to E-W (2): hold
+334.1,NS_GREEN,2,0,6,0,9.0,NS|NORMAL|LOW|EMPTY|MEDIUM|EMPTY,True,329,KEEP,table row #329,N-S demand (1) still comparable to E-W (2): hold
+335.1,NS_GREEN,1,0,6,1,10.0,NS|NORMAL|LOW|EMPTY|MEDIUM|LOW,True,330,SWITCH,table row #330,E-W demand (3) well above N-S (1): switch
+340.1,EW_GREEN,3,0,8,1,0.0,EW|MIN|LOW|EMPTY|HIGH|LOW,True,1102,KEEP,table row #1102,Minimum green not reached: hold phase
+341.1,EW_GREEN,3,0,7,0,1.0,EW|MIN|LOW|EMPTY|MEDIUM|EMPTY,True,1097,KEEP,table row #1097,Minimum green not reached: hold phase
+342.1,EW_GREEN,3,0,6,0,2.0,EW|MIN|LOW|EMPTY|MEDIUM|EMPTY,True,1097,KEEP,table row #1097,Minimum green not reached: hold phase
+343.1,EW_GREEN,3,0,6,0,3.0,EW|MIN|LOW|EMPTY|MEDIUM|EMPTY,True,1097,KEEP,table row #1097,Minimum green not reached: hold phase
+344.1,EW_GREEN,4,0,5,0,4.0,EW|MIN|MEDIUM|EMPTY|MEDIUM|EMPTY,True,1161,KEEP,table row #1161,Minimum green not reached: hold phase
+345.1,EW_GREEN,4,0,6,0,5.0,EW|MIN|MEDIUM|EMPTY|MEDIUM|EMPTY,True,1161,KEEP,table row #1161,Minimum green not reached: hold phase
+346.1,EW_GREEN,4,0,5,0,6.0,EW|NORMAL|MEDIUM|EMPTY|MEDIUM|EMPTY,True,1417,KEEP,table row #1417,E-W demand (2) still comparable to N-S (2): hold
+347.1,EW_GREEN,4,0,4,1,7.0,EW|NORMAL|MEDIUM|EMPTY|MEDIUM|LOW,True,1418,KEEP,table row #1418,E-W demand (3) still comparable to N-S (2): hold
+348.1,EW_GREEN,4,0,4,1,8.0,EW|NORMAL|MEDIUM|EMPTY|MEDIUM|LOW,True,1418,KEEP,table row #1418,E-W demand (3) still comparable to N-S (2): hold
+349.1,EW_GREEN,4,0,3,1,9.0,EW|NORMAL|MEDIUM|EMPTY|LOW|LOW,True,1414,KEEP,table row #1414,E-W demand (2) still comparable to N-S (2): hold
+350.1,EW_GREEN,4,0,3,0,10.0,EW|NORMAL|MEDIUM|EMPTY|LOW|EMPTY,True,1413,KEEP,table row #1413,E-W demand (1) still comparable to N-S (2): hold
+351.1,EW_GREEN,4,0,2,0,11.0,EW|NORMAL|MEDIUM|EMPTY|LOW|EMPTY,True,1413,KEEP,table row #1413,E-W demand (1) still comparable to N-S (2): hold
+352.1,EW_GREEN,4,0,2,0,12.0,EW|NORMAL|MEDIUM|EMPTY|LOW|EMPTY,True,1413,KEEP,table row #1413,E-W demand (1) still comparable to N-S (2): hold
+353.1,EW_GREEN,4,0,1,0,13.0,EW|NORMAL|MEDIUM|EMPTY|LOW|EMPTY,True,1413,KEEP,table row #1413,E-W demand (1) still comparable to N-S (2): hold
+354.1,EW_GREEN,4,0,0,0,14.0,EW|NORMAL|MEDIUM|EMPTY|EMPTY|EMPTY,True,1409,SWITCH,table row #1409,E-W empty while N-S waits: switch
+359.1,NS_GREEN,5,0,1,3,0.0,NS|MIN|MEDIUM|EMPTY|LOW|LOW,True,134,KEEP,table row #134,Minimum green not reached: hold phase
+360.1,NS_GREEN,4,1,2,4,1.0,NS|MIN|MEDIUM|LOW|LOW|MEDIUM,True,151,KEEP,table row #151,Minimum green not reached: hold phase
+361.1,NS_GREEN,3,1,2,5,2.0,NS|MIN|LOW|LOW|LOW|MEDIUM,True,87,KEEP,table row #87,Minimum green not reached: hold phase
+362.1,NS_GREEN,2,2,3,5,3.0,NS|MIN|LOW|LOW|LOW|MEDIUM,True,87,KEEP,table row #87,Minimum green not reached: hold phase
+363.1,NS_GREEN,2,1,4,5,4.0,NS|MIN|LOW|LOW|MEDIUM|MEDIUM,True,91,KEEP,table row #91,Minimum green not reached: hold phase
+364.1,NS_GREEN,2,1,4,5,5.0,NS|MIN|LOW|LOW|MEDIUM|MEDIUM,True,91,KEEP,table row #91,Minimum green not reached: hold phase
+365.1,NS_GREEN,2,0,4,5,6.0,NS|NORMAL|LOW|EMPTY|MEDIUM|MEDIUM,True,331,SWITCH,table row #331,E-W demand (4) well above N-S (1): switch
+366.1,NS_GREEN,2,0,4,5,7.0,NS|NORMAL|LOW|EMPTY|MEDIUM|MEDIUM,True,331,SWITCH,table row #331,E-W demand (4) well above N-S (1): switch
+371.1,EW_GREEN,3,1,4,7,0.0,EW|MIN|LOW|LOW|MEDIUM|MEDIUM,True,1115,KEEP,table row #1115,Minimum green not reached: hold phase
+372.1,EW_GREEN,3,2,2,6,1.0,EW|MIN|LOW|LOW|LOW|MEDIUM,True,1111,KEEP,table row #1111,Minimum green not reached: hold phase
+373.1,EW_GREEN,4,2,2,5,2.0,EW|MIN|MEDIUM|LOW|LOW|MEDIUM,True,1175,KEEP,table row #1175,Minimum green not reached: hold phase
+374.1,EW_GREEN,4,2,2,7,3.0,EW|MIN|MEDIUM|LOW|LOW|MEDIUM,True,1175,KEEP,table row #1175,Minimum green not reached: hold phase
+375.1,EW_GREEN,4,2,1,7,4.0,EW|MIN|MEDIUM|LOW|LOW|MEDIUM,True,1175,KEEP,table row #1175,Minimum green not reached: hold phase
+376.1,EW_GREEN,4,2,1,6,5.0,EW|MIN|MEDIUM|LOW|LOW|MEDIUM,True,1175,KEEP,table row #1175,Minimum green not reached: hold phase
+377.1,EW_GREEN,4,2,0,5,6.0,EW|NORMAL|MEDIUM|LOW|EMPTY|MEDIUM,True,1427,KEEP,table row #1427,E-W demand (2) still comparable to N-S (3): hold
+378.1,EW_GREEN,4,2,0,5,7.0,EW|NORMAL|MEDIUM|LOW|EMPTY|MEDIUM,True,1427,KEEP,table row #1427,E-W demand (2) still comparable to N-S (3): hold
+379.1,EW_GREEN,4,2,0,4,8.0,EW|NORMAL|MEDIUM|LOW|EMPTY|MEDIUM,True,1427,KEEP,table row #1427,E-W demand (2) still comparable to N-S (3): hold
+380.1,EW_GREEN,4,2,0,4,9.0,EW|NORMAL|MEDIUM|LOW|EMPTY|MEDIUM,True,1427,KEEP,table row #1427,E-W demand (2) still comparable to N-S (3): hold
+381.1,EW_GREEN,4,2,0,4,10.0,EW|NORMAL|MEDIUM|LOW|EMPTY|MEDIUM,True,1427,KEEP,table row #1427,E-W demand (2) still comparable to N-S (3): hold
+382.1,EW_GREEN,4,2,0,3,11.0,EW|NORMAL|MEDIUM|LOW|EMPTY|LOW,True,1426,SWITCH,table row #1426,N-S demand (3) well above E-W (1): switch
+387.1,NS_GREEN,4,2,1,4,0.0,NS|MIN|MEDIUM|LOW|LOW|MEDIUM,True,151,KEEP,table row #151,Minimum green not reached: hold phase
+388.1,NS_GREEN,3,1,1,5,1.0,NS|MIN|LOW|LOW|LOW|MEDIUM,True,87,KEEP,table row #87,Minimum green not reached: hold phase
+389.1,NS_GREEN,2,0,2,5,2.0,NS|MIN|LOW|EMPTY|LOW|MEDIUM,True,71,KEEP,table row #71,Minimum green not reached: hold phase
+390.1,NS_GREEN,1,0,2,5,3.0,NS|MIN|LOW|EMPTY|LOW|MEDIUM,True,71,KEEP,table row #71,Minimum green not reached: hold phase
+391.1,NS_GREEN,0,0,2,5,4.0,NS|MIN|EMPTY|EMPTY|LOW|MEDIUM,True,7,KEEP,table row #7,Minimum green not reached: hold phase
+392.1,NS_GREEN,0,0,2,6,5.0,NS|MIN|EMPTY|EMPTY|LOW|MEDIUM,True,7,KEEP,table row #7,Minimum green not reached: hold phase
+393.1,NS_GREEN,0,0,3,6,6.0,NS|NORMAL|EMPTY|EMPTY|LOW|MEDIUM,True,263,SWITCH,table row #263,N-S empty while E-W waits: switch
+394.1,NS_GREEN,0,0,3,6,7.0,NS|NORMAL|EMPTY|EMPTY|LOW|MEDIUM,True,263,SWITCH,table row #263,N-S empty while E-W waits: switch
+399.1,EW_GREEN,3,3,5,6,0.0,EW|MIN|LOW|LOW|MEDIUM|MEDIUM,True,1115,KEEP,table row #1115,Minimum green not reached: hold phase
+400.1,EW_GREEN,4,3,4,5,1.0,EW|MIN|MEDIUM|LOW|MEDIUM|MEDIUM,True,1179,KEEP,table row #1179,Minimum green not reached: hold phase
+401.1,EW_GREEN,4,3,3,4,2.0,EW|MIN|MEDIUM|LOW|LOW|MEDIUM,True,1175,KEEP,table row #1175,Minimum green not reached: hold phase
+402.1,EW_GREEN,4,3,2,3,3.0,EW|MIN|MEDIUM|LOW|LOW|LOW,True,1174,KEEP,table row #1174,Minimum green not reached: hold phase
+403.1,EW_GREEN,5,3,1,2,4.0,EW|MIN|MEDIUM|LOW|LOW|LOW,True,1174,KEEP,table row #1174,Minimum green not reached: hold phase
+404.1,EW_GREEN,5,3,1,3,5.0,EW|MIN|MEDIUM|LOW|LOW|LOW,True,1174,KEEP,table row #1174,Minimum green not reached: hold phase
+405.1,EW_GREEN,5,3,0,2,6.0,EW|NORMAL|MEDIUM|LOW|EMPTY|LOW,True,1426,SWITCH,table row #1426,N-S demand (3) well above E-W (1): switch
+406.1,EW_GREEN,5,3,0,1,7.0,EW|NORMAL|MEDIUM|LOW|EMPTY|LOW,True,1426,SWITCH,table row #1426,N-S demand (3) well above E-W (1): switch
+411.1,NS_GREEN,7,4,0,2,0.0,NS|MIN|MEDIUM|MEDIUM|EMPTY|LOW,True,162,KEEP,table row #162,Minimum green not reached: hold phase
+412.1,NS_GREEN,5,4,0,3,1.0,NS|MIN|MEDIUM|MEDIUM|EMPTY|LOW,True,162,KEEP,table row #162,Minimum green not reached: hold phase
+413.1,NS_GREEN,5,4,0,3,2.0,NS|MIN|MEDIUM|MEDIUM|EMPTY|LOW,True,162,KEEP,table row #162,Minimum green not reached: hold phase
+414.1,NS_GREEN,4,4,0,3,3.0,NS|MIN|MEDIUM|MEDIUM|EMPTY|LOW,True,162,KEEP,table row #162,Minimum green not reached: hold phase
+415.1,NS_GREEN,3,4,2,3,4.0,NS|MIN|LOW|MEDIUM|LOW|LOW,True,102,KEEP,table row #102,Minimum green not reached: hold phase
+416.1,NS_GREEN,2,4,3,3,5.0,NS|MIN|LOW|MEDIUM|LOW|LOW,True,102,KEEP,table row #102,Minimum green not reached: hold phase
+417.1,NS_GREEN,2,3,3,3,6.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+418.1,NS_GREEN,2,2,3,3,7.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+419.1,NS_GREEN,2,2,3,4,8.0,NS|NORMAL|LOW|LOW|LOW|MEDIUM,True,343,KEEP,table row #343,N-S demand (2) still comparable to E-W (3): hold
+420.1,NS_GREEN,2,1,3,4,9.0,NS|NORMAL|LOW|LOW|LOW|MEDIUM,True,343,KEEP,table row #343,N-S demand (2) still comparable to E-W (3): hold
+421.1,NS_GREEN,4,1,3,4,10.0,NS|NORMAL|MEDIUM|LOW|LOW|MEDIUM,True,407,KEEP,table row #407,N-S demand (3) still comparable to E-W (3): hold
+422.1,NS_GREEN,3,2,3,4,11.0,NS|NORMAL|LOW|LOW|LOW|MEDIUM,True,343,KEEP,table row #343,N-S demand (2) still comparable to E-W (3): hold
+423.1,NS_GREEN,3,2,3,4,12.0,NS|NORMAL|LOW|LOW|LOW|MEDIUM,True,343,KEEP,table row #343,N-S demand (2) still comparable to E-W (3): hold
+424.1,NS_GREEN,3,1,4,4,13.0,NS|NORMAL|LOW|LOW|MEDIUM|MEDIUM,True,347,SWITCH,table row #347,E-W demand (4) well above N-S (2): switch
+429.1,EW_GREEN,4,1,5,4,0.0,EW|MIN|MEDIUM|LOW|MEDIUM|MEDIUM,True,1179,KEEP,table row #1179,Minimum green not reached: hold phase
+430.1,EW_GREEN,4,2,4,3,1.0,EW|MIN|MEDIUM|LOW|MEDIUM|LOW,True,1178,KEEP,table row #1178,Minimum green not reached: hold phase
+431.1,EW_GREEN,5,2,3,2,2.0,EW|MIN|MEDIUM|LOW|LOW|LOW,True,1174,KEEP,table row #1174,Minimum green not reached: hold phase
+432.1,EW_GREEN,5,3,2,1,3.0,EW|MIN|MEDIUM|LOW|LOW|LOW,True,1174,KEEP,table row #1174,Minimum green not reached: hold phase
+433.1,EW_GREEN,6,4,2,1,4.0,EW|MIN|MEDIUM|MEDIUM|LOW|LOW,True,1190,KEEP,table row #1190,Minimum green not reached: hold phase
+434.1,EW_GREEN,6,4,1,0,5.0,EW|MIN|MEDIUM|MEDIUM|LOW|EMPTY,True,1189,KEEP,table row #1189,Minimum green not reached: hold phase
+435.1,EW_GREEN,6,5,1,0,6.0,EW|NORMAL|MEDIUM|MEDIUM|LOW|EMPTY,True,1445,SWITCH,table row #1445,N-S demand (4) well above E-W (1): switch
+436.1,EW_GREEN,7,5,0,0,7.0,EW|NORMAL|MEDIUM|MEDIUM|EMPTY|EMPTY,True,1441,SWITCH,table row #1441,E-W empty while N-S waits: switch
+441.1,NS_GREEN,9,9,1,0,0.0,NS|MIN|HIGH|HIGH|LOW|EMPTY,True,245,KEEP,table row #245,Minimum green not reached: hold phase
+442.1,NS_GREEN,8,7,1,0,1.0,NS|MIN|HIGH|MEDIUM|LOW|EMPTY,True,229,KEEP,table row #229,Minimum green not reached: hold phase
+443.1,NS_GREEN,8,7,1,0,2.0,NS|MIN|HIGH|MEDIUM|LOW|EMPTY,True,229,KEEP,table row #229,Minimum green not reached: hold phase
+444.1,NS_GREEN,7,6,1,0,3.0,NS|MIN|MEDIUM|MEDIUM|LOW|EMPTY,True,165,KEEP,table row #165,Minimum green not reached: hold phase
+445.1,NS_GREEN,6,6,1,0,4.0,NS|MIN|MEDIUM|MEDIUM|LOW|EMPTY,True,165,KEEP,table row #165,Minimum green not reached: hold phase
+446.1,NS_GREEN,7,5,1,0,5.0,NS|MIN|MEDIUM|MEDIUM|LOW|EMPTY,True,165,KEEP,table row #165,Minimum green not reached: hold phase
+447.1,NS_GREEN,6,6,2,0,6.0,NS|NORMAL|MEDIUM|MEDIUM|LOW|EMPTY,True,421,KEEP,table row #421,N-S demand (4) still comparable to E-W (1): hold
+448.1,NS_GREEN,5,5,3,0,7.0,NS|NORMAL|MEDIUM|MEDIUM|LOW|EMPTY,True,421,KEEP,table row #421,N-S demand (4) still comparable to E-W (1): hold
+449.1,NS_GREEN,5,4,3,1,8.0,NS|NORMAL|MEDIUM|MEDIUM|LOW|LOW,True,422,KEEP,table row #422,N-S demand (4) still comparable to E-W (2): hold
+450.1,NS_GREEN,5,4,3,1,9.0,NS|NORMAL|MEDIUM|MEDIUM|LOW|LOW,True,422,KEEP,table row #422,N-S demand (4) still comparable to E-W (2): hold
+451.1,NS_GREEN,4,4,3,2,10.0,NS|NORMAL|MEDIUM|MEDIUM|LOW|LOW,True,422,KEEP,table row #422,N-S demand (4) still comparable to E-W (2): hold
+452.1,NS_GREEN,5,3,3,2,11.0,NS|NORMAL|MEDIUM|LOW|LOW|LOW,True,406,KEEP,table row #406,N-S demand (3) still comparable to E-W (2): hold
+453.1,NS_GREEN,4,3,3,2,12.0,NS|NORMAL|MEDIUM|LOW|LOW|LOW,True,406,KEEP,table row #406,N-S demand (3) still comparable to E-W (2): hold
+454.1,NS_GREEN,5,2,3,2,13.0,NS|NORMAL|MEDIUM|LOW|LOW|LOW,True,406,KEEP,table row #406,N-S demand (3) still comparable to E-W (2): hold
+455.1,NS_GREEN,4,2,3,2,14.0,NS|NORMAL|MEDIUM|LOW|LOW|LOW,True,406,KEEP,table row #406,N-S demand (3) still comparable to E-W (2): hold
+456.1,NS_GREEN,4,2,3,2,15.0,NS|NORMAL|MEDIUM|LOW|LOW|LOW,True,406,KEEP,table row #406,N-S demand (3) still comparable to E-W (2): hold
+457.1,NS_GREEN,5,2,3,3,16.0,NS|NORMAL|MEDIUM|LOW|LOW|LOW,True,406,KEEP,table row #406,N-S demand (3) still comparable to E-W (2): hold
+458.1,NS_GREEN,5,1,3,3,17.0,NS|NORMAL|MEDIUM|LOW|LOW|LOW,True,406,KEEP,table row #406,N-S demand (3) still comparable to E-W (2): hold
+459.1,NS_GREEN,6,1,3,3,18.0,NS|NORMAL|MEDIUM|LOW|LOW|LOW,True,406,KEEP,table row #406,N-S demand (3) still comparable to E-W (2): hold
+460.1,NS_GREEN,6,1,3,3,19.0,NS|NORMAL|MEDIUM|LOW|LOW|LOW,True,406,KEEP,table row #406,N-S demand (3) still comparable to E-W (2): hold
+461.1,NS_GREEN,5,1,3,3,20.0,NS|EXTENDED|MEDIUM|LOW|LOW|LOW,True,662,KEEP,table row #662,N-S still heavier (3 vs 2): extend green
+462.1,NS_GREEN,5,1,3,3,21.0,NS|EXTENDED|MEDIUM|LOW|LOW|LOW,True,662,KEEP,table row #662,N-S still heavier (3 vs 2): extend green
+463.1,NS_GREEN,6,0,3,3,22.0,NS|EXTENDED|MEDIUM|EMPTY|LOW|LOW,True,646,SWITCH,table row #646,Extended green and E-W demand (2) >= N-S (2): switch
+468.1,EW_GREEN,8,1,3,3,0.0,EW|MIN|HIGH|LOW|LOW|LOW,True,1238,KEEP,table row #1238,Minimum green not reached: hold phase
+469.1,EW_GREEN,10,1,2,2,1.0,EW|MIN|HIGH|LOW|LOW|LOW,True,1238,KEEP,table row #1238,Minimum green not reached: hold phase
+470.1,EW_GREEN,10,1,1,1,2.0,EW|MIN|HIGH|LOW|LOW|LOW,True,1238,KEEP,table row #1238,Minimum green not reached: hold phase
+471.1,EW_GREEN,10,1,0,0,3.0,EW|MIN|HIGH|LOW|EMPTY|EMPTY,True,1233,KEEP,table row #1233,Minimum green not reached: hold phase
+472.1,EW_GREEN,10,1,1,0,4.0,EW|MIN|HIGH|LOW|LOW|EMPTY,True,1237,KEEP,table row #1237,Minimum green not reached: hold phase
+473.1,EW_GREEN,10,1,1,0,5.0,EW|MIN|HIGH|LOW|LOW|EMPTY,True,1237,KEEP,table row #1237,Minimum green not reached: hold phase
+474.1,EW_GREEN,11,2,1,0,6.0,EW|NORMAL|HIGH|LOW|LOW|EMPTY,True,1493,SWITCH,table row #1493,N-S demand (4) well above E-W (1): switch
+475.1,EW_GREEN,11,2,1,1,7.0,EW|NORMAL|HIGH|LOW|LOW|LOW,True,1494,SWITCH,table row #1494,N-S demand (4) well above E-W (2): switch
+480.1,NS_GREEN,12,4,2,2,0.0,NS|MIN|HIGH|MEDIUM|LOW|LOW,True,230,KEEP,table row #230,Minimum green not reached: hold phase
+481.1,NS_GREEN,11,3,2,2,1.0,NS|MIN|HIGH|LOW|LOW|LOW,True,214,KEEP,table row #214,Minimum green not reached: hold phase
+482.1,NS_GREEN,11,2,2,2,2.0,NS|MIN|HIGH|LOW|LOW|LOW,True,214,KEEP,table row #214,Minimum green not reached: hold phase
+483.1,NS_GREEN,10,1,2,2,3.0,NS|MIN|HIGH|LOW|LOW|LOW,True,214,KEEP,table row #214,Minimum green not reached: hold phase
+484.1,NS_GREEN,9,1,2,2,4.0,NS|MIN|HIGH|LOW|LOW|LOW,True,214,KEEP,table row #214,Minimum green not reached: hold phase
+485.1,NS_GREEN,9,0,2,2,5.0,NS|MIN|HIGH|EMPTY|LOW|LOW,True,198,KEEP,table row #198,Minimum green not reached: hold phase
+486.1,NS_GREEN,10,0,2,2,6.0,NS|NORMAL|HIGH|EMPTY|LOW|LOW,True,454,KEEP,table row #454,N-S demand (3) still comparable to E-W (2): hold
+487.1,NS_GREEN,9,0,3,2,7.0,NS|NORMAL|HIGH|EMPTY|LOW|LOW,True,454,KEEP,table row #454,N-S demand (3) still comparable to E-W (2): hold
+488.1,NS_GREEN,8,1,3,2,8.0,NS|NORMAL|HIGH|LOW|LOW|LOW,True,470,KEEP,table row #470,N-S demand (4) still comparable to E-W (2): hold
+489.1,NS_GREEN,9,1,4,3,9.0,NS|NORMAL|HIGH|LOW|MEDIUM|LOW,True,474,KEEP,table row #474,N-S demand (4) still comparable to E-W (3): hold
+490.1,NS_GREEN,8,1,4,4,10.0,NS|NORMAL|HIGH|LOW|MEDIUM|MEDIUM,True,475,KEEP,table row #475,N-S demand (4) still comparable to E-W (4): hold
+491.1,NS_GREEN,7,1,4,4,11.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|MEDIUM,True,411,KEEP,table row #411,N-S demand (3) still comparable to E-W (4): hold
+492.1,NS_GREEN,7,1,4,4,12.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|MEDIUM,True,411,KEEP,table row #411,N-S demand (3) still comparable to E-W (4): hold
+493.1,NS_GREEN,6,2,4,4,13.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|MEDIUM,True,411,KEEP,table row #411,N-S demand (3) still comparable to E-W (4): hold
+494.1,NS_GREEN,5,1,4,4,14.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|MEDIUM,True,411,KEEP,table row #411,N-S demand (3) still comparable to E-W (4): hold
+495.1,NS_GREEN,5,2,4,4,15.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|MEDIUM,True,411,KEEP,table row #411,N-S demand (3) still comparable to E-W (4): hold
+496.1,NS_GREEN,5,2,4,4,16.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|MEDIUM,True,411,KEEP,table row #411,N-S demand (3) still comparable to E-W (4): hold
+497.1,NS_GREEN,4,1,4,4,17.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|MEDIUM,True,411,KEEP,table row #411,N-S demand (3) still comparable to E-W (4): hold
+498.1,NS_GREEN,4,1,4,4,18.0,NS|NORMAL|MEDIUM|LOW|MEDIUM|MEDIUM,True,411,KEEP,table row #411,N-S demand (3) still comparable to E-W (4): hold
+499.1,NS_GREEN,4,0,4,4,19.0,NS|NORMAL|MEDIUM|EMPTY|MEDIUM|MEDIUM,True,395,SWITCH,table row #395,E-W demand (4) well above N-S (2): switch
+504.1,EW_GREEN,5,0,4,4,0.0,EW|MIN|MEDIUM|EMPTY|MEDIUM|MEDIUM,True,1163,KEEP,table row #1163,Minimum green not reached: hold phase
+505.1,EW_GREEN,5,0,3,3,1.0,EW|MIN|MEDIUM|EMPTY|LOW|LOW,True,1158,KEEP,table row #1158,Minimum green not reached: hold phase
+506.1,EW_GREEN,5,1,2,2,2.0,EW|MIN|MEDIUM|LOW|LOW|LOW,True,1174,KEEP,table row #1174,Minimum green not reached: hold phase
+507.1,EW_GREEN,5,2,1,1,3.0,EW|MIN|MEDIUM|LOW|LOW|LOW,True,1174,KEEP,table row #1174,Minimum green not reached: hold phase
+508.1,EW_GREEN,5,2,1,1,4.0,EW|MIN|MEDIUM|LOW|LOW|LOW,True,1174,KEEP,table row #1174,Minimum green not reached: hold phase
+509.1,EW_GREEN,5,2,0,0,5.0,EW|MIN|MEDIUM|LOW|EMPTY|EMPTY,True,1169,KEEP,table row #1169,Minimum green not reached: hold phase
+510.1,EW_GREEN,5,2,0,1,6.0,EW|NORMAL|MEDIUM|LOW|EMPTY|LOW,True,1426,SWITCH,table row #1426,N-S demand (3) well above E-W (1): switch
+511.1,EW_GREEN,5,2,2,1,7.0,EW|NORMAL|MEDIUM|LOW|LOW|LOW,True,1430,KEEP,table row #1430,E-W demand (2) still comparable to N-S (3): hold
+512.1,EW_GREEN,6,2,2,2,8.0,EW|NORMAL|MEDIUM|LOW|LOW|LOW,True,1430,KEEP,table row #1430,E-W demand (2) still comparable to N-S (3): hold
+513.1,EW_GREEN,6,2,2,1,9.0,EW|NORMAL|MEDIUM|LOW|LOW|LOW,True,1430,KEEP,table row #1430,E-W demand (2) still comparable to N-S (3): hold
+514.1,EW_GREEN,6,3,1,1,10.0,EW|NORMAL|MEDIUM|LOW|LOW|LOW,True,1430,KEEP,table row #1430,E-W demand (2) still comparable to N-S (3): hold
+515.1,EW_GREEN,6,3,0,0,11.0,EW|NORMAL|MEDIUM|LOW|EMPTY|EMPTY,True,1425,SWITCH,table row #1425,E-W empty while N-S waits: switch
+520.1,NS_GREEN,6,4,1,2,0.0,NS|MIN|MEDIUM|MEDIUM|LOW|LOW,True,166,KEEP,table row #166,Minimum green not reached: hold phase
+521.1,NS_GREEN,6,3,1,2,1.0,NS|MIN|MEDIUM|LOW|LOW|LOW,True,150,KEEP,table row #150,Minimum green not reached: hold phase
+522.1,NS_GREEN,6,2,1,2,2.0,NS|MIN|MEDIUM|LOW|LOW|LOW,True,150,KEEP,table row #150,Minimum green not reached: hold phase
+523.1,NS_GREEN,5,1,1,2,3.0,NS|MIN|MEDIUM|LOW|LOW|LOW,True,150,KEEP,table row #150,Minimum green not reached: hold phase
+524.1,NS_GREEN,4,0,1,2,4.0,NS|MIN|MEDIUM|EMPTY|LOW|LOW,True,134,KEEP,table row #134,Minimum green not reached: hold phase
+525.1,NS_GREEN,4,1,1,2,5.0,NS|MIN|MEDIUM|LOW|LOW|LOW,True,150,KEEP,table row #150,Minimum green not reached: hold phase
+526.1,NS_GREEN,3,1,1,2,6.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+527.1,NS_GREEN,2,1,1,2,7.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+528.1,NS_GREEN,2,1,1,2,8.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+529.1,NS_GREEN,1,1,1,2,9.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+530.1,NS_GREEN,0,2,1,2,10.0,NS|NORMAL|EMPTY|LOW|LOW|LOW,True,278,KEEP,table row #278,N-S demand (1) still comparable to E-W (2): hold
+531.1,NS_GREEN,0,1,1,2,11.0,NS|NORMAL|EMPTY|LOW|LOW|LOW,True,278,KEEP,table row #278,N-S demand (1) still comparable to E-W (2): hold
+532.1,NS_GREEN,0,2,2,3,12.0,NS|NORMAL|EMPTY|LOW|LOW|LOW,True,278,KEEP,table row #278,N-S demand (1) still comparable to E-W (2): hold
+533.1,NS_GREEN,0,2,2,3,13.0,NS|NORMAL|EMPTY|LOW|LOW|LOW,True,278,KEEP,table row #278,N-S demand (1) still comparable to E-W (2): hold
+534.1,NS_GREEN,0,1,2,4,14.0,NS|NORMAL|EMPTY|LOW|LOW|MEDIUM,True,279,SWITCH,table row #279,E-W demand (3) well above N-S (1): switch
+539.1,EW_GREEN,1,2,2,5,0.0,EW|MIN|LOW|LOW|LOW|MEDIUM,True,1111,KEEP,table row #1111,Minimum green not reached: hold phase
+540.1,EW_GREEN,1,2,1,4,1.0,EW|MIN|LOW|LOW|LOW|MEDIUM,True,1111,KEEP,table row #1111,Minimum green not reached: hold phase
+541.1,EW_GREEN,1,2,0,3,2.0,EW|MIN|LOW|LOW|EMPTY|LOW,True,1106,KEEP,table row #1106,Minimum green not reached: hold phase
+542.1,EW_GREEN,1,3,0,2,3.0,EW|MIN|LOW|LOW|EMPTY|LOW,True,1106,KEEP,table row #1106,Minimum green not reached: hold phase
+543.1,EW_GREEN,2,3,0,2,4.0,EW|MIN|LOW|LOW|EMPTY|LOW,True,1106,KEEP,table row #1106,Minimum green not reached: hold phase
+544.1,EW_GREEN,2,3,0,2,5.0,EW|MIN|LOW|LOW|EMPTY|LOW,True,1106,KEEP,table row #1106,Minimum green not reached: hold phase
+545.1,EW_GREEN,2,3,0,1,6.0,EW|NORMAL|LOW|LOW|EMPTY|LOW,True,1362,KEEP,table row #1362,E-W demand (1) still comparable to N-S (2): hold
+546.1,EW_GREEN,2,3,0,1,7.0,EW|NORMAL|LOW|LOW|EMPTY|LOW,True,1362,KEEP,table row #1362,E-W demand (1) still comparable to N-S (2): hold
+547.1,EW_GREEN,3,4,0,1,8.0,EW|NORMAL|LOW|MEDIUM|EMPTY|LOW,True,1378,SWITCH,table row #1378,N-S demand (3) well above E-W (1): switch
+552.1,NS_GREEN,3,4,0,1,0.0,NS|MIN|LOW|MEDIUM|EMPTY|LOW,True,98,KEEP,table row #98,Minimum green not reached: hold phase
+553.1,NS_GREEN,3,3,0,1,1.0,NS|MIN|LOW|LOW|EMPTY|LOW,True,82,KEEP,table row #82,Minimum green not reached: hold phase
+554.1,NS_GREEN,2,2,0,2,2.0,NS|MIN|LOW|LOW|EMPTY|LOW,True,82,KEEP,table row #82,Minimum green not reached: hold phase
+555.1,NS_GREEN,1,2,0,2,3.0,NS|MIN|LOW|LOW|EMPTY|LOW,True,82,KEEP,table row #82,Minimum green not reached: hold phase
+556.1,NS_GREEN,1,2,0,2,4.0,NS|MIN|LOW|LOW|EMPTY|LOW,True,82,KEEP,table row #82,Minimum green not reached: hold phase
+557.1,NS_GREEN,0,1,0,2,5.0,NS|MIN|EMPTY|LOW|EMPTY|LOW,True,18,KEEP,table row #18,Minimum green not reached: hold phase
+558.1,NS_GREEN,0,2,0,2,6.0,NS|NORMAL|EMPTY|LOW|EMPTY|LOW,True,274,KEEP,table row #274,N-S demand (1) still comparable to E-W (1): hold
+559.1,NS_GREEN,0,2,0,2,7.0,NS|NORMAL|EMPTY|LOW|EMPTY|LOW,True,274,KEEP,table row #274,N-S demand (1) still comparable to E-W (1): hold
+560.1,NS_GREEN,1,2,0,2,8.0,NS|NORMAL|LOW|LOW|EMPTY|LOW,True,338,KEEP,table row #338,N-S demand (2) still comparable to E-W (1): hold
+561.1,NS_GREEN,1,1,0,2,9.0,NS|NORMAL|LOW|LOW|EMPTY|LOW,True,338,KEEP,table row #338,N-S demand (2) still comparable to E-W (1): hold
+562.1,NS_GREEN,2,1,1,2,10.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+563.1,NS_GREEN,2,0,1,2,11.0,NS|NORMAL|LOW|EMPTY|LOW|LOW,True,326,KEEP,table row #326,N-S demand (1) still comparable to E-W (2): hold
+564.1,NS_GREEN,2,1,1,2,12.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+565.1,NS_GREEN,1,1,1,2,13.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+566.1,NS_GREEN,1,1,1,3,14.0,NS|NORMAL|LOW|LOW|LOW|LOW,True,342,KEEP,table row #342,N-S demand (2) still comparable to E-W (2): hold
+567.1,NS_GREEN,0,1,1,3,15.0,NS|NORMAL|EMPTY|LOW|LOW|LOW,True,278,KEEP,table row #278,N-S demand (1) still comparable to E-W (2): hold
+568.1,NS_GREEN,0,0,1,3,16.0,NS|NORMAL|EMPTY|EMPTY|LOW|LOW,True,262,SWITCH,table row #262,N-S empty while E-W waits: switch
+573.1,EW_GREEN,0,0,2,5,0.0,EW|MIN|EMPTY|EMPTY|LOW|MEDIUM,True,1031,KEEP,table row #1031,Minimum green not reached: hold phase
+574.1,EW_GREEN,0,0,1,4,1.0,EW|MIN|EMPTY|EMPTY|LOW|MEDIUM,True,1031,KEEP,table row #1031,Minimum green not reached: hold phase
+575.1,EW_GREEN,0,0,0,4,2.0,EW|MIN|EMPTY|EMPTY|EMPTY|MEDIUM,True,1027,KEEP,table row #1027,Minimum green not reached: hold phase
+576.1,EW_GREEN,0,0,0,3,3.0,EW|MIN|EMPTY|EMPTY|EMPTY|LOW,True,1026,KEEP,table row #1026,Minimum green not reached: hold phase
+577.1,EW_GREEN,0,0,0,2,4.0,EW|MIN|EMPTY|EMPTY|EMPTY|LOW,True,1026,KEEP,table row #1026,Minimum green not reached: hold phase
+578.1,EW_GREEN,1,0,0,1,5.0,EW|MIN|LOW|EMPTY|EMPTY|LOW,True,1090,KEEP,table row #1090,Minimum green not reached: hold phase
+579.1,EW_GREEN,1,2,1,1,6.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+580.1,EW_GREEN,1,2,2,0,7.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+581.1,EW_GREEN,1,2,2,1,8.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+582.1,EW_GREEN,1,2,1,1,9.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+583.1,EW_GREEN,1,2,1,1,10.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+584.1,EW_GREEN,1,2,0,1,11.0,EW|NORMAL|LOW|LOW|EMPTY|LOW,True,1362,KEEP,table row #1362,E-W demand (1) still comparable to N-S (2): hold
+585.1,EW_GREEN,1,2,1,0,12.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+586.1,EW_GREEN,2,2,1,0,13.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+587.1,EW_GREEN,2,3,1,0,14.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+588.1,EW_GREEN,2,3,1,0,15.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+589.1,EW_GREEN,2,3,1,0,16.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+590.1,EW_GREEN,2,3,1,0,17.0,EW|NORMAL|LOW|LOW|LOW|EMPTY,True,1365,KEEP,table row #1365,E-W demand (1) still comparable to N-S (2): hold
+591.1,EW_GREEN,3,3,1,1,18.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+592.1,EW_GREEN,3,3,2,1,19.0,EW|NORMAL|LOW|LOW|LOW|LOW,True,1366,KEEP,table row #1366,E-W demand (2) still comparable to N-S (2): hold
+593.1,EW_GREEN,3,3,2,1,20.0,EW|EXTENDED|LOW|LOW|LOW|LOW,True,1622,SWITCH,table row #1622,Extended green and N-S demand (2) >= E-W (2): switch
+598.1,NS_GREEN,4,4,2,2,0.0,NS|MIN|MEDIUM|MEDIUM|LOW|LOW,True,166,KEEP,table row #166,Minimum green not reached: hold phase
+599.1,NS_GREEN,2,3,3,2,1.0,NS|MIN|LOW|LOW|LOW|LOW,True,86,KEEP,table row #86,Minimum green not reached: hold phase

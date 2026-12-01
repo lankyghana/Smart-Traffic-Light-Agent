@@ -1,0 +1,7 @@
+scenario,density,avg_wait_s,max_wait_s,avg_queue_len,vehicles_per_min,congestion_time_s,vehicles_processed
+balanced,2,-52.5,-23.2,-53.0,1.7,-100.0,1.7
+balanced,4,-35.2,-27.8,-35.5,1.0,-89.5,1.0
+ns_heavy,4,-81.0,-59.4,-81.7,7.3,-97.1,7.3
+one_way_peak,3,-70.0,-52.5,-70.7,2.7,-97.6,2.7
+rush_hour,4,-59.0,-37.9,-59.8,1.1,-94.6,1.1
+balanced,5,-19.0,-3.0,-18.9,0.1,-31.0,0.1

@@ -1,0 +1,5 @@
+pygame>=2.5
+pandas>=2.0
+matplotlib>=3.7
+pytest>=7.4
+numpy>=1.24

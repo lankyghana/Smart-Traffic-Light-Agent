@@ -1,0 +1,2049 @@
+id,phase,timer,north,south,east,west,action,rationale
+1,NS,MIN,EMPTY,EMPTY,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+2,NS,MIN,EMPTY,EMPTY,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+3,NS,MIN,EMPTY,EMPTY,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+4,NS,MIN,EMPTY,EMPTY,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+5,NS,MIN,EMPTY,EMPTY,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+6,NS,MIN,EMPTY,EMPTY,LOW,LOW,KEEP,Minimum green not reached: hold phase
+7,NS,MIN,EMPTY,EMPTY,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+8,NS,MIN,EMPTY,EMPTY,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+9,NS,MIN,EMPTY,EMPTY,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+10,NS,MIN,EMPTY,EMPTY,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+11,NS,MIN,EMPTY,EMPTY,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+12,NS,MIN,EMPTY,EMPTY,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+13,NS,MIN,EMPTY,EMPTY,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+14,NS,MIN,EMPTY,EMPTY,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+15,NS,MIN,EMPTY,EMPTY,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+16,NS,MIN,EMPTY,EMPTY,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+17,NS,MIN,EMPTY,LOW,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+18,NS,MIN,EMPTY,LOW,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+19,NS,MIN,EMPTY,LOW,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+20,NS,MIN,EMPTY,LOW,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+21,NS,MIN,EMPTY,LOW,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+22,NS,MIN,EMPTY,LOW,LOW,LOW,KEEP,Minimum green not reached: hold phase
+23,NS,MIN,EMPTY,LOW,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+24,NS,MIN,EMPTY,LOW,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+25,NS,MIN,EMPTY,LOW,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+26,NS,MIN,EMPTY,LOW,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+27,NS,MIN,EMPTY,LOW,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+28,NS,MIN,EMPTY,LOW,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+29,NS,MIN,EMPTY,LOW,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+30,NS,MIN,EMPTY,LOW,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+31,NS,MIN,EMPTY,LOW,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+32,NS,MIN,EMPTY,LOW,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+33,NS,MIN,EMPTY,MEDIUM,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+34,NS,MIN,EMPTY,MEDIUM,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+35,NS,MIN,EMPTY,MEDIUM,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+36,NS,MIN,EMPTY,MEDIUM,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+37,NS,MIN,EMPTY,MEDIUM,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+38,NS,MIN,EMPTY,MEDIUM,LOW,LOW,KEEP,Minimum green not reached: hold phase
+39,NS,MIN,EMPTY,MEDIUM,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+40,NS,MIN,EMPTY,MEDIUM,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+41,NS,MIN,EMPTY,MEDIUM,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+42,NS,MIN,EMPTY,MEDIUM,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+43,NS,MIN,EMPTY,MEDIUM,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+44,NS,MIN,EMPTY,MEDIUM,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+45,NS,MIN,EMPTY,MEDIUM,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+46,NS,MIN,EMPTY,MEDIUM,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+47,NS,MIN,EMPTY,MEDIUM,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+48,NS,MIN,EMPTY,MEDIUM,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+49,NS,MIN,EMPTY,HIGH,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+50,NS,MIN,EMPTY,HIGH,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+51,NS,MIN,EMPTY,HIGH,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+52,NS,MIN,EMPTY,HIGH,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+53,NS,MIN,EMPTY,HIGH,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+54,NS,MIN,EMPTY,HIGH,LOW,LOW,KEEP,Minimum green not reached: hold phase
+55,NS,MIN,EMPTY,HIGH,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+56,NS,MIN,EMPTY,HIGH,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+57,NS,MIN,EMPTY,HIGH,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+58,NS,MIN,EMPTY,HIGH,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+59,NS,MIN,EMPTY,HIGH,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+60,NS,MIN,EMPTY,HIGH,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+61,NS,MIN,EMPTY,HIGH,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+62,NS,MIN,EMPTY,HIGH,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+63,NS,MIN,EMPTY,HIGH,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+64,NS,MIN,EMPTY,HIGH,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+65,NS,MIN,LOW,EMPTY,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+66,NS,MIN,LOW,EMPTY,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+67,NS,MIN,LOW,EMPTY,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+68,NS,MIN,LOW,EMPTY,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+69,NS,MIN,LOW,EMPTY,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+70,NS,MIN,LOW,EMPTY,LOW,LOW,KEEP,Minimum green not reached: hold phase
+71,NS,MIN,LOW,EMPTY,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+72,NS,MIN,LOW,EMPTY,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+73,NS,MIN,LOW,EMPTY,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+74,NS,MIN,LOW,EMPTY,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+75,NS,MIN,LOW,EMPTY,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+76,NS,MIN,LOW,EMPTY,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+77,NS,MIN,LOW,EMPTY,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+78,NS,MIN,LOW,EMPTY,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+79,NS,MIN,LOW,EMPTY,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+80,NS,MIN,LOW,EMPTY,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+81,NS,MIN,LOW,LOW,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+82,NS,MIN,LOW,LOW,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+83,NS,MIN,LOW,LOW,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+84,NS,MIN,LOW,LOW,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+85,NS,MIN,LOW,LOW,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+86,NS,MIN,LOW,LOW,LOW,LOW,KEEP,Minimum green not reached: hold phase
+87,NS,MIN,LOW,LOW,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+88,NS,MIN,LOW,LOW,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+89,NS,MIN,LOW,LOW,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+90,NS,MIN,LOW,LOW,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+91,NS,MIN,LOW,LOW,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+92,NS,MIN,LOW,LOW,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+93,NS,MIN,LOW,LOW,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+94,NS,MIN,LOW,LOW,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+95,NS,MIN,LOW,LOW,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+96,NS,MIN,LOW,LOW,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+97,NS,MIN,LOW,MEDIUM,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+98,NS,MIN,LOW,MEDIUM,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+99,NS,MIN,LOW,MEDIUM,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+100,NS,MIN,LOW,MEDIUM,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+101,NS,MIN,LOW,MEDIUM,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+102,NS,MIN,LOW,MEDIUM,LOW,LOW,KEEP,Minimum green not reached: hold phase
+103,NS,MIN,LOW,MEDIUM,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+104,NS,MIN,LOW,MEDIUM,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+105,NS,MIN,LOW,MEDIUM,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+106,NS,MIN,LOW,MEDIUM,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+107,NS,MIN,LOW,MEDIUM,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+108,NS,MIN,LOW,MEDIUM,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+109,NS,MIN,LOW,MEDIUM,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+110,NS,MIN,LOW,MEDIUM,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+111,NS,MIN,LOW,MEDIUM,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+112,NS,MIN,LOW,MEDIUM,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+113,NS,MIN,LOW,HIGH,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+114,NS,MIN,LOW,HIGH,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+115,NS,MIN,LOW,HIGH,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+116,NS,MIN,LOW,HIGH,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+117,NS,MIN,LOW,HIGH,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+118,NS,MIN,LOW,HIGH,LOW,LOW,KEEP,Minimum green not reached: hold phase
+119,NS,MIN,LOW,HIGH,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+120,NS,MIN,LOW,HIGH,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+121,NS,MIN,LOW,HIGH,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+122,NS,MIN,LOW,HIGH,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+123,NS,MIN,LOW,HIGH,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+124,NS,MIN,LOW,HIGH,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+125,NS,MIN,LOW,HIGH,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+126,NS,MIN,LOW,HIGH,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+127,NS,MIN,LOW,HIGH,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+128,NS,MIN,LOW,HIGH,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+129,NS,MIN,MEDIUM,EMPTY,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+130,NS,MIN,MEDIUM,EMPTY,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+131,NS,MIN,MEDIUM,EMPTY,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+132,NS,MIN,MEDIUM,EMPTY,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+133,NS,MIN,MEDIUM,EMPTY,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+134,NS,MIN,MEDIUM,EMPTY,LOW,LOW,KEEP,Minimum green not reached: hold phase
+135,NS,MIN,MEDIUM,EMPTY,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+136,NS,MIN,MEDIUM,EMPTY,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+137,NS,MIN,MEDIUM,EMPTY,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+138,NS,MIN,MEDIUM,EMPTY,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+139,NS,MIN,MEDIUM,EMPTY,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+140,NS,MIN,MEDIUM,EMPTY,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+141,NS,MIN,MEDIUM,EMPTY,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+142,NS,MIN,MEDIUM,EMPTY,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+143,NS,MIN,MEDIUM,EMPTY,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+144,NS,MIN,MEDIUM,EMPTY,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+145,NS,MIN,MEDIUM,LOW,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+146,NS,MIN,MEDIUM,LOW,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+147,NS,MIN,MEDIUM,LOW,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+148,NS,MIN,MEDIUM,LOW,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+149,NS,MIN,MEDIUM,LOW,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+150,NS,MIN,MEDIUM,LOW,LOW,LOW,KEEP,Minimum green not reached: hold phase
+151,NS,MIN,MEDIUM,LOW,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+152,NS,MIN,MEDIUM,LOW,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+153,NS,MIN,MEDIUM,LOW,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+154,NS,MIN,MEDIUM,LOW,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+155,NS,MIN,MEDIUM,LOW,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+156,NS,MIN,MEDIUM,LOW,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+157,NS,MIN,MEDIUM,LOW,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+158,NS,MIN,MEDIUM,LOW,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+159,NS,MIN,MEDIUM,LOW,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+160,NS,MIN,MEDIUM,LOW,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+161,NS,MIN,MEDIUM,MEDIUM,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+162,NS,MIN,MEDIUM,MEDIUM,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+163,NS,MIN,MEDIUM,MEDIUM,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+164,NS,MIN,MEDIUM,MEDIUM,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+165,NS,MIN,MEDIUM,MEDIUM,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+166,NS,MIN,MEDIUM,MEDIUM,LOW,LOW,KEEP,Minimum green not reached: hold phase
+167,NS,MIN,MEDIUM,MEDIUM,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+168,NS,MIN,MEDIUM,MEDIUM,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+169,NS,MIN,MEDIUM,MEDIUM,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+170,NS,MIN,MEDIUM,MEDIUM,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+171,NS,MIN,MEDIUM,MEDIUM,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+172,NS,MIN,MEDIUM,MEDIUM,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+173,NS,MIN,MEDIUM,MEDIUM,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+174,NS,MIN,MEDIUM,MEDIUM,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+175,NS,MIN,MEDIUM,MEDIUM,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+176,NS,MIN,MEDIUM,MEDIUM,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+177,NS,MIN,MEDIUM,HIGH,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+178,NS,MIN,MEDIUM,HIGH,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+179,NS,MIN,MEDIUM,HIGH,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+180,NS,MIN,MEDIUM,HIGH,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+181,NS,MIN,MEDIUM,HIGH,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+182,NS,MIN,MEDIUM,HIGH,LOW,LOW,KEEP,Minimum green not reached: hold phase
+183,NS,MIN,MEDIUM,HIGH,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+184,NS,MIN,MEDIUM,HIGH,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+185,NS,MIN,MEDIUM,HIGH,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+186,NS,MIN,MEDIUM,HIGH,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+187,NS,MIN,MEDIUM,HIGH,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+188,NS,MIN,MEDIUM,HIGH,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+189,NS,MIN,MEDIUM,HIGH,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+190,NS,MIN,MEDIUM,HIGH,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+191,NS,MIN,MEDIUM,HIGH,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+192,NS,MIN,MEDIUM,HIGH,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+193,NS,MIN,HIGH,EMPTY,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+194,NS,MIN,HIGH,EMPTY,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+195,NS,MIN,HIGH,EMPTY,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+196,NS,MIN,HIGH,EMPTY,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+197,NS,MIN,HIGH,EMPTY,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+198,NS,MIN,HIGH,EMPTY,LOW,LOW,KEEP,Minimum green not reached: hold phase
+199,NS,MIN,HIGH,EMPTY,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+200,NS,MIN,HIGH,EMPTY,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+201,NS,MIN,HIGH,EMPTY,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+202,NS,MIN,HIGH,EMPTY,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+203,NS,MIN,HIGH,EMPTY,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+204,NS,MIN,HIGH,EMPTY,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+205,NS,MIN,HIGH,EMPTY,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+206,NS,MIN,HIGH,EMPTY,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+207,NS,MIN,HIGH,EMPTY,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+208,NS,MIN,HIGH,EMPTY,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+209,NS,MIN,HIGH,LOW,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+210,NS,MIN,HIGH,LOW,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+211,NS,MIN,HIGH,LOW,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+212,NS,MIN,HIGH,LOW,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+213,NS,MIN,HIGH,LOW,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+214,NS,MIN,HIGH,LOW,LOW,LOW,KEEP,Minimum green not reached: hold phase
+215,NS,MIN,HIGH,LOW,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+216,NS,MIN,HIGH,LOW,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+217,NS,MIN,HIGH,LOW,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+218,NS,MIN,HIGH,LOW,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+219,NS,MIN,HIGH,LOW,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+220,NS,MIN,HIGH,LOW,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+221,NS,MIN,HIGH,LOW,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+222,NS,MIN,HIGH,LOW,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+223,NS,MIN,HIGH,LOW,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+224,NS,MIN,HIGH,LOW,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+225,NS,MIN,HIGH,MEDIUM,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+226,NS,MIN,HIGH,MEDIUM,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+227,NS,MIN,HIGH,MEDIUM,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+228,NS,MIN,HIGH,MEDIUM,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+229,NS,MIN,HIGH,MEDIUM,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+230,NS,MIN,HIGH,MEDIUM,LOW,LOW,KEEP,Minimum green not reached: hold phase
+231,NS,MIN,HIGH,MEDIUM,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+232,NS,MIN,HIGH,MEDIUM,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+233,NS,MIN,HIGH,MEDIUM,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+234,NS,MIN,HIGH,MEDIUM,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+235,NS,MIN,HIGH,MEDIUM,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+236,NS,MIN,HIGH,MEDIUM,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+237,NS,MIN,HIGH,MEDIUM,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+238,NS,MIN,HIGH,MEDIUM,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+239,NS,MIN,HIGH,MEDIUM,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+240,NS,MIN,HIGH,MEDIUM,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+241,NS,MIN,HIGH,HIGH,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+242,NS,MIN,HIGH,HIGH,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+243,NS,MIN,HIGH,HIGH,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+244,NS,MIN,HIGH,HIGH,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+245,NS,MIN,HIGH,HIGH,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+246,NS,MIN,HIGH,HIGH,LOW,LOW,KEEP,Minimum green not reached: hold phase
+247,NS,MIN,HIGH,HIGH,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+248,NS,MIN,HIGH,HIGH,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+249,NS,MIN,HIGH,HIGH,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+250,NS,MIN,HIGH,HIGH,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+251,NS,MIN,HIGH,HIGH,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+252,NS,MIN,HIGH,HIGH,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+253,NS,MIN,HIGH,HIGH,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+254,NS,MIN,HIGH,HIGH,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+255,NS,MIN,HIGH,HIGH,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+256,NS,MIN,HIGH,HIGH,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+257,NS,NORMAL,EMPTY,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+258,NS,NORMAL,EMPTY,EMPTY,EMPTY,LOW,SWITCH,N-S empty while E-W waits: switch
+259,NS,NORMAL,EMPTY,EMPTY,EMPTY,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+260,NS,NORMAL,EMPTY,EMPTY,EMPTY,HIGH,SWITCH,N-S empty while E-W waits: switch
+261,NS,NORMAL,EMPTY,EMPTY,LOW,EMPTY,SWITCH,N-S empty while E-W waits: switch
+262,NS,NORMAL,EMPTY,EMPTY,LOW,LOW,SWITCH,N-S empty while E-W waits: switch
+263,NS,NORMAL,EMPTY,EMPTY,LOW,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+264,NS,NORMAL,EMPTY,EMPTY,LOW,HIGH,SWITCH,N-S empty while E-W waits: switch
+265,NS,NORMAL,EMPTY,EMPTY,MEDIUM,EMPTY,SWITCH,N-S empty while E-W waits: switch
+266,NS,NORMAL,EMPTY,EMPTY,MEDIUM,LOW,SWITCH,N-S empty while E-W waits: switch
+267,NS,NORMAL,EMPTY,EMPTY,MEDIUM,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+268,NS,NORMAL,EMPTY,EMPTY,MEDIUM,HIGH,SWITCH,N-S empty while E-W waits: switch
+269,NS,NORMAL,EMPTY,EMPTY,HIGH,EMPTY,SWITCH,N-S empty while E-W waits: switch
+270,NS,NORMAL,EMPTY,EMPTY,HIGH,LOW,SWITCH,N-S empty while E-W waits: switch
+271,NS,NORMAL,EMPTY,EMPTY,HIGH,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+272,NS,NORMAL,EMPTY,EMPTY,HIGH,HIGH,SWITCH,N-S empty while E-W waits: switch
+273,NS,NORMAL,EMPTY,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+274,NS,NORMAL,EMPTY,LOW,EMPTY,LOW,KEEP,N-S demand (1) still comparable to E-W (1): hold
+275,NS,NORMAL,EMPTY,LOW,EMPTY,MEDIUM,KEEP,N-S demand (1) still comparable to E-W (2): hold
+276,NS,NORMAL,EMPTY,LOW,EMPTY,HIGH,SWITCH,E-W demand (3) well above N-S (1): switch
+277,NS,NORMAL,EMPTY,LOW,LOW,EMPTY,KEEP,N-S demand (1) still comparable to E-W (1): hold
+278,NS,NORMAL,EMPTY,LOW,LOW,LOW,KEEP,N-S demand (1) still comparable to E-W (2): hold
+279,NS,NORMAL,EMPTY,LOW,LOW,MEDIUM,SWITCH,E-W demand (3) well above N-S (1): switch
+280,NS,NORMAL,EMPTY,LOW,LOW,HIGH,SWITCH,E-W demand (4) well above N-S (1): switch
+281,NS,NORMAL,EMPTY,LOW,MEDIUM,EMPTY,KEEP,N-S demand (1) still comparable to E-W (2): hold
+282,NS,NORMAL,EMPTY,LOW,MEDIUM,LOW,SWITCH,E-W demand (3) well above N-S (1): switch
+283,NS,NORMAL,EMPTY,LOW,MEDIUM,MEDIUM,SWITCH,E-W demand (4) well above N-S (1): switch
+284,NS,NORMAL,EMPTY,LOW,MEDIUM,HIGH,SWITCH,E-W demand (5) well above N-S (1): switch
+285,NS,NORMAL,EMPTY,LOW,HIGH,EMPTY,SWITCH,E-W demand (3) well above N-S (1): switch
+286,NS,NORMAL,EMPTY,LOW,HIGH,LOW,SWITCH,E-W demand (4) well above N-S (1): switch
+287,NS,NORMAL,EMPTY,LOW,HIGH,MEDIUM,SWITCH,E-W demand (5) well above N-S (1): switch
+288,NS,NORMAL,EMPTY,LOW,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (1): switch
+289,NS,NORMAL,EMPTY,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+290,NS,NORMAL,EMPTY,MEDIUM,EMPTY,LOW,KEEP,N-S demand (2) still comparable to E-W (1): hold
+291,NS,NORMAL,EMPTY,MEDIUM,EMPTY,MEDIUM,KEEP,N-S demand (2) still comparable to E-W (2): hold
+292,NS,NORMAL,EMPTY,MEDIUM,EMPTY,HIGH,KEEP,N-S demand (2) still comparable to E-W (3): hold
+293,NS,NORMAL,EMPTY,MEDIUM,LOW,EMPTY,KEEP,N-S demand (2) still comparable to E-W (1): hold
+294,NS,NORMAL,EMPTY,MEDIUM,LOW,LOW,KEEP,N-S demand (2) still comparable to E-W (2): hold
+295,NS,NORMAL,EMPTY,MEDIUM,LOW,MEDIUM,KEEP,N-S demand (2) still comparable to E-W (3): hold
+296,NS,NORMAL,EMPTY,MEDIUM,LOW,HIGH,SWITCH,E-W demand (4) well above N-S (2): switch
+297,NS,NORMAL,EMPTY,MEDIUM,MEDIUM,EMPTY,KEEP,N-S demand (2) still comparable to E-W (2): hold
+298,NS,NORMAL,EMPTY,MEDIUM,MEDIUM,LOW,KEEP,N-S demand (2) still comparable to E-W (3): hold
+299,NS,NORMAL,EMPTY,MEDIUM,MEDIUM,MEDIUM,SWITCH,E-W demand (4) well above N-S (2): switch
+300,NS,NORMAL,EMPTY,MEDIUM,MEDIUM,HIGH,SWITCH,E-W demand (5) well above N-S (2): switch
+301,NS,NORMAL,EMPTY,MEDIUM,HIGH,EMPTY,KEEP,N-S demand (2) still comparable to E-W (3): hold
+302,NS,NORMAL,EMPTY,MEDIUM,HIGH,LOW,SWITCH,E-W demand (4) well above N-S (2): switch
+303,NS,NORMAL,EMPTY,MEDIUM,HIGH,MEDIUM,SWITCH,E-W demand (5) well above N-S (2): switch
+304,NS,NORMAL,EMPTY,MEDIUM,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (2): switch
+305,NS,NORMAL,EMPTY,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+306,NS,NORMAL,EMPTY,HIGH,EMPTY,LOW,KEEP,N-S demand (3) still comparable to E-W (1): hold
+307,NS,NORMAL,EMPTY,HIGH,EMPTY,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (2): hold
+308,NS,NORMAL,EMPTY,HIGH,EMPTY,HIGH,KEEP,N-S demand (3) still comparable to E-W (3): hold
+309,NS,NORMAL,EMPTY,HIGH,LOW,EMPTY,KEEP,N-S demand (3) still comparable to E-W (1): hold
+310,NS,NORMAL,EMPTY,HIGH,LOW,LOW,KEEP,N-S demand (3) still comparable to E-W (2): hold
+311,NS,NORMAL,EMPTY,HIGH,LOW,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (3): hold
+312,NS,NORMAL,EMPTY,HIGH,LOW,HIGH,KEEP,N-S demand (3) still comparable to E-W (4): hold
+313,NS,NORMAL,EMPTY,HIGH,MEDIUM,EMPTY,KEEP,N-S demand (3) still comparable to E-W (2): hold
+314,NS,NORMAL,EMPTY,HIGH,MEDIUM,LOW,KEEP,N-S demand (3) still comparable to E-W (3): hold
+315,NS,NORMAL,EMPTY,HIGH,MEDIUM,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (4): hold
+316,NS,NORMAL,EMPTY,HIGH,MEDIUM,HIGH,SWITCH,E-W demand (5) well above N-S (3): switch
+317,NS,NORMAL,EMPTY,HIGH,HIGH,EMPTY,KEEP,N-S demand (3) still comparable to E-W (3): hold
+318,NS,NORMAL,EMPTY,HIGH,HIGH,LOW,KEEP,N-S demand (3) still comparable to E-W (4): hold
+319,NS,NORMAL,EMPTY,HIGH,HIGH,MEDIUM,SWITCH,E-W demand (5) well above N-S (3): switch
+320,NS,NORMAL,EMPTY,HIGH,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (3): switch
+321,NS,NORMAL,LOW,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+322,NS,NORMAL,LOW,EMPTY,EMPTY,LOW,KEEP,N-S demand (1) still comparable to E-W (1): hold
+323,NS,NORMAL,LOW,EMPTY,EMPTY,MEDIUM,KEEP,N-S demand (1) still comparable to E-W (2): hold
+324,NS,NORMAL,LOW,EMPTY,EMPTY,HIGH,SWITCH,E-W demand (3) well above N-S (1): switch
+325,NS,NORMAL,LOW,EMPTY,LOW,EMPTY,KEEP,N-S demand (1) still comparable to E-W (1): hold
+326,NS,NORMAL,LOW,EMPTY,LOW,LOW,KEEP,N-S demand (1) still comparable to E-W (2): hold
+327,NS,NORMAL,LOW,EMPTY,LOW,MEDIUM,SWITCH,E-W demand (3) well above N-S (1): switch
+328,NS,NORMAL,LOW,EMPTY,LOW,HIGH,SWITCH,E-W demand (4) well above N-S (1): switch
+329,NS,NORMAL,LOW,EMPTY,MEDIUM,EMPTY,KEEP,N-S demand (1) still comparable to E-W (2): hold
+330,NS,NORMAL,LOW,EMPTY,MEDIUM,LOW,SWITCH,E-W demand (3) well above N-S (1): switch
+331,NS,NORMAL,LOW,EMPTY,MEDIUM,MEDIUM,SWITCH,E-W demand (4) well above N-S (1): switch
+332,NS,NORMAL,LOW,EMPTY,MEDIUM,HIGH,SWITCH,E-W demand (5) well above N-S (1): switch
+333,NS,NORMAL,LOW,EMPTY,HIGH,EMPTY,SWITCH,E-W demand (3) well above N-S (1): switch
+334,NS,NORMAL,LOW,EMPTY,HIGH,LOW,SWITCH,E-W demand (4) well above N-S (1): switch
+335,NS,NORMAL,LOW,EMPTY,HIGH,MEDIUM,SWITCH,E-W demand (5) well above N-S (1): switch
+336,NS,NORMAL,LOW,EMPTY,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (1): switch
+337,NS,NORMAL,LOW,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+338,NS,NORMAL,LOW,LOW,EMPTY,LOW,KEEP,N-S demand (2) still comparable to E-W (1): hold
+339,NS,NORMAL,LOW,LOW,EMPTY,MEDIUM,KEEP,N-S demand (2) still comparable to E-W (2): hold
+340,NS,NORMAL,LOW,LOW,EMPTY,HIGH,SWITCH,"E-W has a HIGH queue, N-S is light: switch"
+341,NS,NORMAL,LOW,LOW,LOW,EMPTY,KEEP,N-S demand (2) still comparable to E-W (1): hold
+342,NS,NORMAL,LOW,LOW,LOW,LOW,KEEP,N-S demand (2) still comparable to E-W (2): hold
+343,NS,NORMAL,LOW,LOW,LOW,MEDIUM,KEEP,N-S demand (2) still comparable to E-W (3): hold
+344,NS,NORMAL,LOW,LOW,LOW,HIGH,SWITCH,E-W demand (4) well above N-S (2): switch
+345,NS,NORMAL,LOW,LOW,MEDIUM,EMPTY,KEEP,N-S demand (2) still comparable to E-W (2): hold
+346,NS,NORMAL,LOW,LOW,MEDIUM,LOW,KEEP,N-S demand (2) still comparable to E-W (3): hold
+347,NS,NORMAL,LOW,LOW,MEDIUM,MEDIUM,SWITCH,E-W demand (4) well above N-S (2): switch
+348,NS,NORMAL,LOW,LOW,MEDIUM,HIGH,SWITCH,E-W demand (5) well above N-S (2): switch
+349,NS,NORMAL,LOW,LOW,HIGH,EMPTY,SWITCH,"E-W has a HIGH queue, N-S is light: switch"
+350,NS,NORMAL,LOW,LOW,HIGH,LOW,SWITCH,E-W demand (4) well above N-S (2): switch
+351,NS,NORMAL,LOW,LOW,HIGH,MEDIUM,SWITCH,E-W demand (5) well above N-S (2): switch
+352,NS,NORMAL,LOW,LOW,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (2): switch
+353,NS,NORMAL,LOW,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+354,NS,NORMAL,LOW,MEDIUM,EMPTY,LOW,KEEP,N-S demand (3) still comparable to E-W (1): hold
+355,NS,NORMAL,LOW,MEDIUM,EMPTY,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (2): hold
+356,NS,NORMAL,LOW,MEDIUM,EMPTY,HIGH,KEEP,N-S demand (3) still comparable to E-W (3): hold
+357,NS,NORMAL,LOW,MEDIUM,LOW,EMPTY,KEEP,N-S demand (3) still comparable to E-W (1): hold
+358,NS,NORMAL,LOW,MEDIUM,LOW,LOW,KEEP,N-S demand (3) still comparable to E-W (2): hold
+359,NS,NORMAL,LOW,MEDIUM,LOW,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (3): hold
+360,NS,NORMAL,LOW,MEDIUM,LOW,HIGH,KEEP,N-S demand (3) still comparable to E-W (4): hold
+361,NS,NORMAL,LOW,MEDIUM,MEDIUM,EMPTY,KEEP,N-S demand (3) still comparable to E-W (2): hold
+362,NS,NORMAL,LOW,MEDIUM,MEDIUM,LOW,KEEP,N-S demand (3) still comparable to E-W (3): hold
+363,NS,NORMAL,LOW,MEDIUM,MEDIUM,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (4): hold
+364,NS,NORMAL,LOW,MEDIUM,MEDIUM,HIGH,SWITCH,E-W demand (5) well above N-S (3): switch
+365,NS,NORMAL,LOW,MEDIUM,HIGH,EMPTY,KEEP,N-S demand (3) still comparable to E-W (3): hold
+366,NS,NORMAL,LOW,MEDIUM,HIGH,LOW,KEEP,N-S demand (3) still comparable to E-W (4): hold
+367,NS,NORMAL,LOW,MEDIUM,HIGH,MEDIUM,SWITCH,E-W demand (5) well above N-S (3): switch
+368,NS,NORMAL,LOW,MEDIUM,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (3): switch
+369,NS,NORMAL,LOW,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+370,NS,NORMAL,LOW,HIGH,EMPTY,LOW,KEEP,N-S demand (4) still comparable to E-W (1): hold
+371,NS,NORMAL,LOW,HIGH,EMPTY,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (2): hold
+372,NS,NORMAL,LOW,HIGH,EMPTY,HIGH,KEEP,N-S demand (4) still comparable to E-W (3): hold
+373,NS,NORMAL,LOW,HIGH,LOW,EMPTY,KEEP,N-S demand (4) still comparable to E-W (1): hold
+374,NS,NORMAL,LOW,HIGH,LOW,LOW,KEEP,N-S demand (4) still comparable to E-W (2): hold
+375,NS,NORMAL,LOW,HIGH,LOW,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (3): hold
+376,NS,NORMAL,LOW,HIGH,LOW,HIGH,KEEP,N-S demand (4) still comparable to E-W (4): hold
+377,NS,NORMAL,LOW,HIGH,MEDIUM,EMPTY,KEEP,N-S demand (4) still comparable to E-W (2): hold
+378,NS,NORMAL,LOW,HIGH,MEDIUM,LOW,KEEP,N-S demand (4) still comparable to E-W (3): hold
+379,NS,NORMAL,LOW,HIGH,MEDIUM,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (4): hold
+380,NS,NORMAL,LOW,HIGH,MEDIUM,HIGH,KEEP,N-S demand (4) still comparable to E-W (5): hold
+381,NS,NORMAL,LOW,HIGH,HIGH,EMPTY,KEEP,N-S demand (4) still comparable to E-W (3): hold
+382,NS,NORMAL,LOW,HIGH,HIGH,LOW,KEEP,N-S demand (4) still comparable to E-W (4): hold
+383,NS,NORMAL,LOW,HIGH,HIGH,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (5): hold
+384,NS,NORMAL,LOW,HIGH,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (4): switch
+385,NS,NORMAL,MEDIUM,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+386,NS,NORMAL,MEDIUM,EMPTY,EMPTY,LOW,KEEP,N-S demand (2) still comparable to E-W (1): hold
+387,NS,NORMAL,MEDIUM,EMPTY,EMPTY,MEDIUM,KEEP,N-S demand (2) still comparable to E-W (2): hold
+388,NS,NORMAL,MEDIUM,EMPTY,EMPTY,HIGH,KEEP,N-S demand (2) still comparable to E-W (3): hold
+389,NS,NORMAL,MEDIUM,EMPTY,LOW,EMPTY,KEEP,N-S demand (2) still comparable to E-W (1): hold
+390,NS,NORMAL,MEDIUM,EMPTY,LOW,LOW,KEEP,N-S demand (2) still comparable to E-W (2): hold
+391,NS,NORMAL,MEDIUM,EMPTY,LOW,MEDIUM,KEEP,N-S demand (2) still comparable to E-W (3): hold
+392,NS,NORMAL,MEDIUM,EMPTY,LOW,HIGH,SWITCH,E-W demand (4) well above N-S (2): switch
+393,NS,NORMAL,MEDIUM,EMPTY,MEDIUM,EMPTY,KEEP,N-S demand (2) still comparable to E-W (2): hold
+394,NS,NORMAL,MEDIUM,EMPTY,MEDIUM,LOW,KEEP,N-S demand (2) still comparable to E-W (3): hold
+395,NS,NORMAL,MEDIUM,EMPTY,MEDIUM,MEDIUM,SWITCH,E-W demand (4) well above N-S (2): switch
+396,NS,NORMAL,MEDIUM,EMPTY,MEDIUM,HIGH,SWITCH,E-W demand (5) well above N-S (2): switch
+397,NS,NORMAL,MEDIUM,EMPTY,HIGH,EMPTY,KEEP,N-S demand (2) still comparable to E-W (3): hold
+398,NS,NORMAL,MEDIUM,EMPTY,HIGH,LOW,SWITCH,E-W demand (4) well above N-S (2): switch
+399,NS,NORMAL,MEDIUM,EMPTY,HIGH,MEDIUM,SWITCH,E-W demand (5) well above N-S (2): switch
+400,NS,NORMAL,MEDIUM,EMPTY,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (2): switch
+401,NS,NORMAL,MEDIUM,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+402,NS,NORMAL,MEDIUM,LOW,EMPTY,LOW,KEEP,N-S demand (3) still comparable to E-W (1): hold
+403,NS,NORMAL,MEDIUM,LOW,EMPTY,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (2): hold
+404,NS,NORMAL,MEDIUM,LOW,EMPTY,HIGH,KEEP,N-S demand (3) still comparable to E-W (3): hold
+405,NS,NORMAL,MEDIUM,LOW,LOW,EMPTY,KEEP,N-S demand (3) still comparable to E-W (1): hold
+406,NS,NORMAL,MEDIUM,LOW,LOW,LOW,KEEP,N-S demand (3) still comparable to E-W (2): hold
+407,NS,NORMAL,MEDIUM,LOW,LOW,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (3): hold
+408,NS,NORMAL,MEDIUM,LOW,LOW,HIGH,KEEP,N-S demand (3) still comparable to E-W (4): hold
+409,NS,NORMAL,MEDIUM,LOW,MEDIUM,EMPTY,KEEP,N-S demand (3) still comparable to E-W (2): hold
+410,NS,NORMAL,MEDIUM,LOW,MEDIUM,LOW,KEEP,N-S demand (3) still comparable to E-W (3): hold
+411,NS,NORMAL,MEDIUM,LOW,MEDIUM,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (4): hold
+412,NS,NORMAL,MEDIUM,LOW,MEDIUM,HIGH,SWITCH,E-W demand (5) well above N-S (3): switch
+413,NS,NORMAL,MEDIUM,LOW,HIGH,EMPTY,KEEP,N-S demand (3) still comparable to E-W (3): hold
+414,NS,NORMAL,MEDIUM,LOW,HIGH,LOW,KEEP,N-S demand (3) still comparable to E-W (4): hold
+415,NS,NORMAL,MEDIUM,LOW,HIGH,MEDIUM,SWITCH,E-W demand (5) well above N-S (3): switch
+416,NS,NORMAL,MEDIUM,LOW,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (3): switch
+417,NS,NORMAL,MEDIUM,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+418,NS,NORMAL,MEDIUM,MEDIUM,EMPTY,LOW,KEEP,N-S demand (4) still comparable to E-W (1): hold
+419,NS,NORMAL,MEDIUM,MEDIUM,EMPTY,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (2): hold
+420,NS,NORMAL,MEDIUM,MEDIUM,EMPTY,HIGH,KEEP,N-S demand (4) still comparable to E-W (3): hold
+421,NS,NORMAL,MEDIUM,MEDIUM,LOW,EMPTY,KEEP,N-S demand (4) still comparable to E-W (1): hold
+422,NS,NORMAL,MEDIUM,MEDIUM,LOW,LOW,KEEP,N-S demand (4) still comparable to E-W (2): hold
+423,NS,NORMAL,MEDIUM,MEDIUM,LOW,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (3): hold
+424,NS,NORMAL,MEDIUM,MEDIUM,LOW,HIGH,KEEP,N-S demand (4) still comparable to E-W (4): hold
+425,NS,NORMAL,MEDIUM,MEDIUM,MEDIUM,EMPTY,KEEP,N-S demand (4) still comparable to E-W (2): hold
+426,NS,NORMAL,MEDIUM,MEDIUM,MEDIUM,LOW,KEEP,N-S demand (4) still comparable to E-W (3): hold
+427,NS,NORMAL,MEDIUM,MEDIUM,MEDIUM,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (4): hold
+428,NS,NORMAL,MEDIUM,MEDIUM,MEDIUM,HIGH,KEEP,N-S demand (4) still comparable to E-W (5): hold
+429,NS,NORMAL,MEDIUM,MEDIUM,HIGH,EMPTY,KEEP,N-S demand (4) still comparable to E-W (3): hold
+430,NS,NORMAL,MEDIUM,MEDIUM,HIGH,LOW,KEEP,N-S demand (4) still comparable to E-W (4): hold
+431,NS,NORMAL,MEDIUM,MEDIUM,HIGH,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (5): hold
+432,NS,NORMAL,MEDIUM,MEDIUM,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (4): switch
+433,NS,NORMAL,MEDIUM,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+434,NS,NORMAL,MEDIUM,HIGH,EMPTY,LOW,KEEP,N-S demand (5) still comparable to E-W (1): hold
+435,NS,NORMAL,MEDIUM,HIGH,EMPTY,MEDIUM,KEEP,N-S demand (5) still comparable to E-W (2): hold
+436,NS,NORMAL,MEDIUM,HIGH,EMPTY,HIGH,KEEP,N-S demand (5) still comparable to E-W (3): hold
+437,NS,NORMAL,MEDIUM,HIGH,LOW,EMPTY,KEEP,N-S demand (5) still comparable to E-W (1): hold
+438,NS,NORMAL,MEDIUM,HIGH,LOW,LOW,KEEP,N-S demand (5) still comparable to E-W (2): hold
+439,NS,NORMAL,MEDIUM,HIGH,LOW,MEDIUM,KEEP,N-S demand (5) still comparable to E-W (3): hold
+440,NS,NORMAL,MEDIUM,HIGH,LOW,HIGH,KEEP,N-S demand (5) still comparable to E-W (4): hold
+441,NS,NORMAL,MEDIUM,HIGH,MEDIUM,EMPTY,KEEP,N-S demand (5) still comparable to E-W (2): hold
+442,NS,NORMAL,MEDIUM,HIGH,MEDIUM,LOW,KEEP,N-S demand (5) still comparable to E-W (3): hold
+443,NS,NORMAL,MEDIUM,HIGH,MEDIUM,MEDIUM,KEEP,N-S demand (5) still comparable to E-W (4): hold
+444,NS,NORMAL,MEDIUM,HIGH,MEDIUM,HIGH,KEEP,N-S demand (5) still comparable to E-W (5): hold
+445,NS,NORMAL,MEDIUM,HIGH,HIGH,EMPTY,KEEP,N-S demand (5) still comparable to E-W (3): hold
+446,NS,NORMAL,MEDIUM,HIGH,HIGH,LOW,KEEP,N-S demand (5) still comparable to E-W (4): hold
+447,NS,NORMAL,MEDIUM,HIGH,HIGH,MEDIUM,KEEP,N-S demand (5) still comparable to E-W (5): hold
+448,NS,NORMAL,MEDIUM,HIGH,HIGH,HIGH,KEEP,N-S demand (5) still comparable to E-W (6): hold
+449,NS,NORMAL,HIGH,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+450,NS,NORMAL,HIGH,EMPTY,EMPTY,LOW,KEEP,N-S demand (3) still comparable to E-W (1): hold
+451,NS,NORMAL,HIGH,EMPTY,EMPTY,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (2): hold
+452,NS,NORMAL,HIGH,EMPTY,EMPTY,HIGH,KEEP,N-S demand (3) still comparable to E-W (3): hold
+453,NS,NORMAL,HIGH,EMPTY,LOW,EMPTY,KEEP,N-S demand (3) still comparable to E-W (1): hold
+454,NS,NORMAL,HIGH,EMPTY,LOW,LOW,KEEP,N-S demand (3) still comparable to E-W (2): hold
+455,NS,NORMAL,HIGH,EMPTY,LOW,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (3): hold
+456,NS,NORMAL,HIGH,EMPTY,LOW,HIGH,KEEP,N-S demand (3) still comparable to E-W (4): hold
+457,NS,NORMAL,HIGH,EMPTY,MEDIUM,EMPTY,KEEP,N-S demand (3) still comparable to E-W (2): hold
+458,NS,NORMAL,HIGH,EMPTY,MEDIUM,LOW,KEEP,N-S demand (3) still comparable to E-W (3): hold
+459,NS,NORMAL,HIGH,EMPTY,MEDIUM,MEDIUM,KEEP,N-S demand (3) still comparable to E-W (4): hold
+460,NS,NORMAL,HIGH,EMPTY,MEDIUM,HIGH,SWITCH,E-W demand (5) well above N-S (3): switch
+461,NS,NORMAL,HIGH,EMPTY,HIGH,EMPTY,KEEP,N-S demand (3) still comparable to E-W (3): hold
+462,NS,NORMAL,HIGH,EMPTY,HIGH,LOW,KEEP,N-S demand (3) still comparable to E-W (4): hold
+463,NS,NORMAL,HIGH,EMPTY,HIGH,MEDIUM,SWITCH,E-W demand (5) well above N-S (3): switch
+464,NS,NORMAL,HIGH,EMPTY,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (3): switch
+465,NS,NORMAL,HIGH,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+466,NS,NORMAL,HIGH,LOW,EMPTY,LOW,KEEP,N-S demand (4) still comparable to E-W (1): hold
+467,NS,NORMAL,HIGH,LOW,EMPTY,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (2): hold
+468,NS,NORMAL,HIGH,LOW,EMPTY,HIGH,KEEP,N-S demand (4) still comparable to E-W (3): hold
+469,NS,NORMAL,HIGH,LOW,LOW,EMPTY,KEEP,N-S demand (4) still comparable to E-W (1): hold
+470,NS,NORMAL,HIGH,LOW,LOW,LOW,KEEP,N-S demand (4) still comparable to E-W (2): hold
+471,NS,NORMAL,HIGH,LOW,LOW,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (3): hold
+472,NS,NORMAL,HIGH,LOW,LOW,HIGH,KEEP,N-S demand (4) still comparable to E-W (4): hold
+473,NS,NORMAL,HIGH,LOW,MEDIUM,EMPTY,KEEP,N-S demand (4) still comparable to E-W (2): hold
+474,NS,NORMAL,HIGH,LOW,MEDIUM,LOW,KEEP,N-S demand (4) still comparable to E-W (3): hold
+475,NS,NORMAL,HIGH,LOW,MEDIUM,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (4): hold
+476,NS,NORMAL,HIGH,LOW,MEDIUM,HIGH,KEEP,N-S demand (4) still comparable to E-W (5): hold
+477,NS,NORMAL,HIGH,LOW,HIGH,EMPTY,KEEP,N-S demand (4) still comparable to E-W (3): hold
+478,NS,NORMAL,HIGH,LOW,HIGH,LOW,KEEP,N-S demand (4) still comparable to E-W (4): hold
+479,NS,NORMAL,HIGH,LOW,HIGH,MEDIUM,KEEP,N-S demand (4) still comparable to E-W (5): hold
+480,NS,NORMAL,HIGH,LOW,HIGH,HIGH,SWITCH,E-W demand (6) well above N-S (4): switch
+481,NS,NORMAL,HIGH,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+482,NS,NORMAL,HIGH,MEDIUM,EMPTY,LOW,KEEP,N-S demand (5) still comparable to E-W (1): hold
+483,NS,NORMAL,HIGH,MEDIUM,EMPTY,MEDIUM,KEEP,N-S demand (5) still comparable to E-W (2): hold
+484,NS,NORMAL,HIGH,MEDIUM,EMPTY,HIGH,KEEP,N-S demand (5) still comparable to E-W (3): hold
+485,NS,NORMAL,HIGH,MEDIUM,LOW,EMPTY,KEEP,N-S demand (5) still comparable to E-W (1): hold
+486,NS,NORMAL,HIGH,MEDIUM,LOW,LOW,KEEP,N-S demand (5) still comparable to E-W (2): hold
+487,NS,NORMAL,HIGH,MEDIUM,LOW,MEDIUM,KEEP,N-S demand (5) still comparable to E-W (3): hold
+488,NS,NORMAL,HIGH,MEDIUM,LOW,HIGH,KEEP,N-S demand (5) still comparable to E-W (4): hold
+489,NS,NORMAL,HIGH,MEDIUM,MEDIUM,EMPTY,KEEP,N-S demand (5) still comparable to E-W (2): hold
+490,NS,NORMAL,HIGH,MEDIUM,MEDIUM,LOW,KEEP,N-S demand (5) still comparable to E-W (3): hold
+491,NS,NORMAL,HIGH,MEDIUM,MEDIUM,MEDIUM,KEEP,N-S demand (5) still comparable to E-W (4): hold
+492,NS,NORMAL,HIGH,MEDIUM,MEDIUM,HIGH,KEEP,N-S demand (5) still comparable to E-W (5): hold
+493,NS,NORMAL,HIGH,MEDIUM,HIGH,EMPTY,KEEP,N-S demand (5) still comparable to E-W (3): hold
+494,NS,NORMAL,HIGH,MEDIUM,HIGH,LOW,KEEP,N-S demand (5) still comparable to E-W (4): hold
+495,NS,NORMAL,HIGH,MEDIUM,HIGH,MEDIUM,KEEP,N-S demand (5) still comparable to E-W (5): hold
+496,NS,NORMAL,HIGH,MEDIUM,HIGH,HIGH,KEEP,N-S demand (5) still comparable to E-W (6): hold
+497,NS,NORMAL,HIGH,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+498,NS,NORMAL,HIGH,HIGH,EMPTY,LOW,KEEP,N-S demand (6) still comparable to E-W (1): hold
+499,NS,NORMAL,HIGH,HIGH,EMPTY,MEDIUM,KEEP,N-S demand (6) still comparable to E-W (2): hold
+500,NS,NORMAL,HIGH,HIGH,EMPTY,HIGH,KEEP,N-S demand (6) still comparable to E-W (3): hold
+501,NS,NORMAL,HIGH,HIGH,LOW,EMPTY,KEEP,N-S demand (6) still comparable to E-W (1): hold
+502,NS,NORMAL,HIGH,HIGH,LOW,LOW,KEEP,N-S demand (6) still comparable to E-W (2): hold
+503,NS,NORMAL,HIGH,HIGH,LOW,MEDIUM,KEEP,N-S demand (6) still comparable to E-W (3): hold
+504,NS,NORMAL,HIGH,HIGH,LOW,HIGH,KEEP,N-S demand (6) still comparable to E-W (4): hold
+505,NS,NORMAL,HIGH,HIGH,MEDIUM,EMPTY,KEEP,N-S demand (6) still comparable to E-W (2): hold
+506,NS,NORMAL,HIGH,HIGH,MEDIUM,LOW,KEEP,N-S demand (6) still comparable to E-W (3): hold
+507,NS,NORMAL,HIGH,HIGH,MEDIUM,MEDIUM,KEEP,N-S demand (6) still comparable to E-W (4): hold
+508,NS,NORMAL,HIGH,HIGH,MEDIUM,HIGH,KEEP,N-S demand (6) still comparable to E-W (5): hold
+509,NS,NORMAL,HIGH,HIGH,HIGH,EMPTY,KEEP,N-S demand (6) still comparable to E-W (3): hold
+510,NS,NORMAL,HIGH,HIGH,HIGH,LOW,KEEP,N-S demand (6) still comparable to E-W (4): hold
+511,NS,NORMAL,HIGH,HIGH,HIGH,MEDIUM,KEEP,N-S demand (6) still comparable to E-W (5): hold
+512,NS,NORMAL,HIGH,HIGH,HIGH,HIGH,KEEP,N-S demand (6) still comparable to E-W (6): hold
+513,NS,EXTENDED,EMPTY,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+514,NS,EXTENDED,EMPTY,EMPTY,EMPTY,LOW,SWITCH,N-S empty while E-W waits: switch
+515,NS,EXTENDED,EMPTY,EMPTY,EMPTY,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+516,NS,EXTENDED,EMPTY,EMPTY,EMPTY,HIGH,SWITCH,N-S empty while E-W waits: switch
+517,NS,EXTENDED,EMPTY,EMPTY,LOW,EMPTY,SWITCH,N-S empty while E-W waits: switch
+518,NS,EXTENDED,EMPTY,EMPTY,LOW,LOW,SWITCH,N-S empty while E-W waits: switch
+519,NS,EXTENDED,EMPTY,EMPTY,LOW,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+520,NS,EXTENDED,EMPTY,EMPTY,LOW,HIGH,SWITCH,N-S empty while E-W waits: switch
+521,NS,EXTENDED,EMPTY,EMPTY,MEDIUM,EMPTY,SWITCH,N-S empty while E-W waits: switch
+522,NS,EXTENDED,EMPTY,EMPTY,MEDIUM,LOW,SWITCH,N-S empty while E-W waits: switch
+523,NS,EXTENDED,EMPTY,EMPTY,MEDIUM,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+524,NS,EXTENDED,EMPTY,EMPTY,MEDIUM,HIGH,SWITCH,N-S empty while E-W waits: switch
+525,NS,EXTENDED,EMPTY,EMPTY,HIGH,EMPTY,SWITCH,N-S empty while E-W waits: switch
+526,NS,EXTENDED,EMPTY,EMPTY,HIGH,LOW,SWITCH,N-S empty while E-W waits: switch
+527,NS,EXTENDED,EMPTY,EMPTY,HIGH,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+528,NS,EXTENDED,EMPTY,EMPTY,HIGH,HIGH,SWITCH,N-S empty while E-W waits: switch
+529,NS,EXTENDED,EMPTY,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+530,NS,EXTENDED,EMPTY,LOW,EMPTY,LOW,SWITCH,Extended green and E-W demand (1) >= N-S (1): switch
+531,NS,EXTENDED,EMPTY,LOW,EMPTY,MEDIUM,SWITCH,Extended green and E-W demand (2) >= N-S (1): switch
+532,NS,EXTENDED,EMPTY,LOW,EMPTY,HIGH,SWITCH,Extended green and E-W demand (3) >= N-S (1): switch
+533,NS,EXTENDED,EMPTY,LOW,LOW,EMPTY,SWITCH,Extended green and E-W demand (1) >= N-S (1): switch
+534,NS,EXTENDED,EMPTY,LOW,LOW,LOW,SWITCH,Extended green and E-W demand (2) >= N-S (1): switch
+535,NS,EXTENDED,EMPTY,LOW,LOW,MEDIUM,SWITCH,Extended green and E-W demand (3) >= N-S (1): switch
+536,NS,EXTENDED,EMPTY,LOW,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (1): switch
+537,NS,EXTENDED,EMPTY,LOW,MEDIUM,EMPTY,SWITCH,Extended green and E-W demand (2) >= N-S (1): switch
+538,NS,EXTENDED,EMPTY,LOW,MEDIUM,LOW,SWITCH,Extended green and E-W demand (3) >= N-S (1): switch
+539,NS,EXTENDED,EMPTY,LOW,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (1): switch
+540,NS,EXTENDED,EMPTY,LOW,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (1): switch
+541,NS,EXTENDED,EMPTY,LOW,HIGH,EMPTY,SWITCH,Extended green and E-W demand (3) >= N-S (1): switch
+542,NS,EXTENDED,EMPTY,LOW,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (1): switch
+543,NS,EXTENDED,EMPTY,LOW,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (1): switch
+544,NS,EXTENDED,EMPTY,LOW,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (1): switch
+545,NS,EXTENDED,EMPTY,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+546,NS,EXTENDED,EMPTY,MEDIUM,EMPTY,LOW,KEEP,N-S still heavier (2 vs 1): extend green
+547,NS,EXTENDED,EMPTY,MEDIUM,EMPTY,MEDIUM,SWITCH,Extended green and E-W demand (2) >= N-S (2): switch
+548,NS,EXTENDED,EMPTY,MEDIUM,EMPTY,HIGH,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+549,NS,EXTENDED,EMPTY,MEDIUM,LOW,EMPTY,KEEP,N-S still heavier (2 vs 1): extend green
+550,NS,EXTENDED,EMPTY,MEDIUM,LOW,LOW,SWITCH,Extended green and E-W demand (2) >= N-S (2): switch
+551,NS,EXTENDED,EMPTY,MEDIUM,LOW,MEDIUM,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+552,NS,EXTENDED,EMPTY,MEDIUM,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (2): switch
+553,NS,EXTENDED,EMPTY,MEDIUM,MEDIUM,EMPTY,SWITCH,Extended green and E-W demand (2) >= N-S (2): switch
+554,NS,EXTENDED,EMPTY,MEDIUM,MEDIUM,LOW,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+555,NS,EXTENDED,EMPTY,MEDIUM,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (2): switch
+556,NS,EXTENDED,EMPTY,MEDIUM,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (2): switch
+557,NS,EXTENDED,EMPTY,MEDIUM,HIGH,EMPTY,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+558,NS,EXTENDED,EMPTY,MEDIUM,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (2): switch
+559,NS,EXTENDED,EMPTY,MEDIUM,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (2): switch
+560,NS,EXTENDED,EMPTY,MEDIUM,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (2): switch
+561,NS,EXTENDED,EMPTY,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+562,NS,EXTENDED,EMPTY,HIGH,EMPTY,LOW,KEEP,N-S still heavier (3 vs 1): extend green
+563,NS,EXTENDED,EMPTY,HIGH,EMPTY,MEDIUM,KEEP,N-S still heavier (3 vs 2): extend green
+564,NS,EXTENDED,EMPTY,HIGH,EMPTY,HIGH,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+565,NS,EXTENDED,EMPTY,HIGH,LOW,EMPTY,KEEP,N-S still heavier (3 vs 1): extend green
+566,NS,EXTENDED,EMPTY,HIGH,LOW,LOW,KEEP,N-S still heavier (3 vs 2): extend green
+567,NS,EXTENDED,EMPTY,HIGH,LOW,MEDIUM,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+568,NS,EXTENDED,EMPTY,HIGH,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+569,NS,EXTENDED,EMPTY,HIGH,MEDIUM,EMPTY,KEEP,N-S still heavier (3 vs 2): extend green
+570,NS,EXTENDED,EMPTY,HIGH,MEDIUM,LOW,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+571,NS,EXTENDED,EMPTY,HIGH,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+572,NS,EXTENDED,EMPTY,HIGH,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (3): switch
+573,NS,EXTENDED,EMPTY,HIGH,HIGH,EMPTY,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+574,NS,EXTENDED,EMPTY,HIGH,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+575,NS,EXTENDED,EMPTY,HIGH,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (3): switch
+576,NS,EXTENDED,EMPTY,HIGH,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (3): switch
+577,NS,EXTENDED,LOW,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+578,NS,EXTENDED,LOW,EMPTY,EMPTY,LOW,SWITCH,Extended green and E-W demand (1) >= N-S (1): switch
+579,NS,EXTENDED,LOW,EMPTY,EMPTY,MEDIUM,SWITCH,Extended green and E-W demand (2) >= N-S (1): switch
+580,NS,EXTENDED,LOW,EMPTY,EMPTY,HIGH,SWITCH,Extended green and E-W demand (3) >= N-S (1): switch
+581,NS,EXTENDED,LOW,EMPTY,LOW,EMPTY,SWITCH,Extended green and E-W demand (1) >= N-S (1): switch
+582,NS,EXTENDED,LOW,EMPTY,LOW,LOW,SWITCH,Extended green and E-W demand (2) >= N-S (1): switch
+583,NS,EXTENDED,LOW,EMPTY,LOW,MEDIUM,SWITCH,Extended green and E-W demand (3) >= N-S (1): switch
+584,NS,EXTENDED,LOW,EMPTY,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (1): switch
+585,NS,EXTENDED,LOW,EMPTY,MEDIUM,EMPTY,SWITCH,Extended green and E-W demand (2) >= N-S (1): switch
+586,NS,EXTENDED,LOW,EMPTY,MEDIUM,LOW,SWITCH,Extended green and E-W demand (3) >= N-S (1): switch
+587,NS,EXTENDED,LOW,EMPTY,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (1): switch
+588,NS,EXTENDED,LOW,EMPTY,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (1): switch
+589,NS,EXTENDED,LOW,EMPTY,HIGH,EMPTY,SWITCH,Extended green and E-W demand (3) >= N-S (1): switch
+590,NS,EXTENDED,LOW,EMPTY,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (1): switch
+591,NS,EXTENDED,LOW,EMPTY,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (1): switch
+592,NS,EXTENDED,LOW,EMPTY,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (1): switch
+593,NS,EXTENDED,LOW,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+594,NS,EXTENDED,LOW,LOW,EMPTY,LOW,KEEP,N-S still heavier (2 vs 1): extend green
+595,NS,EXTENDED,LOW,LOW,EMPTY,MEDIUM,SWITCH,Extended green and E-W demand (2) >= N-S (2): switch
+596,NS,EXTENDED,LOW,LOW,EMPTY,HIGH,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+597,NS,EXTENDED,LOW,LOW,LOW,EMPTY,KEEP,N-S still heavier (2 vs 1): extend green
+598,NS,EXTENDED,LOW,LOW,LOW,LOW,SWITCH,Extended green and E-W demand (2) >= N-S (2): switch
+599,NS,EXTENDED,LOW,LOW,LOW,MEDIUM,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+600,NS,EXTENDED,LOW,LOW,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (2): switch
+601,NS,EXTENDED,LOW,LOW,MEDIUM,EMPTY,SWITCH,Extended green and E-W demand (2) >= N-S (2): switch
+602,NS,EXTENDED,LOW,LOW,MEDIUM,LOW,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+603,NS,EXTENDED,LOW,LOW,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (2): switch
+604,NS,EXTENDED,LOW,LOW,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (2): switch
+605,NS,EXTENDED,LOW,LOW,HIGH,EMPTY,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+606,NS,EXTENDED,LOW,LOW,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (2): switch
+607,NS,EXTENDED,LOW,LOW,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (2): switch
+608,NS,EXTENDED,LOW,LOW,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (2): switch
+609,NS,EXTENDED,LOW,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+610,NS,EXTENDED,LOW,MEDIUM,EMPTY,LOW,KEEP,N-S still heavier (3 vs 1): extend green
+611,NS,EXTENDED,LOW,MEDIUM,EMPTY,MEDIUM,KEEP,N-S still heavier (3 vs 2): extend green
+612,NS,EXTENDED,LOW,MEDIUM,EMPTY,HIGH,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+613,NS,EXTENDED,LOW,MEDIUM,LOW,EMPTY,KEEP,N-S still heavier (3 vs 1): extend green
+614,NS,EXTENDED,LOW,MEDIUM,LOW,LOW,KEEP,N-S still heavier (3 vs 2): extend green
+615,NS,EXTENDED,LOW,MEDIUM,LOW,MEDIUM,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+616,NS,EXTENDED,LOW,MEDIUM,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+617,NS,EXTENDED,LOW,MEDIUM,MEDIUM,EMPTY,KEEP,N-S still heavier (3 vs 2): extend green
+618,NS,EXTENDED,LOW,MEDIUM,MEDIUM,LOW,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+619,NS,EXTENDED,LOW,MEDIUM,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+620,NS,EXTENDED,LOW,MEDIUM,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (3): switch
+621,NS,EXTENDED,LOW,MEDIUM,HIGH,EMPTY,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+622,NS,EXTENDED,LOW,MEDIUM,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+623,NS,EXTENDED,LOW,MEDIUM,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (3): switch
+624,NS,EXTENDED,LOW,MEDIUM,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (3): switch
+625,NS,EXTENDED,LOW,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+626,NS,EXTENDED,LOW,HIGH,EMPTY,LOW,KEEP,N-S still heavier (4 vs 1): extend green
+627,NS,EXTENDED,LOW,HIGH,EMPTY,MEDIUM,KEEP,N-S still heavier (4 vs 2): extend green
+628,NS,EXTENDED,LOW,HIGH,EMPTY,HIGH,KEEP,N-S still heavier (4 vs 3): extend green
+629,NS,EXTENDED,LOW,HIGH,LOW,EMPTY,KEEP,N-S still heavier (4 vs 1): extend green
+630,NS,EXTENDED,LOW,HIGH,LOW,LOW,KEEP,N-S still heavier (4 vs 2): extend green
+631,NS,EXTENDED,LOW,HIGH,LOW,MEDIUM,KEEP,N-S still heavier (4 vs 3): extend green
+632,NS,EXTENDED,LOW,HIGH,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (4): switch
+633,NS,EXTENDED,LOW,HIGH,MEDIUM,EMPTY,KEEP,N-S still heavier (4 vs 2): extend green
+634,NS,EXTENDED,LOW,HIGH,MEDIUM,LOW,KEEP,N-S still heavier (4 vs 3): extend green
+635,NS,EXTENDED,LOW,HIGH,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (4): switch
+636,NS,EXTENDED,LOW,HIGH,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (4): switch
+637,NS,EXTENDED,LOW,HIGH,HIGH,EMPTY,KEEP,N-S still heavier (4 vs 3): extend green
+638,NS,EXTENDED,LOW,HIGH,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (4): switch
+639,NS,EXTENDED,LOW,HIGH,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (4): switch
+640,NS,EXTENDED,LOW,HIGH,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (4): switch
+641,NS,EXTENDED,MEDIUM,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+642,NS,EXTENDED,MEDIUM,EMPTY,EMPTY,LOW,KEEP,N-S still heavier (2 vs 1): extend green
+643,NS,EXTENDED,MEDIUM,EMPTY,EMPTY,MEDIUM,SWITCH,Extended green and E-W demand (2) >= N-S (2): switch
+644,NS,EXTENDED,MEDIUM,EMPTY,EMPTY,HIGH,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+645,NS,EXTENDED,MEDIUM,EMPTY,LOW,EMPTY,KEEP,N-S still heavier (2 vs 1): extend green
+646,NS,EXTENDED,MEDIUM,EMPTY,LOW,LOW,SWITCH,Extended green and E-W demand (2) >= N-S (2): switch
+647,NS,EXTENDED,MEDIUM,EMPTY,LOW,MEDIUM,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+648,NS,EXTENDED,MEDIUM,EMPTY,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (2): switch
+649,NS,EXTENDED,MEDIUM,EMPTY,MEDIUM,EMPTY,SWITCH,Extended green and E-W demand (2) >= N-S (2): switch
+650,NS,EXTENDED,MEDIUM,EMPTY,MEDIUM,LOW,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+651,NS,EXTENDED,MEDIUM,EMPTY,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (2): switch
+652,NS,EXTENDED,MEDIUM,EMPTY,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (2): switch
+653,NS,EXTENDED,MEDIUM,EMPTY,HIGH,EMPTY,SWITCH,Extended green and E-W demand (3) >= N-S (2): switch
+654,NS,EXTENDED,MEDIUM,EMPTY,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (2): switch
+655,NS,EXTENDED,MEDIUM,EMPTY,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (2): switch
+656,NS,EXTENDED,MEDIUM,EMPTY,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (2): switch
+657,NS,EXTENDED,MEDIUM,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+658,NS,EXTENDED,MEDIUM,LOW,EMPTY,LOW,KEEP,N-S still heavier (3 vs 1): extend green
+659,NS,EXTENDED,MEDIUM,LOW,EMPTY,MEDIUM,KEEP,N-S still heavier (3 vs 2): extend green
+660,NS,EXTENDED,MEDIUM,LOW,EMPTY,HIGH,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+661,NS,EXTENDED,MEDIUM,LOW,LOW,EMPTY,KEEP,N-S still heavier (3 vs 1): extend green
+662,NS,EXTENDED,MEDIUM,LOW,LOW,LOW,KEEP,N-S still heavier (3 vs 2): extend green
+663,NS,EXTENDED,MEDIUM,LOW,LOW,MEDIUM,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+664,NS,EXTENDED,MEDIUM,LOW,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+665,NS,EXTENDED,MEDIUM,LOW,MEDIUM,EMPTY,KEEP,N-S still heavier (3 vs 2): extend green
+666,NS,EXTENDED,MEDIUM,LOW,MEDIUM,LOW,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+667,NS,EXTENDED,MEDIUM,LOW,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+668,NS,EXTENDED,MEDIUM,LOW,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (3): switch
+669,NS,EXTENDED,MEDIUM,LOW,HIGH,EMPTY,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+670,NS,EXTENDED,MEDIUM,LOW,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+671,NS,EXTENDED,MEDIUM,LOW,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (3): switch
+672,NS,EXTENDED,MEDIUM,LOW,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (3): switch
+673,NS,EXTENDED,MEDIUM,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+674,NS,EXTENDED,MEDIUM,MEDIUM,EMPTY,LOW,KEEP,N-S still heavier (4 vs 1): extend green
+675,NS,EXTENDED,MEDIUM,MEDIUM,EMPTY,MEDIUM,KEEP,N-S still heavier (4 vs 2): extend green
+676,NS,EXTENDED,MEDIUM,MEDIUM,EMPTY,HIGH,SWITCH,Extended green and E-W has a HIGH queue: switch
+677,NS,EXTENDED,MEDIUM,MEDIUM,LOW,EMPTY,KEEP,N-S still heavier (4 vs 1): extend green
+678,NS,EXTENDED,MEDIUM,MEDIUM,LOW,LOW,KEEP,N-S still heavier (4 vs 2): extend green
+679,NS,EXTENDED,MEDIUM,MEDIUM,LOW,MEDIUM,KEEP,N-S still heavier (4 vs 3): extend green
+680,NS,EXTENDED,MEDIUM,MEDIUM,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (4): switch
+681,NS,EXTENDED,MEDIUM,MEDIUM,MEDIUM,EMPTY,KEEP,N-S still heavier (4 vs 2): extend green
+682,NS,EXTENDED,MEDIUM,MEDIUM,MEDIUM,LOW,KEEP,N-S still heavier (4 vs 3): extend green
+683,NS,EXTENDED,MEDIUM,MEDIUM,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (4): switch
+684,NS,EXTENDED,MEDIUM,MEDIUM,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (4): switch
+685,NS,EXTENDED,MEDIUM,MEDIUM,HIGH,EMPTY,SWITCH,Extended green and E-W has a HIGH queue: switch
+686,NS,EXTENDED,MEDIUM,MEDIUM,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (4): switch
+687,NS,EXTENDED,MEDIUM,MEDIUM,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (4): switch
+688,NS,EXTENDED,MEDIUM,MEDIUM,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (4): switch
+689,NS,EXTENDED,MEDIUM,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+690,NS,EXTENDED,MEDIUM,HIGH,EMPTY,LOW,KEEP,N-S still heavier (5 vs 1): extend green
+691,NS,EXTENDED,MEDIUM,HIGH,EMPTY,MEDIUM,KEEP,N-S still heavier (5 vs 2): extend green
+692,NS,EXTENDED,MEDIUM,HIGH,EMPTY,HIGH,KEEP,N-S still heavier (5 vs 3): extend green
+693,NS,EXTENDED,MEDIUM,HIGH,LOW,EMPTY,KEEP,N-S still heavier (5 vs 1): extend green
+694,NS,EXTENDED,MEDIUM,HIGH,LOW,LOW,KEEP,N-S still heavier (5 vs 2): extend green
+695,NS,EXTENDED,MEDIUM,HIGH,LOW,MEDIUM,KEEP,N-S still heavier (5 vs 3): extend green
+696,NS,EXTENDED,MEDIUM,HIGH,LOW,HIGH,KEEP,N-S still heavier (5 vs 4): extend green
+697,NS,EXTENDED,MEDIUM,HIGH,MEDIUM,EMPTY,KEEP,N-S still heavier (5 vs 2): extend green
+698,NS,EXTENDED,MEDIUM,HIGH,MEDIUM,LOW,KEEP,N-S still heavier (5 vs 3): extend green
+699,NS,EXTENDED,MEDIUM,HIGH,MEDIUM,MEDIUM,KEEP,N-S still heavier (5 vs 4): extend green
+700,NS,EXTENDED,MEDIUM,HIGH,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (5): switch
+701,NS,EXTENDED,MEDIUM,HIGH,HIGH,EMPTY,KEEP,N-S still heavier (5 vs 3): extend green
+702,NS,EXTENDED,MEDIUM,HIGH,HIGH,LOW,KEEP,N-S still heavier (5 vs 4): extend green
+703,NS,EXTENDED,MEDIUM,HIGH,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (5): switch
+704,NS,EXTENDED,MEDIUM,HIGH,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (5): switch
+705,NS,EXTENDED,HIGH,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+706,NS,EXTENDED,HIGH,EMPTY,EMPTY,LOW,KEEP,N-S still heavier (3 vs 1): extend green
+707,NS,EXTENDED,HIGH,EMPTY,EMPTY,MEDIUM,KEEP,N-S still heavier (3 vs 2): extend green
+708,NS,EXTENDED,HIGH,EMPTY,EMPTY,HIGH,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+709,NS,EXTENDED,HIGH,EMPTY,LOW,EMPTY,KEEP,N-S still heavier (3 vs 1): extend green
+710,NS,EXTENDED,HIGH,EMPTY,LOW,LOW,KEEP,N-S still heavier (3 vs 2): extend green
+711,NS,EXTENDED,HIGH,EMPTY,LOW,MEDIUM,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+712,NS,EXTENDED,HIGH,EMPTY,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+713,NS,EXTENDED,HIGH,EMPTY,MEDIUM,EMPTY,KEEP,N-S still heavier (3 vs 2): extend green
+714,NS,EXTENDED,HIGH,EMPTY,MEDIUM,LOW,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+715,NS,EXTENDED,HIGH,EMPTY,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+716,NS,EXTENDED,HIGH,EMPTY,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (3): switch
+717,NS,EXTENDED,HIGH,EMPTY,HIGH,EMPTY,SWITCH,Extended green and E-W demand (3) >= N-S (3): switch
+718,NS,EXTENDED,HIGH,EMPTY,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (3): switch
+719,NS,EXTENDED,HIGH,EMPTY,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (3): switch
+720,NS,EXTENDED,HIGH,EMPTY,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (3): switch
+721,NS,EXTENDED,HIGH,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+722,NS,EXTENDED,HIGH,LOW,EMPTY,LOW,KEEP,N-S still heavier (4 vs 1): extend green
+723,NS,EXTENDED,HIGH,LOW,EMPTY,MEDIUM,KEEP,N-S still heavier (4 vs 2): extend green
+724,NS,EXTENDED,HIGH,LOW,EMPTY,HIGH,KEEP,N-S still heavier (4 vs 3): extend green
+725,NS,EXTENDED,HIGH,LOW,LOW,EMPTY,KEEP,N-S still heavier (4 vs 1): extend green
+726,NS,EXTENDED,HIGH,LOW,LOW,LOW,KEEP,N-S still heavier (4 vs 2): extend green
+727,NS,EXTENDED,HIGH,LOW,LOW,MEDIUM,KEEP,N-S still heavier (4 vs 3): extend green
+728,NS,EXTENDED,HIGH,LOW,LOW,HIGH,SWITCH,Extended green and E-W demand (4) >= N-S (4): switch
+729,NS,EXTENDED,HIGH,LOW,MEDIUM,EMPTY,KEEP,N-S still heavier (4 vs 2): extend green
+730,NS,EXTENDED,HIGH,LOW,MEDIUM,LOW,KEEP,N-S still heavier (4 vs 3): extend green
+731,NS,EXTENDED,HIGH,LOW,MEDIUM,MEDIUM,SWITCH,Extended green and E-W demand (4) >= N-S (4): switch
+732,NS,EXTENDED,HIGH,LOW,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (4): switch
+733,NS,EXTENDED,HIGH,LOW,HIGH,EMPTY,KEEP,N-S still heavier (4 vs 3): extend green
+734,NS,EXTENDED,HIGH,LOW,HIGH,LOW,SWITCH,Extended green and E-W demand (4) >= N-S (4): switch
+735,NS,EXTENDED,HIGH,LOW,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (4): switch
+736,NS,EXTENDED,HIGH,LOW,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (4): switch
+737,NS,EXTENDED,HIGH,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+738,NS,EXTENDED,HIGH,MEDIUM,EMPTY,LOW,KEEP,N-S still heavier (5 vs 1): extend green
+739,NS,EXTENDED,HIGH,MEDIUM,EMPTY,MEDIUM,KEEP,N-S still heavier (5 vs 2): extend green
+740,NS,EXTENDED,HIGH,MEDIUM,EMPTY,HIGH,KEEP,N-S still heavier (5 vs 3): extend green
+741,NS,EXTENDED,HIGH,MEDIUM,LOW,EMPTY,KEEP,N-S still heavier (5 vs 1): extend green
+742,NS,EXTENDED,HIGH,MEDIUM,LOW,LOW,KEEP,N-S still heavier (5 vs 2): extend green
+743,NS,EXTENDED,HIGH,MEDIUM,LOW,MEDIUM,KEEP,N-S still heavier (5 vs 3): extend green
+744,NS,EXTENDED,HIGH,MEDIUM,LOW,HIGH,KEEP,N-S still heavier (5 vs 4): extend green
+745,NS,EXTENDED,HIGH,MEDIUM,MEDIUM,EMPTY,KEEP,N-S still heavier (5 vs 2): extend green
+746,NS,EXTENDED,HIGH,MEDIUM,MEDIUM,LOW,KEEP,N-S still heavier (5 vs 3): extend green
+747,NS,EXTENDED,HIGH,MEDIUM,MEDIUM,MEDIUM,KEEP,N-S still heavier (5 vs 4): extend green
+748,NS,EXTENDED,HIGH,MEDIUM,MEDIUM,HIGH,SWITCH,Extended green and E-W demand (5) >= N-S (5): switch
+749,NS,EXTENDED,HIGH,MEDIUM,HIGH,EMPTY,KEEP,N-S still heavier (5 vs 3): extend green
+750,NS,EXTENDED,HIGH,MEDIUM,HIGH,LOW,KEEP,N-S still heavier (5 vs 4): extend green
+751,NS,EXTENDED,HIGH,MEDIUM,HIGH,MEDIUM,SWITCH,Extended green and E-W demand (5) >= N-S (5): switch
+752,NS,EXTENDED,HIGH,MEDIUM,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (5): switch
+753,NS,EXTENDED,HIGH,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+754,NS,EXTENDED,HIGH,HIGH,EMPTY,LOW,KEEP,N-S still heavier (6 vs 1): extend green
+755,NS,EXTENDED,HIGH,HIGH,EMPTY,MEDIUM,KEEP,N-S still heavier (6 vs 2): extend green
+756,NS,EXTENDED,HIGH,HIGH,EMPTY,HIGH,KEEP,N-S still heavier (6 vs 3): extend green
+757,NS,EXTENDED,HIGH,HIGH,LOW,EMPTY,KEEP,N-S still heavier (6 vs 1): extend green
+758,NS,EXTENDED,HIGH,HIGH,LOW,LOW,KEEP,N-S still heavier (6 vs 2): extend green
+759,NS,EXTENDED,HIGH,HIGH,LOW,MEDIUM,KEEP,N-S still heavier (6 vs 3): extend green
+760,NS,EXTENDED,HIGH,HIGH,LOW,HIGH,KEEP,N-S still heavier (6 vs 4): extend green
+761,NS,EXTENDED,HIGH,HIGH,MEDIUM,EMPTY,KEEP,N-S still heavier (6 vs 2): extend green
+762,NS,EXTENDED,HIGH,HIGH,MEDIUM,LOW,KEEP,N-S still heavier (6 vs 3): extend green
+763,NS,EXTENDED,HIGH,HIGH,MEDIUM,MEDIUM,KEEP,N-S still heavier (6 vs 4): extend green
+764,NS,EXTENDED,HIGH,HIGH,MEDIUM,HIGH,KEEP,N-S still heavier (6 vs 5): extend green
+765,NS,EXTENDED,HIGH,HIGH,HIGH,EMPTY,KEEP,N-S still heavier (6 vs 3): extend green
+766,NS,EXTENDED,HIGH,HIGH,HIGH,LOW,KEEP,N-S still heavier (6 vs 4): extend green
+767,NS,EXTENDED,HIGH,HIGH,HIGH,MEDIUM,KEEP,N-S still heavier (6 vs 5): extend green
+768,NS,EXTENDED,HIGH,HIGH,HIGH,HIGH,SWITCH,Extended green and E-W demand (6) >= N-S (6): switch
+769,NS,MAX,EMPTY,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+770,NS,MAX,EMPTY,EMPTY,EMPTY,LOW,SWITCH,N-S empty while E-W waits: switch
+771,NS,MAX,EMPTY,EMPTY,EMPTY,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+772,NS,MAX,EMPTY,EMPTY,EMPTY,HIGH,SWITCH,N-S empty while E-W waits: switch
+773,NS,MAX,EMPTY,EMPTY,LOW,EMPTY,SWITCH,N-S empty while E-W waits: switch
+774,NS,MAX,EMPTY,EMPTY,LOW,LOW,SWITCH,N-S empty while E-W waits: switch
+775,NS,MAX,EMPTY,EMPTY,LOW,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+776,NS,MAX,EMPTY,EMPTY,LOW,HIGH,SWITCH,N-S empty while E-W waits: switch
+777,NS,MAX,EMPTY,EMPTY,MEDIUM,EMPTY,SWITCH,N-S empty while E-W waits: switch
+778,NS,MAX,EMPTY,EMPTY,MEDIUM,LOW,SWITCH,N-S empty while E-W waits: switch
+779,NS,MAX,EMPTY,EMPTY,MEDIUM,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+780,NS,MAX,EMPTY,EMPTY,MEDIUM,HIGH,SWITCH,N-S empty while E-W waits: switch
+781,NS,MAX,EMPTY,EMPTY,HIGH,EMPTY,SWITCH,N-S empty while E-W waits: switch
+782,NS,MAX,EMPTY,EMPTY,HIGH,LOW,SWITCH,N-S empty while E-W waits: switch
+783,NS,MAX,EMPTY,EMPTY,HIGH,MEDIUM,SWITCH,N-S empty while E-W waits: switch
+784,NS,MAX,EMPTY,EMPTY,HIGH,HIGH,SWITCH,N-S empty while E-W waits: switch
+785,NS,MAX,EMPTY,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+786,NS,MAX,EMPTY,LOW,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+787,NS,MAX,EMPTY,LOW,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+788,NS,MAX,EMPTY,LOW,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+789,NS,MAX,EMPTY,LOW,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+790,NS,MAX,EMPTY,LOW,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+791,NS,MAX,EMPTY,LOW,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+792,NS,MAX,EMPTY,LOW,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+793,NS,MAX,EMPTY,LOW,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+794,NS,MAX,EMPTY,LOW,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+795,NS,MAX,EMPTY,LOW,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+796,NS,MAX,EMPTY,LOW,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+797,NS,MAX,EMPTY,LOW,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+798,NS,MAX,EMPTY,LOW,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+799,NS,MAX,EMPTY,LOW,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+800,NS,MAX,EMPTY,LOW,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+801,NS,MAX,EMPTY,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+802,NS,MAX,EMPTY,MEDIUM,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+803,NS,MAX,EMPTY,MEDIUM,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+804,NS,MAX,EMPTY,MEDIUM,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+805,NS,MAX,EMPTY,MEDIUM,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+806,NS,MAX,EMPTY,MEDIUM,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+807,NS,MAX,EMPTY,MEDIUM,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+808,NS,MAX,EMPTY,MEDIUM,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+809,NS,MAX,EMPTY,MEDIUM,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+810,NS,MAX,EMPTY,MEDIUM,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+811,NS,MAX,EMPTY,MEDIUM,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+812,NS,MAX,EMPTY,MEDIUM,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+813,NS,MAX,EMPTY,MEDIUM,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+814,NS,MAX,EMPTY,MEDIUM,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+815,NS,MAX,EMPTY,MEDIUM,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+816,NS,MAX,EMPTY,MEDIUM,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+817,NS,MAX,EMPTY,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+818,NS,MAX,EMPTY,HIGH,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+819,NS,MAX,EMPTY,HIGH,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+820,NS,MAX,EMPTY,HIGH,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+821,NS,MAX,EMPTY,HIGH,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+822,NS,MAX,EMPTY,HIGH,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+823,NS,MAX,EMPTY,HIGH,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+824,NS,MAX,EMPTY,HIGH,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+825,NS,MAX,EMPTY,HIGH,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+826,NS,MAX,EMPTY,HIGH,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+827,NS,MAX,EMPTY,HIGH,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+828,NS,MAX,EMPTY,HIGH,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+829,NS,MAX,EMPTY,HIGH,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+830,NS,MAX,EMPTY,HIGH,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+831,NS,MAX,EMPTY,HIGH,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+832,NS,MAX,EMPTY,HIGH,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+833,NS,MAX,LOW,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+834,NS,MAX,LOW,EMPTY,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+835,NS,MAX,LOW,EMPTY,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+836,NS,MAX,LOW,EMPTY,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+837,NS,MAX,LOW,EMPTY,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+838,NS,MAX,LOW,EMPTY,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+839,NS,MAX,LOW,EMPTY,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+840,NS,MAX,LOW,EMPTY,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+841,NS,MAX,LOW,EMPTY,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+842,NS,MAX,LOW,EMPTY,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+843,NS,MAX,LOW,EMPTY,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+844,NS,MAX,LOW,EMPTY,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+845,NS,MAX,LOW,EMPTY,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+846,NS,MAX,LOW,EMPTY,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+847,NS,MAX,LOW,EMPTY,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+848,NS,MAX,LOW,EMPTY,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+849,NS,MAX,LOW,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+850,NS,MAX,LOW,LOW,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+851,NS,MAX,LOW,LOW,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+852,NS,MAX,LOW,LOW,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+853,NS,MAX,LOW,LOW,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+854,NS,MAX,LOW,LOW,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+855,NS,MAX,LOW,LOW,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+856,NS,MAX,LOW,LOW,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+857,NS,MAX,LOW,LOW,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+858,NS,MAX,LOW,LOW,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+859,NS,MAX,LOW,LOW,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+860,NS,MAX,LOW,LOW,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+861,NS,MAX,LOW,LOW,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+862,NS,MAX,LOW,LOW,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+863,NS,MAX,LOW,LOW,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+864,NS,MAX,LOW,LOW,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+865,NS,MAX,LOW,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+866,NS,MAX,LOW,MEDIUM,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+867,NS,MAX,LOW,MEDIUM,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+868,NS,MAX,LOW,MEDIUM,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+869,NS,MAX,LOW,MEDIUM,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+870,NS,MAX,LOW,MEDIUM,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+871,NS,MAX,LOW,MEDIUM,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+872,NS,MAX,LOW,MEDIUM,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+873,NS,MAX,LOW,MEDIUM,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+874,NS,MAX,LOW,MEDIUM,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+875,NS,MAX,LOW,MEDIUM,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+876,NS,MAX,LOW,MEDIUM,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+877,NS,MAX,LOW,MEDIUM,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+878,NS,MAX,LOW,MEDIUM,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+879,NS,MAX,LOW,MEDIUM,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+880,NS,MAX,LOW,MEDIUM,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+881,NS,MAX,LOW,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+882,NS,MAX,LOW,HIGH,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+883,NS,MAX,LOW,HIGH,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+884,NS,MAX,LOW,HIGH,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+885,NS,MAX,LOW,HIGH,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+886,NS,MAX,LOW,HIGH,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+887,NS,MAX,LOW,HIGH,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+888,NS,MAX,LOW,HIGH,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+889,NS,MAX,LOW,HIGH,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+890,NS,MAX,LOW,HIGH,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+891,NS,MAX,LOW,HIGH,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+892,NS,MAX,LOW,HIGH,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+893,NS,MAX,LOW,HIGH,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+894,NS,MAX,LOW,HIGH,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+895,NS,MAX,LOW,HIGH,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+896,NS,MAX,LOW,HIGH,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+897,NS,MAX,MEDIUM,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+898,NS,MAX,MEDIUM,EMPTY,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+899,NS,MAX,MEDIUM,EMPTY,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+900,NS,MAX,MEDIUM,EMPTY,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+901,NS,MAX,MEDIUM,EMPTY,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+902,NS,MAX,MEDIUM,EMPTY,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+903,NS,MAX,MEDIUM,EMPTY,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+904,NS,MAX,MEDIUM,EMPTY,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+905,NS,MAX,MEDIUM,EMPTY,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+906,NS,MAX,MEDIUM,EMPTY,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+907,NS,MAX,MEDIUM,EMPTY,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+908,NS,MAX,MEDIUM,EMPTY,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+909,NS,MAX,MEDIUM,EMPTY,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+910,NS,MAX,MEDIUM,EMPTY,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+911,NS,MAX,MEDIUM,EMPTY,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+912,NS,MAX,MEDIUM,EMPTY,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+913,NS,MAX,MEDIUM,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+914,NS,MAX,MEDIUM,LOW,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+915,NS,MAX,MEDIUM,LOW,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+916,NS,MAX,MEDIUM,LOW,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+917,NS,MAX,MEDIUM,LOW,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+918,NS,MAX,MEDIUM,LOW,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+919,NS,MAX,MEDIUM,LOW,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+920,NS,MAX,MEDIUM,LOW,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+921,NS,MAX,MEDIUM,LOW,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+922,NS,MAX,MEDIUM,LOW,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+923,NS,MAX,MEDIUM,LOW,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+924,NS,MAX,MEDIUM,LOW,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+925,NS,MAX,MEDIUM,LOW,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+926,NS,MAX,MEDIUM,LOW,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+927,NS,MAX,MEDIUM,LOW,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+928,NS,MAX,MEDIUM,LOW,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+929,NS,MAX,MEDIUM,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+930,NS,MAX,MEDIUM,MEDIUM,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+931,NS,MAX,MEDIUM,MEDIUM,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+932,NS,MAX,MEDIUM,MEDIUM,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+933,NS,MAX,MEDIUM,MEDIUM,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+934,NS,MAX,MEDIUM,MEDIUM,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+935,NS,MAX,MEDIUM,MEDIUM,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+936,NS,MAX,MEDIUM,MEDIUM,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+937,NS,MAX,MEDIUM,MEDIUM,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+938,NS,MAX,MEDIUM,MEDIUM,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+939,NS,MAX,MEDIUM,MEDIUM,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+940,NS,MAX,MEDIUM,MEDIUM,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+941,NS,MAX,MEDIUM,MEDIUM,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+942,NS,MAX,MEDIUM,MEDIUM,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+943,NS,MAX,MEDIUM,MEDIUM,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+944,NS,MAX,MEDIUM,MEDIUM,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+945,NS,MAX,MEDIUM,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+946,NS,MAX,MEDIUM,HIGH,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+947,NS,MAX,MEDIUM,HIGH,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+948,NS,MAX,MEDIUM,HIGH,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+949,NS,MAX,MEDIUM,HIGH,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+950,NS,MAX,MEDIUM,HIGH,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+951,NS,MAX,MEDIUM,HIGH,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+952,NS,MAX,MEDIUM,HIGH,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+953,NS,MAX,MEDIUM,HIGH,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+954,NS,MAX,MEDIUM,HIGH,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+955,NS,MAX,MEDIUM,HIGH,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+956,NS,MAX,MEDIUM,HIGH,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+957,NS,MAX,MEDIUM,HIGH,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+958,NS,MAX,MEDIUM,HIGH,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+959,NS,MAX,MEDIUM,HIGH,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+960,NS,MAX,MEDIUM,HIGH,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+961,NS,MAX,HIGH,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+962,NS,MAX,HIGH,EMPTY,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+963,NS,MAX,HIGH,EMPTY,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+964,NS,MAX,HIGH,EMPTY,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+965,NS,MAX,HIGH,EMPTY,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+966,NS,MAX,HIGH,EMPTY,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+967,NS,MAX,HIGH,EMPTY,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+968,NS,MAX,HIGH,EMPTY,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+969,NS,MAX,HIGH,EMPTY,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+970,NS,MAX,HIGH,EMPTY,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+971,NS,MAX,HIGH,EMPTY,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+972,NS,MAX,HIGH,EMPTY,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+973,NS,MAX,HIGH,EMPTY,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+974,NS,MAX,HIGH,EMPTY,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+975,NS,MAX,HIGH,EMPTY,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+976,NS,MAX,HIGH,EMPTY,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+977,NS,MAX,HIGH,LOW,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+978,NS,MAX,HIGH,LOW,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+979,NS,MAX,HIGH,LOW,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+980,NS,MAX,HIGH,LOW,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+981,NS,MAX,HIGH,LOW,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+982,NS,MAX,HIGH,LOW,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+983,NS,MAX,HIGH,LOW,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+984,NS,MAX,HIGH,LOW,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+985,NS,MAX,HIGH,LOW,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+986,NS,MAX,HIGH,LOW,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+987,NS,MAX,HIGH,LOW,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+988,NS,MAX,HIGH,LOW,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+989,NS,MAX,HIGH,LOW,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+990,NS,MAX,HIGH,LOW,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+991,NS,MAX,HIGH,LOW,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+992,NS,MAX,HIGH,LOW,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+993,NS,MAX,HIGH,MEDIUM,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+994,NS,MAX,HIGH,MEDIUM,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+995,NS,MAX,HIGH,MEDIUM,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+996,NS,MAX,HIGH,MEDIUM,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+997,NS,MAX,HIGH,MEDIUM,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+998,NS,MAX,HIGH,MEDIUM,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+999,NS,MAX,HIGH,MEDIUM,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1000,NS,MAX,HIGH,MEDIUM,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1001,NS,MAX,HIGH,MEDIUM,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1002,NS,MAX,HIGH,MEDIUM,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1003,NS,MAX,HIGH,MEDIUM,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1004,NS,MAX,HIGH,MEDIUM,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1005,NS,MAX,HIGH,MEDIUM,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1006,NS,MAX,HIGH,MEDIUM,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1007,NS,MAX,HIGH,MEDIUM,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1008,NS,MAX,HIGH,MEDIUM,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1009,NS,MAX,HIGH,HIGH,EMPTY,EMPTY,KEEP,No vehicles waiting on E-W: hold N-S green
+1010,NS,MAX,HIGH,HIGH,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1011,NS,MAX,HIGH,HIGH,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1012,NS,MAX,HIGH,HIGH,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1013,NS,MAX,HIGH,HIGH,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1014,NS,MAX,HIGH,HIGH,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1015,NS,MAX,HIGH,HIGH,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1016,NS,MAX,HIGH,HIGH,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1017,NS,MAX,HIGH,HIGH,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1018,NS,MAX,HIGH,HIGH,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1019,NS,MAX,HIGH,HIGH,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1020,NS,MAX,HIGH,HIGH,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1021,NS,MAX,HIGH,HIGH,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1022,NS,MAX,HIGH,HIGH,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1023,NS,MAX,HIGH,HIGH,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1024,NS,MAX,HIGH,HIGH,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1025,EW,MIN,EMPTY,EMPTY,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1026,EW,MIN,EMPTY,EMPTY,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1027,EW,MIN,EMPTY,EMPTY,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1028,EW,MIN,EMPTY,EMPTY,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1029,EW,MIN,EMPTY,EMPTY,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1030,EW,MIN,EMPTY,EMPTY,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1031,EW,MIN,EMPTY,EMPTY,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1032,EW,MIN,EMPTY,EMPTY,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1033,EW,MIN,EMPTY,EMPTY,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1034,EW,MIN,EMPTY,EMPTY,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1035,EW,MIN,EMPTY,EMPTY,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1036,EW,MIN,EMPTY,EMPTY,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1037,EW,MIN,EMPTY,EMPTY,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1038,EW,MIN,EMPTY,EMPTY,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1039,EW,MIN,EMPTY,EMPTY,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1040,EW,MIN,EMPTY,EMPTY,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1041,EW,MIN,EMPTY,LOW,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1042,EW,MIN,EMPTY,LOW,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1043,EW,MIN,EMPTY,LOW,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1044,EW,MIN,EMPTY,LOW,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1045,EW,MIN,EMPTY,LOW,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1046,EW,MIN,EMPTY,LOW,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1047,EW,MIN,EMPTY,LOW,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1048,EW,MIN,EMPTY,LOW,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1049,EW,MIN,EMPTY,LOW,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1050,EW,MIN,EMPTY,LOW,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1051,EW,MIN,EMPTY,LOW,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1052,EW,MIN,EMPTY,LOW,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1053,EW,MIN,EMPTY,LOW,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1054,EW,MIN,EMPTY,LOW,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1055,EW,MIN,EMPTY,LOW,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1056,EW,MIN,EMPTY,LOW,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1057,EW,MIN,EMPTY,MEDIUM,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1058,EW,MIN,EMPTY,MEDIUM,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1059,EW,MIN,EMPTY,MEDIUM,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1060,EW,MIN,EMPTY,MEDIUM,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1061,EW,MIN,EMPTY,MEDIUM,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1062,EW,MIN,EMPTY,MEDIUM,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1063,EW,MIN,EMPTY,MEDIUM,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1064,EW,MIN,EMPTY,MEDIUM,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1065,EW,MIN,EMPTY,MEDIUM,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1066,EW,MIN,EMPTY,MEDIUM,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1067,EW,MIN,EMPTY,MEDIUM,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1068,EW,MIN,EMPTY,MEDIUM,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1069,EW,MIN,EMPTY,MEDIUM,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1070,EW,MIN,EMPTY,MEDIUM,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1071,EW,MIN,EMPTY,MEDIUM,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1072,EW,MIN,EMPTY,MEDIUM,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1073,EW,MIN,EMPTY,HIGH,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1074,EW,MIN,EMPTY,HIGH,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1075,EW,MIN,EMPTY,HIGH,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1076,EW,MIN,EMPTY,HIGH,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1077,EW,MIN,EMPTY,HIGH,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1078,EW,MIN,EMPTY,HIGH,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1079,EW,MIN,EMPTY,HIGH,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1080,EW,MIN,EMPTY,HIGH,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1081,EW,MIN,EMPTY,HIGH,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1082,EW,MIN,EMPTY,HIGH,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1083,EW,MIN,EMPTY,HIGH,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1084,EW,MIN,EMPTY,HIGH,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1085,EW,MIN,EMPTY,HIGH,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1086,EW,MIN,EMPTY,HIGH,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1087,EW,MIN,EMPTY,HIGH,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1088,EW,MIN,EMPTY,HIGH,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1089,EW,MIN,LOW,EMPTY,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1090,EW,MIN,LOW,EMPTY,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1091,EW,MIN,LOW,EMPTY,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1092,EW,MIN,LOW,EMPTY,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1093,EW,MIN,LOW,EMPTY,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1094,EW,MIN,LOW,EMPTY,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1095,EW,MIN,LOW,EMPTY,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1096,EW,MIN,LOW,EMPTY,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1097,EW,MIN,LOW,EMPTY,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1098,EW,MIN,LOW,EMPTY,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1099,EW,MIN,LOW,EMPTY,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1100,EW,MIN,LOW,EMPTY,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1101,EW,MIN,LOW,EMPTY,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1102,EW,MIN,LOW,EMPTY,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1103,EW,MIN,LOW,EMPTY,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1104,EW,MIN,LOW,EMPTY,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1105,EW,MIN,LOW,LOW,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1106,EW,MIN,LOW,LOW,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1107,EW,MIN,LOW,LOW,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1108,EW,MIN,LOW,LOW,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1109,EW,MIN,LOW,LOW,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1110,EW,MIN,LOW,LOW,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1111,EW,MIN,LOW,LOW,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1112,EW,MIN,LOW,LOW,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1113,EW,MIN,LOW,LOW,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1114,EW,MIN,LOW,LOW,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1115,EW,MIN,LOW,LOW,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1116,EW,MIN,LOW,LOW,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1117,EW,MIN,LOW,LOW,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1118,EW,MIN,LOW,LOW,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1119,EW,MIN,LOW,LOW,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1120,EW,MIN,LOW,LOW,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1121,EW,MIN,LOW,MEDIUM,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1122,EW,MIN,LOW,MEDIUM,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1123,EW,MIN,LOW,MEDIUM,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1124,EW,MIN,LOW,MEDIUM,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1125,EW,MIN,LOW,MEDIUM,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1126,EW,MIN,LOW,MEDIUM,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1127,EW,MIN,LOW,MEDIUM,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1128,EW,MIN,LOW,MEDIUM,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1129,EW,MIN,LOW,MEDIUM,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1130,EW,MIN,LOW,MEDIUM,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1131,EW,MIN,LOW,MEDIUM,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1132,EW,MIN,LOW,MEDIUM,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1133,EW,MIN,LOW,MEDIUM,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1134,EW,MIN,LOW,MEDIUM,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1135,EW,MIN,LOW,MEDIUM,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1136,EW,MIN,LOW,MEDIUM,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1137,EW,MIN,LOW,HIGH,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1138,EW,MIN,LOW,HIGH,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1139,EW,MIN,LOW,HIGH,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1140,EW,MIN,LOW,HIGH,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1141,EW,MIN,LOW,HIGH,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1142,EW,MIN,LOW,HIGH,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1143,EW,MIN,LOW,HIGH,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1144,EW,MIN,LOW,HIGH,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1145,EW,MIN,LOW,HIGH,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1146,EW,MIN,LOW,HIGH,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1147,EW,MIN,LOW,HIGH,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1148,EW,MIN,LOW,HIGH,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1149,EW,MIN,LOW,HIGH,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1150,EW,MIN,LOW,HIGH,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1151,EW,MIN,LOW,HIGH,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1152,EW,MIN,LOW,HIGH,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1153,EW,MIN,MEDIUM,EMPTY,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1154,EW,MIN,MEDIUM,EMPTY,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1155,EW,MIN,MEDIUM,EMPTY,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1156,EW,MIN,MEDIUM,EMPTY,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1157,EW,MIN,MEDIUM,EMPTY,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1158,EW,MIN,MEDIUM,EMPTY,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1159,EW,MIN,MEDIUM,EMPTY,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1160,EW,MIN,MEDIUM,EMPTY,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1161,EW,MIN,MEDIUM,EMPTY,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1162,EW,MIN,MEDIUM,EMPTY,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1163,EW,MIN,MEDIUM,EMPTY,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1164,EW,MIN,MEDIUM,EMPTY,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1165,EW,MIN,MEDIUM,EMPTY,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1166,EW,MIN,MEDIUM,EMPTY,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1167,EW,MIN,MEDIUM,EMPTY,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1168,EW,MIN,MEDIUM,EMPTY,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1169,EW,MIN,MEDIUM,LOW,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1170,EW,MIN,MEDIUM,LOW,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1171,EW,MIN,MEDIUM,LOW,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1172,EW,MIN,MEDIUM,LOW,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1173,EW,MIN,MEDIUM,LOW,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1174,EW,MIN,MEDIUM,LOW,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1175,EW,MIN,MEDIUM,LOW,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1176,EW,MIN,MEDIUM,LOW,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1177,EW,MIN,MEDIUM,LOW,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1178,EW,MIN,MEDIUM,LOW,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1179,EW,MIN,MEDIUM,LOW,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1180,EW,MIN,MEDIUM,LOW,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1181,EW,MIN,MEDIUM,LOW,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1182,EW,MIN,MEDIUM,LOW,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1183,EW,MIN,MEDIUM,LOW,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1184,EW,MIN,MEDIUM,LOW,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1185,EW,MIN,MEDIUM,MEDIUM,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1186,EW,MIN,MEDIUM,MEDIUM,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1187,EW,MIN,MEDIUM,MEDIUM,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1188,EW,MIN,MEDIUM,MEDIUM,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1189,EW,MIN,MEDIUM,MEDIUM,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1190,EW,MIN,MEDIUM,MEDIUM,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1191,EW,MIN,MEDIUM,MEDIUM,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1192,EW,MIN,MEDIUM,MEDIUM,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1193,EW,MIN,MEDIUM,MEDIUM,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1194,EW,MIN,MEDIUM,MEDIUM,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1195,EW,MIN,MEDIUM,MEDIUM,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1196,EW,MIN,MEDIUM,MEDIUM,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1197,EW,MIN,MEDIUM,MEDIUM,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1198,EW,MIN,MEDIUM,MEDIUM,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1199,EW,MIN,MEDIUM,MEDIUM,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1200,EW,MIN,MEDIUM,MEDIUM,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1201,EW,MIN,MEDIUM,HIGH,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1202,EW,MIN,MEDIUM,HIGH,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1203,EW,MIN,MEDIUM,HIGH,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1204,EW,MIN,MEDIUM,HIGH,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1205,EW,MIN,MEDIUM,HIGH,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1206,EW,MIN,MEDIUM,HIGH,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1207,EW,MIN,MEDIUM,HIGH,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1208,EW,MIN,MEDIUM,HIGH,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1209,EW,MIN,MEDIUM,HIGH,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1210,EW,MIN,MEDIUM,HIGH,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1211,EW,MIN,MEDIUM,HIGH,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1212,EW,MIN,MEDIUM,HIGH,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1213,EW,MIN,MEDIUM,HIGH,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1214,EW,MIN,MEDIUM,HIGH,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1215,EW,MIN,MEDIUM,HIGH,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1216,EW,MIN,MEDIUM,HIGH,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1217,EW,MIN,HIGH,EMPTY,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1218,EW,MIN,HIGH,EMPTY,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1219,EW,MIN,HIGH,EMPTY,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1220,EW,MIN,HIGH,EMPTY,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1221,EW,MIN,HIGH,EMPTY,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1222,EW,MIN,HIGH,EMPTY,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1223,EW,MIN,HIGH,EMPTY,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1224,EW,MIN,HIGH,EMPTY,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1225,EW,MIN,HIGH,EMPTY,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1226,EW,MIN,HIGH,EMPTY,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1227,EW,MIN,HIGH,EMPTY,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1228,EW,MIN,HIGH,EMPTY,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1229,EW,MIN,HIGH,EMPTY,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1230,EW,MIN,HIGH,EMPTY,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1231,EW,MIN,HIGH,EMPTY,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1232,EW,MIN,HIGH,EMPTY,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1233,EW,MIN,HIGH,LOW,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1234,EW,MIN,HIGH,LOW,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1235,EW,MIN,HIGH,LOW,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1236,EW,MIN,HIGH,LOW,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1237,EW,MIN,HIGH,LOW,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1238,EW,MIN,HIGH,LOW,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1239,EW,MIN,HIGH,LOW,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1240,EW,MIN,HIGH,LOW,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1241,EW,MIN,HIGH,LOW,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1242,EW,MIN,HIGH,LOW,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1243,EW,MIN,HIGH,LOW,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1244,EW,MIN,HIGH,LOW,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1245,EW,MIN,HIGH,LOW,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1246,EW,MIN,HIGH,LOW,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1247,EW,MIN,HIGH,LOW,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1248,EW,MIN,HIGH,LOW,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1249,EW,MIN,HIGH,MEDIUM,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1250,EW,MIN,HIGH,MEDIUM,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1251,EW,MIN,HIGH,MEDIUM,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1252,EW,MIN,HIGH,MEDIUM,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1253,EW,MIN,HIGH,MEDIUM,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1254,EW,MIN,HIGH,MEDIUM,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1255,EW,MIN,HIGH,MEDIUM,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1256,EW,MIN,HIGH,MEDIUM,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1257,EW,MIN,HIGH,MEDIUM,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1258,EW,MIN,HIGH,MEDIUM,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1259,EW,MIN,HIGH,MEDIUM,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1260,EW,MIN,HIGH,MEDIUM,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1261,EW,MIN,HIGH,MEDIUM,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1262,EW,MIN,HIGH,MEDIUM,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1263,EW,MIN,HIGH,MEDIUM,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1264,EW,MIN,HIGH,MEDIUM,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1265,EW,MIN,HIGH,HIGH,EMPTY,EMPTY,KEEP,Minimum green not reached: hold phase
+1266,EW,MIN,HIGH,HIGH,EMPTY,LOW,KEEP,Minimum green not reached: hold phase
+1267,EW,MIN,HIGH,HIGH,EMPTY,MEDIUM,KEEP,Minimum green not reached: hold phase
+1268,EW,MIN,HIGH,HIGH,EMPTY,HIGH,KEEP,Minimum green not reached: hold phase
+1269,EW,MIN,HIGH,HIGH,LOW,EMPTY,KEEP,Minimum green not reached: hold phase
+1270,EW,MIN,HIGH,HIGH,LOW,LOW,KEEP,Minimum green not reached: hold phase
+1271,EW,MIN,HIGH,HIGH,LOW,MEDIUM,KEEP,Minimum green not reached: hold phase
+1272,EW,MIN,HIGH,HIGH,LOW,HIGH,KEEP,Minimum green not reached: hold phase
+1273,EW,MIN,HIGH,HIGH,MEDIUM,EMPTY,KEEP,Minimum green not reached: hold phase
+1274,EW,MIN,HIGH,HIGH,MEDIUM,LOW,KEEP,Minimum green not reached: hold phase
+1275,EW,MIN,HIGH,HIGH,MEDIUM,MEDIUM,KEEP,Minimum green not reached: hold phase
+1276,EW,MIN,HIGH,HIGH,MEDIUM,HIGH,KEEP,Minimum green not reached: hold phase
+1277,EW,MIN,HIGH,HIGH,HIGH,EMPTY,KEEP,Minimum green not reached: hold phase
+1278,EW,MIN,HIGH,HIGH,HIGH,LOW,KEEP,Minimum green not reached: hold phase
+1279,EW,MIN,HIGH,HIGH,HIGH,MEDIUM,KEEP,Minimum green not reached: hold phase
+1280,EW,MIN,HIGH,HIGH,HIGH,HIGH,KEEP,Minimum green not reached: hold phase
+1281,EW,NORMAL,EMPTY,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1282,EW,NORMAL,EMPTY,EMPTY,EMPTY,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1283,EW,NORMAL,EMPTY,EMPTY,EMPTY,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1284,EW,NORMAL,EMPTY,EMPTY,EMPTY,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1285,EW,NORMAL,EMPTY,EMPTY,LOW,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1286,EW,NORMAL,EMPTY,EMPTY,LOW,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1287,EW,NORMAL,EMPTY,EMPTY,LOW,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1288,EW,NORMAL,EMPTY,EMPTY,LOW,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1289,EW,NORMAL,EMPTY,EMPTY,MEDIUM,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1290,EW,NORMAL,EMPTY,EMPTY,MEDIUM,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1291,EW,NORMAL,EMPTY,EMPTY,MEDIUM,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1292,EW,NORMAL,EMPTY,EMPTY,MEDIUM,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1293,EW,NORMAL,EMPTY,EMPTY,HIGH,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1294,EW,NORMAL,EMPTY,EMPTY,HIGH,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1295,EW,NORMAL,EMPTY,EMPTY,HIGH,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1296,EW,NORMAL,EMPTY,EMPTY,HIGH,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1297,EW,NORMAL,EMPTY,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1298,EW,NORMAL,EMPTY,LOW,EMPTY,LOW,KEEP,E-W demand (1) still comparable to N-S (1): hold
+1299,EW,NORMAL,EMPTY,LOW,EMPTY,MEDIUM,KEEP,E-W demand (2) still comparable to N-S (1): hold
+1300,EW,NORMAL,EMPTY,LOW,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (1): hold
+1301,EW,NORMAL,EMPTY,LOW,LOW,EMPTY,KEEP,E-W demand (1) still comparable to N-S (1): hold
+1302,EW,NORMAL,EMPTY,LOW,LOW,LOW,KEEP,E-W demand (2) still comparable to N-S (1): hold
+1303,EW,NORMAL,EMPTY,LOW,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (1): hold
+1304,EW,NORMAL,EMPTY,LOW,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (1): hold
+1305,EW,NORMAL,EMPTY,LOW,MEDIUM,EMPTY,KEEP,E-W demand (2) still comparable to N-S (1): hold
+1306,EW,NORMAL,EMPTY,LOW,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (1): hold
+1307,EW,NORMAL,EMPTY,LOW,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (1): hold
+1308,EW,NORMAL,EMPTY,LOW,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (1): hold
+1309,EW,NORMAL,EMPTY,LOW,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (1): hold
+1310,EW,NORMAL,EMPTY,LOW,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (1): hold
+1311,EW,NORMAL,EMPTY,LOW,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (1): hold
+1312,EW,NORMAL,EMPTY,LOW,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (1): hold
+1313,EW,NORMAL,EMPTY,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1314,EW,NORMAL,EMPTY,MEDIUM,EMPTY,LOW,KEEP,E-W demand (1) still comparable to N-S (2): hold
+1315,EW,NORMAL,EMPTY,MEDIUM,EMPTY,MEDIUM,KEEP,E-W demand (2) still comparable to N-S (2): hold
+1316,EW,NORMAL,EMPTY,MEDIUM,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1317,EW,NORMAL,EMPTY,MEDIUM,LOW,EMPTY,KEEP,E-W demand (1) still comparable to N-S (2): hold
+1318,EW,NORMAL,EMPTY,MEDIUM,LOW,LOW,KEEP,E-W demand (2) still comparable to N-S (2): hold
+1319,EW,NORMAL,EMPTY,MEDIUM,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1320,EW,NORMAL,EMPTY,MEDIUM,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (2): hold
+1321,EW,NORMAL,EMPTY,MEDIUM,MEDIUM,EMPTY,KEEP,E-W demand (2) still comparable to N-S (2): hold
+1322,EW,NORMAL,EMPTY,MEDIUM,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1323,EW,NORMAL,EMPTY,MEDIUM,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (2): hold
+1324,EW,NORMAL,EMPTY,MEDIUM,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (2): hold
+1325,EW,NORMAL,EMPTY,MEDIUM,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1326,EW,NORMAL,EMPTY,MEDIUM,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (2): hold
+1327,EW,NORMAL,EMPTY,MEDIUM,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (2): hold
+1328,EW,NORMAL,EMPTY,MEDIUM,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (2): hold
+1329,EW,NORMAL,EMPTY,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1330,EW,NORMAL,EMPTY,HIGH,EMPTY,LOW,SWITCH,N-S demand (3) well above E-W (1): switch
+1331,EW,NORMAL,EMPTY,HIGH,EMPTY,MEDIUM,KEEP,E-W demand (2) still comparable to N-S (3): hold
+1332,EW,NORMAL,EMPTY,HIGH,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1333,EW,NORMAL,EMPTY,HIGH,LOW,EMPTY,SWITCH,N-S demand (3) well above E-W (1): switch
+1334,EW,NORMAL,EMPTY,HIGH,LOW,LOW,SWITCH,"N-S has a HIGH queue, E-W is light: switch"
+1335,EW,NORMAL,EMPTY,HIGH,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1336,EW,NORMAL,EMPTY,HIGH,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1337,EW,NORMAL,EMPTY,HIGH,MEDIUM,EMPTY,KEEP,E-W demand (2) still comparable to N-S (3): hold
+1338,EW,NORMAL,EMPTY,HIGH,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1339,EW,NORMAL,EMPTY,HIGH,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1340,EW,NORMAL,EMPTY,HIGH,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (3): hold
+1341,EW,NORMAL,EMPTY,HIGH,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1342,EW,NORMAL,EMPTY,HIGH,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1343,EW,NORMAL,EMPTY,HIGH,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (3): hold
+1344,EW,NORMAL,EMPTY,HIGH,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (3): hold
+1345,EW,NORMAL,LOW,EMPTY,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1346,EW,NORMAL,LOW,EMPTY,EMPTY,LOW,KEEP,E-W demand (1) still comparable to N-S (1): hold
+1347,EW,NORMAL,LOW,EMPTY,EMPTY,MEDIUM,KEEP,E-W demand (2) still comparable to N-S (1): hold
+1348,EW,NORMAL,LOW,EMPTY,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (1): hold
+1349,EW,NORMAL,LOW,EMPTY,LOW,EMPTY,KEEP,E-W demand (1) still comparable to N-S (1): hold
+1350,EW,NORMAL,LOW,EMPTY,LOW,LOW,KEEP,E-W demand (2) still comparable to N-S (1): hold
+1351,EW,NORMAL,LOW,EMPTY,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (1): hold
+1352,EW,NORMAL,LOW,EMPTY,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (1): hold
+1353,EW,NORMAL,LOW,EMPTY,MEDIUM,EMPTY,KEEP,E-W demand (2) still comparable to N-S (1): hold
+1354,EW,NORMAL,LOW,EMPTY,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (1): hold
+1355,EW,NORMAL,LOW,EMPTY,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (1): hold
+1356,EW,NORMAL,LOW,EMPTY,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (1): hold
+1357,EW,NORMAL,LOW,EMPTY,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (1): hold
+1358,EW,NORMAL,LOW,EMPTY,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (1): hold
+1359,EW,NORMAL,LOW,EMPTY,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (1): hold
+1360,EW,NORMAL,LOW,EMPTY,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (1): hold
+1361,EW,NORMAL,LOW,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1362,EW,NORMAL,LOW,LOW,EMPTY,LOW,KEEP,E-W demand (1) still comparable to N-S (2): hold
+1363,EW,NORMAL,LOW,LOW,EMPTY,MEDIUM,KEEP,E-W demand (2) still comparable to N-S (2): hold
+1364,EW,NORMAL,LOW,LOW,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1365,EW,NORMAL,LOW,LOW,LOW,EMPTY,KEEP,E-W demand (1) still comparable to N-S (2): hold
+1366,EW,NORMAL,LOW,LOW,LOW,LOW,KEEP,E-W demand (2) still comparable to N-S (2): hold
+1367,EW,NORMAL,LOW,LOW,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1368,EW,NORMAL,LOW,LOW,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (2): hold
+1369,EW,NORMAL,LOW,LOW,MEDIUM,EMPTY,KEEP,E-W demand (2) still comparable to N-S (2): hold
+1370,EW,NORMAL,LOW,LOW,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1371,EW,NORMAL,LOW,LOW,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (2): hold
+1372,EW,NORMAL,LOW,LOW,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (2): hold
+1373,EW,NORMAL,LOW,LOW,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1374,EW,NORMAL,LOW,LOW,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (2): hold
+1375,EW,NORMAL,LOW,LOW,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (2): hold
+1376,EW,NORMAL,LOW,LOW,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (2): hold
+1377,EW,NORMAL,LOW,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1378,EW,NORMAL,LOW,MEDIUM,EMPTY,LOW,SWITCH,N-S demand (3) well above E-W (1): switch
+1379,EW,NORMAL,LOW,MEDIUM,EMPTY,MEDIUM,KEEP,E-W demand (2) still comparable to N-S (3): hold
+1380,EW,NORMAL,LOW,MEDIUM,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1381,EW,NORMAL,LOW,MEDIUM,LOW,EMPTY,SWITCH,N-S demand (3) well above E-W (1): switch
+1382,EW,NORMAL,LOW,MEDIUM,LOW,LOW,KEEP,E-W demand (2) still comparable to N-S (3): hold
+1383,EW,NORMAL,LOW,MEDIUM,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1384,EW,NORMAL,LOW,MEDIUM,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1385,EW,NORMAL,LOW,MEDIUM,MEDIUM,EMPTY,KEEP,E-W demand (2) still comparable to N-S (3): hold
+1386,EW,NORMAL,LOW,MEDIUM,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1387,EW,NORMAL,LOW,MEDIUM,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1388,EW,NORMAL,LOW,MEDIUM,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (3): hold
+1389,EW,NORMAL,LOW,MEDIUM,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1390,EW,NORMAL,LOW,MEDIUM,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1391,EW,NORMAL,LOW,MEDIUM,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (3): hold
+1392,EW,NORMAL,LOW,MEDIUM,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (3): hold
+1393,EW,NORMAL,LOW,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1394,EW,NORMAL,LOW,HIGH,EMPTY,LOW,SWITCH,N-S demand (4) well above E-W (1): switch
+1395,EW,NORMAL,LOW,HIGH,EMPTY,MEDIUM,SWITCH,N-S demand (4) well above E-W (2): switch
+1396,EW,NORMAL,LOW,HIGH,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1397,EW,NORMAL,LOW,HIGH,LOW,EMPTY,SWITCH,N-S demand (4) well above E-W (1): switch
+1398,EW,NORMAL,LOW,HIGH,LOW,LOW,SWITCH,N-S demand (4) well above E-W (2): switch
+1399,EW,NORMAL,LOW,HIGH,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1400,EW,NORMAL,LOW,HIGH,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (4): hold
+1401,EW,NORMAL,LOW,HIGH,MEDIUM,EMPTY,SWITCH,N-S demand (4) well above E-W (2): switch
+1402,EW,NORMAL,LOW,HIGH,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1403,EW,NORMAL,LOW,HIGH,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (4): hold
+1404,EW,NORMAL,LOW,HIGH,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (4): hold
+1405,EW,NORMAL,LOW,HIGH,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1406,EW,NORMAL,LOW,HIGH,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (4): hold
+1407,EW,NORMAL,LOW,HIGH,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (4): hold
+1408,EW,NORMAL,LOW,HIGH,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (4): hold
+1409,EW,NORMAL,MEDIUM,EMPTY,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1410,EW,NORMAL,MEDIUM,EMPTY,EMPTY,LOW,KEEP,E-W demand (1) still comparable to N-S (2): hold
+1411,EW,NORMAL,MEDIUM,EMPTY,EMPTY,MEDIUM,KEEP,E-W demand (2) still comparable to N-S (2): hold
+1412,EW,NORMAL,MEDIUM,EMPTY,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1413,EW,NORMAL,MEDIUM,EMPTY,LOW,EMPTY,KEEP,E-W demand (1) still comparable to N-S (2): hold
+1414,EW,NORMAL,MEDIUM,EMPTY,LOW,LOW,KEEP,E-W demand (2) still comparable to N-S (2): hold
+1415,EW,NORMAL,MEDIUM,EMPTY,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1416,EW,NORMAL,MEDIUM,EMPTY,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (2): hold
+1417,EW,NORMAL,MEDIUM,EMPTY,MEDIUM,EMPTY,KEEP,E-W demand (2) still comparable to N-S (2): hold
+1418,EW,NORMAL,MEDIUM,EMPTY,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1419,EW,NORMAL,MEDIUM,EMPTY,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (2): hold
+1420,EW,NORMAL,MEDIUM,EMPTY,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (2): hold
+1421,EW,NORMAL,MEDIUM,EMPTY,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (2): hold
+1422,EW,NORMAL,MEDIUM,EMPTY,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (2): hold
+1423,EW,NORMAL,MEDIUM,EMPTY,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (2): hold
+1424,EW,NORMAL,MEDIUM,EMPTY,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (2): hold
+1425,EW,NORMAL,MEDIUM,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1426,EW,NORMAL,MEDIUM,LOW,EMPTY,LOW,SWITCH,N-S demand (3) well above E-W (1): switch
+1427,EW,NORMAL,MEDIUM,LOW,EMPTY,MEDIUM,KEEP,E-W demand (2) still comparable to N-S (3): hold
+1428,EW,NORMAL,MEDIUM,LOW,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1429,EW,NORMAL,MEDIUM,LOW,LOW,EMPTY,SWITCH,N-S demand (3) well above E-W (1): switch
+1430,EW,NORMAL,MEDIUM,LOW,LOW,LOW,KEEP,E-W demand (2) still comparable to N-S (3): hold
+1431,EW,NORMAL,MEDIUM,LOW,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1432,EW,NORMAL,MEDIUM,LOW,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1433,EW,NORMAL,MEDIUM,LOW,MEDIUM,EMPTY,KEEP,E-W demand (2) still comparable to N-S (3): hold
+1434,EW,NORMAL,MEDIUM,LOW,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1435,EW,NORMAL,MEDIUM,LOW,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1436,EW,NORMAL,MEDIUM,LOW,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (3): hold
+1437,EW,NORMAL,MEDIUM,LOW,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1438,EW,NORMAL,MEDIUM,LOW,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1439,EW,NORMAL,MEDIUM,LOW,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (3): hold
+1440,EW,NORMAL,MEDIUM,LOW,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (3): hold
+1441,EW,NORMAL,MEDIUM,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1442,EW,NORMAL,MEDIUM,MEDIUM,EMPTY,LOW,SWITCH,N-S demand (4) well above E-W (1): switch
+1443,EW,NORMAL,MEDIUM,MEDIUM,EMPTY,MEDIUM,SWITCH,N-S demand (4) well above E-W (2): switch
+1444,EW,NORMAL,MEDIUM,MEDIUM,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1445,EW,NORMAL,MEDIUM,MEDIUM,LOW,EMPTY,SWITCH,N-S demand (4) well above E-W (1): switch
+1446,EW,NORMAL,MEDIUM,MEDIUM,LOW,LOW,SWITCH,N-S demand (4) well above E-W (2): switch
+1447,EW,NORMAL,MEDIUM,MEDIUM,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1448,EW,NORMAL,MEDIUM,MEDIUM,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (4): hold
+1449,EW,NORMAL,MEDIUM,MEDIUM,MEDIUM,EMPTY,SWITCH,N-S demand (4) well above E-W (2): switch
+1450,EW,NORMAL,MEDIUM,MEDIUM,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1451,EW,NORMAL,MEDIUM,MEDIUM,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (4): hold
+1452,EW,NORMAL,MEDIUM,MEDIUM,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (4): hold
+1453,EW,NORMAL,MEDIUM,MEDIUM,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1454,EW,NORMAL,MEDIUM,MEDIUM,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (4): hold
+1455,EW,NORMAL,MEDIUM,MEDIUM,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (4): hold
+1456,EW,NORMAL,MEDIUM,MEDIUM,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (4): hold
+1457,EW,NORMAL,MEDIUM,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1458,EW,NORMAL,MEDIUM,HIGH,EMPTY,LOW,SWITCH,N-S demand (5) well above E-W (1): switch
+1459,EW,NORMAL,MEDIUM,HIGH,EMPTY,MEDIUM,SWITCH,N-S demand (5) well above E-W (2): switch
+1460,EW,NORMAL,MEDIUM,HIGH,EMPTY,HIGH,SWITCH,N-S demand (5) well above E-W (3): switch
+1461,EW,NORMAL,MEDIUM,HIGH,LOW,EMPTY,SWITCH,N-S demand (5) well above E-W (1): switch
+1462,EW,NORMAL,MEDIUM,HIGH,LOW,LOW,SWITCH,N-S demand (5) well above E-W (2): switch
+1463,EW,NORMAL,MEDIUM,HIGH,LOW,MEDIUM,SWITCH,N-S demand (5) well above E-W (3): switch
+1464,EW,NORMAL,MEDIUM,HIGH,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (5): hold
+1465,EW,NORMAL,MEDIUM,HIGH,MEDIUM,EMPTY,SWITCH,N-S demand (5) well above E-W (2): switch
+1466,EW,NORMAL,MEDIUM,HIGH,MEDIUM,LOW,SWITCH,N-S demand (5) well above E-W (3): switch
+1467,EW,NORMAL,MEDIUM,HIGH,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (5): hold
+1468,EW,NORMAL,MEDIUM,HIGH,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (5): hold
+1469,EW,NORMAL,MEDIUM,HIGH,HIGH,EMPTY,SWITCH,N-S demand (5) well above E-W (3): switch
+1470,EW,NORMAL,MEDIUM,HIGH,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (5): hold
+1471,EW,NORMAL,MEDIUM,HIGH,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (5): hold
+1472,EW,NORMAL,MEDIUM,HIGH,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (5): hold
+1473,EW,NORMAL,HIGH,EMPTY,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1474,EW,NORMAL,HIGH,EMPTY,EMPTY,LOW,SWITCH,N-S demand (3) well above E-W (1): switch
+1475,EW,NORMAL,HIGH,EMPTY,EMPTY,MEDIUM,KEEP,E-W demand (2) still comparable to N-S (3): hold
+1476,EW,NORMAL,HIGH,EMPTY,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1477,EW,NORMAL,HIGH,EMPTY,LOW,EMPTY,SWITCH,N-S demand (3) well above E-W (1): switch
+1478,EW,NORMAL,HIGH,EMPTY,LOW,LOW,SWITCH,"N-S has a HIGH queue, E-W is light: switch"
+1479,EW,NORMAL,HIGH,EMPTY,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1480,EW,NORMAL,HIGH,EMPTY,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1481,EW,NORMAL,HIGH,EMPTY,MEDIUM,EMPTY,KEEP,E-W demand (2) still comparable to N-S (3): hold
+1482,EW,NORMAL,HIGH,EMPTY,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1483,EW,NORMAL,HIGH,EMPTY,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1484,EW,NORMAL,HIGH,EMPTY,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (3): hold
+1485,EW,NORMAL,HIGH,EMPTY,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (3): hold
+1486,EW,NORMAL,HIGH,EMPTY,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (3): hold
+1487,EW,NORMAL,HIGH,EMPTY,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (3): hold
+1488,EW,NORMAL,HIGH,EMPTY,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (3): hold
+1489,EW,NORMAL,HIGH,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1490,EW,NORMAL,HIGH,LOW,EMPTY,LOW,SWITCH,N-S demand (4) well above E-W (1): switch
+1491,EW,NORMAL,HIGH,LOW,EMPTY,MEDIUM,SWITCH,N-S demand (4) well above E-W (2): switch
+1492,EW,NORMAL,HIGH,LOW,EMPTY,HIGH,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1493,EW,NORMAL,HIGH,LOW,LOW,EMPTY,SWITCH,N-S demand (4) well above E-W (1): switch
+1494,EW,NORMAL,HIGH,LOW,LOW,LOW,SWITCH,N-S demand (4) well above E-W (2): switch
+1495,EW,NORMAL,HIGH,LOW,LOW,MEDIUM,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1496,EW,NORMAL,HIGH,LOW,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (4): hold
+1497,EW,NORMAL,HIGH,LOW,MEDIUM,EMPTY,SWITCH,N-S demand (4) well above E-W (2): switch
+1498,EW,NORMAL,HIGH,LOW,MEDIUM,LOW,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1499,EW,NORMAL,HIGH,LOW,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (4): hold
+1500,EW,NORMAL,HIGH,LOW,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (4): hold
+1501,EW,NORMAL,HIGH,LOW,HIGH,EMPTY,KEEP,E-W demand (3) still comparable to N-S (4): hold
+1502,EW,NORMAL,HIGH,LOW,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (4): hold
+1503,EW,NORMAL,HIGH,LOW,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (4): hold
+1504,EW,NORMAL,HIGH,LOW,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (4): hold
+1505,EW,NORMAL,HIGH,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1506,EW,NORMAL,HIGH,MEDIUM,EMPTY,LOW,SWITCH,N-S demand (5) well above E-W (1): switch
+1507,EW,NORMAL,HIGH,MEDIUM,EMPTY,MEDIUM,SWITCH,N-S demand (5) well above E-W (2): switch
+1508,EW,NORMAL,HIGH,MEDIUM,EMPTY,HIGH,SWITCH,N-S demand (5) well above E-W (3): switch
+1509,EW,NORMAL,HIGH,MEDIUM,LOW,EMPTY,SWITCH,N-S demand (5) well above E-W (1): switch
+1510,EW,NORMAL,HIGH,MEDIUM,LOW,LOW,SWITCH,N-S demand (5) well above E-W (2): switch
+1511,EW,NORMAL,HIGH,MEDIUM,LOW,MEDIUM,SWITCH,N-S demand (5) well above E-W (3): switch
+1512,EW,NORMAL,HIGH,MEDIUM,LOW,HIGH,KEEP,E-W demand (4) still comparable to N-S (5): hold
+1513,EW,NORMAL,HIGH,MEDIUM,MEDIUM,EMPTY,SWITCH,N-S demand (5) well above E-W (2): switch
+1514,EW,NORMAL,HIGH,MEDIUM,MEDIUM,LOW,SWITCH,N-S demand (5) well above E-W (3): switch
+1515,EW,NORMAL,HIGH,MEDIUM,MEDIUM,MEDIUM,KEEP,E-W demand (4) still comparable to N-S (5): hold
+1516,EW,NORMAL,HIGH,MEDIUM,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (5): hold
+1517,EW,NORMAL,HIGH,MEDIUM,HIGH,EMPTY,SWITCH,N-S demand (5) well above E-W (3): switch
+1518,EW,NORMAL,HIGH,MEDIUM,HIGH,LOW,KEEP,E-W demand (4) still comparable to N-S (5): hold
+1519,EW,NORMAL,HIGH,MEDIUM,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (5): hold
+1520,EW,NORMAL,HIGH,MEDIUM,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (5): hold
+1521,EW,NORMAL,HIGH,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1522,EW,NORMAL,HIGH,HIGH,EMPTY,LOW,SWITCH,N-S demand (6) well above E-W (1): switch
+1523,EW,NORMAL,HIGH,HIGH,EMPTY,MEDIUM,SWITCH,N-S demand (6) well above E-W (2): switch
+1524,EW,NORMAL,HIGH,HIGH,EMPTY,HIGH,SWITCH,N-S demand (6) well above E-W (3): switch
+1525,EW,NORMAL,HIGH,HIGH,LOW,EMPTY,SWITCH,N-S demand (6) well above E-W (1): switch
+1526,EW,NORMAL,HIGH,HIGH,LOW,LOW,SWITCH,N-S demand (6) well above E-W (2): switch
+1527,EW,NORMAL,HIGH,HIGH,LOW,MEDIUM,SWITCH,N-S demand (6) well above E-W (3): switch
+1528,EW,NORMAL,HIGH,HIGH,LOW,HIGH,SWITCH,N-S demand (6) well above E-W (4): switch
+1529,EW,NORMAL,HIGH,HIGH,MEDIUM,EMPTY,SWITCH,N-S demand (6) well above E-W (2): switch
+1530,EW,NORMAL,HIGH,HIGH,MEDIUM,LOW,SWITCH,N-S demand (6) well above E-W (3): switch
+1531,EW,NORMAL,HIGH,HIGH,MEDIUM,MEDIUM,SWITCH,N-S demand (6) well above E-W (4): switch
+1532,EW,NORMAL,HIGH,HIGH,MEDIUM,HIGH,KEEP,E-W demand (5) still comparable to N-S (6): hold
+1533,EW,NORMAL,HIGH,HIGH,HIGH,EMPTY,SWITCH,N-S demand (6) well above E-W (3): switch
+1534,EW,NORMAL,HIGH,HIGH,HIGH,LOW,SWITCH,N-S demand (6) well above E-W (4): switch
+1535,EW,NORMAL,HIGH,HIGH,HIGH,MEDIUM,KEEP,E-W demand (5) still comparable to N-S (6): hold
+1536,EW,NORMAL,HIGH,HIGH,HIGH,HIGH,KEEP,E-W demand (6) still comparable to N-S (6): hold
+1537,EW,EXTENDED,EMPTY,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1538,EW,EXTENDED,EMPTY,EMPTY,EMPTY,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1539,EW,EXTENDED,EMPTY,EMPTY,EMPTY,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1540,EW,EXTENDED,EMPTY,EMPTY,EMPTY,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1541,EW,EXTENDED,EMPTY,EMPTY,LOW,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1542,EW,EXTENDED,EMPTY,EMPTY,LOW,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1543,EW,EXTENDED,EMPTY,EMPTY,LOW,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1544,EW,EXTENDED,EMPTY,EMPTY,LOW,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1545,EW,EXTENDED,EMPTY,EMPTY,MEDIUM,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1546,EW,EXTENDED,EMPTY,EMPTY,MEDIUM,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1547,EW,EXTENDED,EMPTY,EMPTY,MEDIUM,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1548,EW,EXTENDED,EMPTY,EMPTY,MEDIUM,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1549,EW,EXTENDED,EMPTY,EMPTY,HIGH,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1550,EW,EXTENDED,EMPTY,EMPTY,HIGH,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1551,EW,EXTENDED,EMPTY,EMPTY,HIGH,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1552,EW,EXTENDED,EMPTY,EMPTY,HIGH,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1553,EW,EXTENDED,EMPTY,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1554,EW,EXTENDED,EMPTY,LOW,EMPTY,LOW,SWITCH,Extended green and N-S demand (1) >= E-W (1): switch
+1555,EW,EXTENDED,EMPTY,LOW,EMPTY,MEDIUM,KEEP,E-W still heavier (2 vs 1): extend green
+1556,EW,EXTENDED,EMPTY,LOW,EMPTY,HIGH,KEEP,E-W still heavier (3 vs 1): extend green
+1557,EW,EXTENDED,EMPTY,LOW,LOW,EMPTY,SWITCH,Extended green and N-S demand (1) >= E-W (1): switch
+1558,EW,EXTENDED,EMPTY,LOW,LOW,LOW,KEEP,E-W still heavier (2 vs 1): extend green
+1559,EW,EXTENDED,EMPTY,LOW,LOW,MEDIUM,KEEP,E-W still heavier (3 vs 1): extend green
+1560,EW,EXTENDED,EMPTY,LOW,LOW,HIGH,KEEP,E-W still heavier (4 vs 1): extend green
+1561,EW,EXTENDED,EMPTY,LOW,MEDIUM,EMPTY,KEEP,E-W still heavier (2 vs 1): extend green
+1562,EW,EXTENDED,EMPTY,LOW,MEDIUM,LOW,KEEP,E-W still heavier (3 vs 1): extend green
+1563,EW,EXTENDED,EMPTY,LOW,MEDIUM,MEDIUM,KEEP,E-W still heavier (4 vs 1): extend green
+1564,EW,EXTENDED,EMPTY,LOW,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 1): extend green
+1565,EW,EXTENDED,EMPTY,LOW,HIGH,EMPTY,KEEP,E-W still heavier (3 vs 1): extend green
+1566,EW,EXTENDED,EMPTY,LOW,HIGH,LOW,KEEP,E-W still heavier (4 vs 1): extend green
+1567,EW,EXTENDED,EMPTY,LOW,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 1): extend green
+1568,EW,EXTENDED,EMPTY,LOW,HIGH,HIGH,KEEP,E-W still heavier (6 vs 1): extend green
+1569,EW,EXTENDED,EMPTY,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1570,EW,EXTENDED,EMPTY,MEDIUM,EMPTY,LOW,SWITCH,Extended green and N-S demand (2) >= E-W (1): switch
+1571,EW,EXTENDED,EMPTY,MEDIUM,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (2) >= E-W (2): switch
+1572,EW,EXTENDED,EMPTY,MEDIUM,EMPTY,HIGH,KEEP,E-W still heavier (3 vs 2): extend green
+1573,EW,EXTENDED,EMPTY,MEDIUM,LOW,EMPTY,SWITCH,Extended green and N-S demand (2) >= E-W (1): switch
+1574,EW,EXTENDED,EMPTY,MEDIUM,LOW,LOW,SWITCH,Extended green and N-S demand (2) >= E-W (2): switch
+1575,EW,EXTENDED,EMPTY,MEDIUM,LOW,MEDIUM,KEEP,E-W still heavier (3 vs 2): extend green
+1576,EW,EXTENDED,EMPTY,MEDIUM,LOW,HIGH,KEEP,E-W still heavier (4 vs 2): extend green
+1577,EW,EXTENDED,EMPTY,MEDIUM,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (2) >= E-W (2): switch
+1578,EW,EXTENDED,EMPTY,MEDIUM,MEDIUM,LOW,KEEP,E-W still heavier (3 vs 2): extend green
+1579,EW,EXTENDED,EMPTY,MEDIUM,MEDIUM,MEDIUM,KEEP,E-W still heavier (4 vs 2): extend green
+1580,EW,EXTENDED,EMPTY,MEDIUM,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 2): extend green
+1581,EW,EXTENDED,EMPTY,MEDIUM,HIGH,EMPTY,KEEP,E-W still heavier (3 vs 2): extend green
+1582,EW,EXTENDED,EMPTY,MEDIUM,HIGH,LOW,KEEP,E-W still heavier (4 vs 2): extend green
+1583,EW,EXTENDED,EMPTY,MEDIUM,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 2): extend green
+1584,EW,EXTENDED,EMPTY,MEDIUM,HIGH,HIGH,KEEP,E-W still heavier (6 vs 2): extend green
+1585,EW,EXTENDED,EMPTY,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1586,EW,EXTENDED,EMPTY,HIGH,EMPTY,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (1): switch
+1587,EW,EXTENDED,EMPTY,HIGH,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1588,EW,EXTENDED,EMPTY,HIGH,EMPTY,HIGH,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1589,EW,EXTENDED,EMPTY,HIGH,LOW,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (1): switch
+1590,EW,EXTENDED,EMPTY,HIGH,LOW,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1591,EW,EXTENDED,EMPTY,HIGH,LOW,MEDIUM,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1592,EW,EXTENDED,EMPTY,HIGH,LOW,HIGH,KEEP,E-W still heavier (4 vs 3): extend green
+1593,EW,EXTENDED,EMPTY,HIGH,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1594,EW,EXTENDED,EMPTY,HIGH,MEDIUM,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1595,EW,EXTENDED,EMPTY,HIGH,MEDIUM,MEDIUM,SWITCH,Extended green and N-S has a HIGH queue: switch
+1596,EW,EXTENDED,EMPTY,HIGH,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 3): extend green
+1597,EW,EXTENDED,EMPTY,HIGH,HIGH,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1598,EW,EXTENDED,EMPTY,HIGH,HIGH,LOW,KEEP,E-W still heavier (4 vs 3): extend green
+1599,EW,EXTENDED,EMPTY,HIGH,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 3): extend green
+1600,EW,EXTENDED,EMPTY,HIGH,HIGH,HIGH,KEEP,E-W still heavier (6 vs 3): extend green
+1601,EW,EXTENDED,LOW,EMPTY,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1602,EW,EXTENDED,LOW,EMPTY,EMPTY,LOW,SWITCH,Extended green and N-S demand (1) >= E-W (1): switch
+1603,EW,EXTENDED,LOW,EMPTY,EMPTY,MEDIUM,KEEP,E-W still heavier (2 vs 1): extend green
+1604,EW,EXTENDED,LOW,EMPTY,EMPTY,HIGH,KEEP,E-W still heavier (3 vs 1): extend green
+1605,EW,EXTENDED,LOW,EMPTY,LOW,EMPTY,SWITCH,Extended green and N-S demand (1) >= E-W (1): switch
+1606,EW,EXTENDED,LOW,EMPTY,LOW,LOW,KEEP,E-W still heavier (2 vs 1): extend green
+1607,EW,EXTENDED,LOW,EMPTY,LOW,MEDIUM,KEEP,E-W still heavier (3 vs 1): extend green
+1608,EW,EXTENDED,LOW,EMPTY,LOW,HIGH,KEEP,E-W still heavier (4 vs 1): extend green
+1609,EW,EXTENDED,LOW,EMPTY,MEDIUM,EMPTY,KEEP,E-W still heavier (2 vs 1): extend green
+1610,EW,EXTENDED,LOW,EMPTY,MEDIUM,LOW,KEEP,E-W still heavier (3 vs 1): extend green
+1611,EW,EXTENDED,LOW,EMPTY,MEDIUM,MEDIUM,KEEP,E-W still heavier (4 vs 1): extend green
+1612,EW,EXTENDED,LOW,EMPTY,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 1): extend green
+1613,EW,EXTENDED,LOW,EMPTY,HIGH,EMPTY,KEEP,E-W still heavier (3 vs 1): extend green
+1614,EW,EXTENDED,LOW,EMPTY,HIGH,LOW,KEEP,E-W still heavier (4 vs 1): extend green
+1615,EW,EXTENDED,LOW,EMPTY,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 1): extend green
+1616,EW,EXTENDED,LOW,EMPTY,HIGH,HIGH,KEEP,E-W still heavier (6 vs 1): extend green
+1617,EW,EXTENDED,LOW,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1618,EW,EXTENDED,LOW,LOW,EMPTY,LOW,SWITCH,Extended green and N-S demand (2) >= E-W (1): switch
+1619,EW,EXTENDED,LOW,LOW,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (2) >= E-W (2): switch
+1620,EW,EXTENDED,LOW,LOW,EMPTY,HIGH,KEEP,E-W still heavier (3 vs 2): extend green
+1621,EW,EXTENDED,LOW,LOW,LOW,EMPTY,SWITCH,Extended green and N-S demand (2) >= E-W (1): switch
+1622,EW,EXTENDED,LOW,LOW,LOW,LOW,SWITCH,Extended green and N-S demand (2) >= E-W (2): switch
+1623,EW,EXTENDED,LOW,LOW,LOW,MEDIUM,KEEP,E-W still heavier (3 vs 2): extend green
+1624,EW,EXTENDED,LOW,LOW,LOW,HIGH,KEEP,E-W still heavier (4 vs 2): extend green
+1625,EW,EXTENDED,LOW,LOW,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (2) >= E-W (2): switch
+1626,EW,EXTENDED,LOW,LOW,MEDIUM,LOW,KEEP,E-W still heavier (3 vs 2): extend green
+1627,EW,EXTENDED,LOW,LOW,MEDIUM,MEDIUM,KEEP,E-W still heavier (4 vs 2): extend green
+1628,EW,EXTENDED,LOW,LOW,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 2): extend green
+1629,EW,EXTENDED,LOW,LOW,HIGH,EMPTY,KEEP,E-W still heavier (3 vs 2): extend green
+1630,EW,EXTENDED,LOW,LOW,HIGH,LOW,KEEP,E-W still heavier (4 vs 2): extend green
+1631,EW,EXTENDED,LOW,LOW,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 2): extend green
+1632,EW,EXTENDED,LOW,LOW,HIGH,HIGH,KEEP,E-W still heavier (6 vs 2): extend green
+1633,EW,EXTENDED,LOW,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1634,EW,EXTENDED,LOW,MEDIUM,EMPTY,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (1): switch
+1635,EW,EXTENDED,LOW,MEDIUM,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1636,EW,EXTENDED,LOW,MEDIUM,EMPTY,HIGH,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1637,EW,EXTENDED,LOW,MEDIUM,LOW,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (1): switch
+1638,EW,EXTENDED,LOW,MEDIUM,LOW,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1639,EW,EXTENDED,LOW,MEDIUM,LOW,MEDIUM,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1640,EW,EXTENDED,LOW,MEDIUM,LOW,HIGH,KEEP,E-W still heavier (4 vs 3): extend green
+1641,EW,EXTENDED,LOW,MEDIUM,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1642,EW,EXTENDED,LOW,MEDIUM,MEDIUM,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1643,EW,EXTENDED,LOW,MEDIUM,MEDIUM,MEDIUM,KEEP,E-W still heavier (4 vs 3): extend green
+1644,EW,EXTENDED,LOW,MEDIUM,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 3): extend green
+1645,EW,EXTENDED,LOW,MEDIUM,HIGH,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1646,EW,EXTENDED,LOW,MEDIUM,HIGH,LOW,KEEP,E-W still heavier (4 vs 3): extend green
+1647,EW,EXTENDED,LOW,MEDIUM,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 3): extend green
+1648,EW,EXTENDED,LOW,MEDIUM,HIGH,HIGH,KEEP,E-W still heavier (6 vs 3): extend green
+1649,EW,EXTENDED,LOW,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1650,EW,EXTENDED,LOW,HIGH,EMPTY,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (1): switch
+1651,EW,EXTENDED,LOW,HIGH,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (4) >= E-W (2): switch
+1652,EW,EXTENDED,LOW,HIGH,EMPTY,HIGH,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1653,EW,EXTENDED,LOW,HIGH,LOW,EMPTY,SWITCH,Extended green and N-S demand (4) >= E-W (1): switch
+1654,EW,EXTENDED,LOW,HIGH,LOW,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (2): switch
+1655,EW,EXTENDED,LOW,HIGH,LOW,MEDIUM,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1656,EW,EXTENDED,LOW,HIGH,LOW,HIGH,SWITCH,Extended green and N-S demand (4) >= E-W (4): switch
+1657,EW,EXTENDED,LOW,HIGH,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (4) >= E-W (2): switch
+1658,EW,EXTENDED,LOW,HIGH,MEDIUM,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1659,EW,EXTENDED,LOW,HIGH,MEDIUM,MEDIUM,SWITCH,Extended green and N-S demand (4) >= E-W (4): switch
+1660,EW,EXTENDED,LOW,HIGH,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 4): extend green
+1661,EW,EXTENDED,LOW,HIGH,HIGH,EMPTY,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1662,EW,EXTENDED,LOW,HIGH,HIGH,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (4): switch
+1663,EW,EXTENDED,LOW,HIGH,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 4): extend green
+1664,EW,EXTENDED,LOW,HIGH,HIGH,HIGH,KEEP,E-W still heavier (6 vs 4): extend green
+1665,EW,EXTENDED,MEDIUM,EMPTY,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1666,EW,EXTENDED,MEDIUM,EMPTY,EMPTY,LOW,SWITCH,Extended green and N-S demand (2) >= E-W (1): switch
+1667,EW,EXTENDED,MEDIUM,EMPTY,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (2) >= E-W (2): switch
+1668,EW,EXTENDED,MEDIUM,EMPTY,EMPTY,HIGH,KEEP,E-W still heavier (3 vs 2): extend green
+1669,EW,EXTENDED,MEDIUM,EMPTY,LOW,EMPTY,SWITCH,Extended green and N-S demand (2) >= E-W (1): switch
+1670,EW,EXTENDED,MEDIUM,EMPTY,LOW,LOW,SWITCH,Extended green and N-S demand (2) >= E-W (2): switch
+1671,EW,EXTENDED,MEDIUM,EMPTY,LOW,MEDIUM,KEEP,E-W still heavier (3 vs 2): extend green
+1672,EW,EXTENDED,MEDIUM,EMPTY,LOW,HIGH,KEEP,E-W still heavier (4 vs 2): extend green
+1673,EW,EXTENDED,MEDIUM,EMPTY,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (2) >= E-W (2): switch
+1674,EW,EXTENDED,MEDIUM,EMPTY,MEDIUM,LOW,KEEP,E-W still heavier (3 vs 2): extend green
+1675,EW,EXTENDED,MEDIUM,EMPTY,MEDIUM,MEDIUM,KEEP,E-W still heavier (4 vs 2): extend green
+1676,EW,EXTENDED,MEDIUM,EMPTY,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 2): extend green
+1677,EW,EXTENDED,MEDIUM,EMPTY,HIGH,EMPTY,KEEP,E-W still heavier (3 vs 2): extend green
+1678,EW,EXTENDED,MEDIUM,EMPTY,HIGH,LOW,KEEP,E-W still heavier (4 vs 2): extend green
+1679,EW,EXTENDED,MEDIUM,EMPTY,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 2): extend green
+1680,EW,EXTENDED,MEDIUM,EMPTY,HIGH,HIGH,KEEP,E-W still heavier (6 vs 2): extend green
+1681,EW,EXTENDED,MEDIUM,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1682,EW,EXTENDED,MEDIUM,LOW,EMPTY,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (1): switch
+1683,EW,EXTENDED,MEDIUM,LOW,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1684,EW,EXTENDED,MEDIUM,LOW,EMPTY,HIGH,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1685,EW,EXTENDED,MEDIUM,LOW,LOW,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (1): switch
+1686,EW,EXTENDED,MEDIUM,LOW,LOW,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1687,EW,EXTENDED,MEDIUM,LOW,LOW,MEDIUM,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1688,EW,EXTENDED,MEDIUM,LOW,LOW,HIGH,KEEP,E-W still heavier (4 vs 3): extend green
+1689,EW,EXTENDED,MEDIUM,LOW,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1690,EW,EXTENDED,MEDIUM,LOW,MEDIUM,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1691,EW,EXTENDED,MEDIUM,LOW,MEDIUM,MEDIUM,KEEP,E-W still heavier (4 vs 3): extend green
+1692,EW,EXTENDED,MEDIUM,LOW,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 3): extend green
+1693,EW,EXTENDED,MEDIUM,LOW,HIGH,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1694,EW,EXTENDED,MEDIUM,LOW,HIGH,LOW,KEEP,E-W still heavier (4 vs 3): extend green
+1695,EW,EXTENDED,MEDIUM,LOW,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 3): extend green
+1696,EW,EXTENDED,MEDIUM,LOW,HIGH,HIGH,KEEP,E-W still heavier (6 vs 3): extend green
+1697,EW,EXTENDED,MEDIUM,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1698,EW,EXTENDED,MEDIUM,MEDIUM,EMPTY,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (1): switch
+1699,EW,EXTENDED,MEDIUM,MEDIUM,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (4) >= E-W (2): switch
+1700,EW,EXTENDED,MEDIUM,MEDIUM,EMPTY,HIGH,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1701,EW,EXTENDED,MEDIUM,MEDIUM,LOW,EMPTY,SWITCH,Extended green and N-S demand (4) >= E-W (1): switch
+1702,EW,EXTENDED,MEDIUM,MEDIUM,LOW,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (2): switch
+1703,EW,EXTENDED,MEDIUM,MEDIUM,LOW,MEDIUM,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1704,EW,EXTENDED,MEDIUM,MEDIUM,LOW,HIGH,SWITCH,Extended green and N-S demand (4) >= E-W (4): switch
+1705,EW,EXTENDED,MEDIUM,MEDIUM,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (4) >= E-W (2): switch
+1706,EW,EXTENDED,MEDIUM,MEDIUM,MEDIUM,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1707,EW,EXTENDED,MEDIUM,MEDIUM,MEDIUM,MEDIUM,SWITCH,Extended green and N-S demand (4) >= E-W (4): switch
+1708,EW,EXTENDED,MEDIUM,MEDIUM,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 4): extend green
+1709,EW,EXTENDED,MEDIUM,MEDIUM,HIGH,EMPTY,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1710,EW,EXTENDED,MEDIUM,MEDIUM,HIGH,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (4): switch
+1711,EW,EXTENDED,MEDIUM,MEDIUM,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 4): extend green
+1712,EW,EXTENDED,MEDIUM,MEDIUM,HIGH,HIGH,KEEP,E-W still heavier (6 vs 4): extend green
+1713,EW,EXTENDED,MEDIUM,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1714,EW,EXTENDED,MEDIUM,HIGH,EMPTY,LOW,SWITCH,Extended green and N-S demand (5) >= E-W (1): switch
+1715,EW,EXTENDED,MEDIUM,HIGH,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (5) >= E-W (2): switch
+1716,EW,EXTENDED,MEDIUM,HIGH,EMPTY,HIGH,SWITCH,Extended green and N-S demand (5) >= E-W (3): switch
+1717,EW,EXTENDED,MEDIUM,HIGH,LOW,EMPTY,SWITCH,Extended green and N-S demand (5) >= E-W (1): switch
+1718,EW,EXTENDED,MEDIUM,HIGH,LOW,LOW,SWITCH,Extended green and N-S demand (5) >= E-W (2): switch
+1719,EW,EXTENDED,MEDIUM,HIGH,LOW,MEDIUM,SWITCH,Extended green and N-S demand (5) >= E-W (3): switch
+1720,EW,EXTENDED,MEDIUM,HIGH,LOW,HIGH,SWITCH,Extended green and N-S demand (5) >= E-W (4): switch
+1721,EW,EXTENDED,MEDIUM,HIGH,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (5) >= E-W (2): switch
+1722,EW,EXTENDED,MEDIUM,HIGH,MEDIUM,LOW,SWITCH,Extended green and N-S demand (5) >= E-W (3): switch
+1723,EW,EXTENDED,MEDIUM,HIGH,MEDIUM,MEDIUM,SWITCH,Extended green and N-S demand (5) >= E-W (4): switch
+1724,EW,EXTENDED,MEDIUM,HIGH,MEDIUM,HIGH,SWITCH,Extended green and N-S demand (5) >= E-W (5): switch
+1725,EW,EXTENDED,MEDIUM,HIGH,HIGH,EMPTY,SWITCH,Extended green and N-S demand (5) >= E-W (3): switch
+1726,EW,EXTENDED,MEDIUM,HIGH,HIGH,LOW,SWITCH,Extended green and N-S demand (5) >= E-W (4): switch
+1727,EW,EXTENDED,MEDIUM,HIGH,HIGH,MEDIUM,SWITCH,Extended green and N-S demand (5) >= E-W (5): switch
+1728,EW,EXTENDED,MEDIUM,HIGH,HIGH,HIGH,KEEP,E-W still heavier (6 vs 5): extend green
+1729,EW,EXTENDED,HIGH,EMPTY,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1730,EW,EXTENDED,HIGH,EMPTY,EMPTY,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (1): switch
+1731,EW,EXTENDED,HIGH,EMPTY,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1732,EW,EXTENDED,HIGH,EMPTY,EMPTY,HIGH,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1733,EW,EXTENDED,HIGH,EMPTY,LOW,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (1): switch
+1734,EW,EXTENDED,HIGH,EMPTY,LOW,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1735,EW,EXTENDED,HIGH,EMPTY,LOW,MEDIUM,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1736,EW,EXTENDED,HIGH,EMPTY,LOW,HIGH,KEEP,E-W still heavier (4 vs 3): extend green
+1737,EW,EXTENDED,HIGH,EMPTY,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (2): switch
+1738,EW,EXTENDED,HIGH,EMPTY,MEDIUM,LOW,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1739,EW,EXTENDED,HIGH,EMPTY,MEDIUM,MEDIUM,SWITCH,Extended green and N-S has a HIGH queue: switch
+1740,EW,EXTENDED,HIGH,EMPTY,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 3): extend green
+1741,EW,EXTENDED,HIGH,EMPTY,HIGH,EMPTY,SWITCH,Extended green and N-S demand (3) >= E-W (3): switch
+1742,EW,EXTENDED,HIGH,EMPTY,HIGH,LOW,KEEP,E-W still heavier (4 vs 3): extend green
+1743,EW,EXTENDED,HIGH,EMPTY,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 3): extend green
+1744,EW,EXTENDED,HIGH,EMPTY,HIGH,HIGH,KEEP,E-W still heavier (6 vs 3): extend green
+1745,EW,EXTENDED,HIGH,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1746,EW,EXTENDED,HIGH,LOW,EMPTY,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (1): switch
+1747,EW,EXTENDED,HIGH,LOW,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (4) >= E-W (2): switch
+1748,EW,EXTENDED,HIGH,LOW,EMPTY,HIGH,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1749,EW,EXTENDED,HIGH,LOW,LOW,EMPTY,SWITCH,Extended green and N-S demand (4) >= E-W (1): switch
+1750,EW,EXTENDED,HIGH,LOW,LOW,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (2): switch
+1751,EW,EXTENDED,HIGH,LOW,LOW,MEDIUM,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1752,EW,EXTENDED,HIGH,LOW,LOW,HIGH,SWITCH,Extended green and N-S demand (4) >= E-W (4): switch
+1753,EW,EXTENDED,HIGH,LOW,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (4) >= E-W (2): switch
+1754,EW,EXTENDED,HIGH,LOW,MEDIUM,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1755,EW,EXTENDED,HIGH,LOW,MEDIUM,MEDIUM,SWITCH,Extended green and N-S demand (4) >= E-W (4): switch
+1756,EW,EXTENDED,HIGH,LOW,MEDIUM,HIGH,KEEP,E-W still heavier (5 vs 4): extend green
+1757,EW,EXTENDED,HIGH,LOW,HIGH,EMPTY,SWITCH,Extended green and N-S demand (4) >= E-W (3): switch
+1758,EW,EXTENDED,HIGH,LOW,HIGH,LOW,SWITCH,Extended green and N-S demand (4) >= E-W (4): switch
+1759,EW,EXTENDED,HIGH,LOW,HIGH,MEDIUM,KEEP,E-W still heavier (5 vs 4): extend green
+1760,EW,EXTENDED,HIGH,LOW,HIGH,HIGH,KEEP,E-W still heavier (6 vs 4): extend green
+1761,EW,EXTENDED,HIGH,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1762,EW,EXTENDED,HIGH,MEDIUM,EMPTY,LOW,SWITCH,Extended green and N-S demand (5) >= E-W (1): switch
+1763,EW,EXTENDED,HIGH,MEDIUM,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (5) >= E-W (2): switch
+1764,EW,EXTENDED,HIGH,MEDIUM,EMPTY,HIGH,SWITCH,Extended green and N-S demand (5) >= E-W (3): switch
+1765,EW,EXTENDED,HIGH,MEDIUM,LOW,EMPTY,SWITCH,Extended green and N-S demand (5) >= E-W (1): switch
+1766,EW,EXTENDED,HIGH,MEDIUM,LOW,LOW,SWITCH,Extended green and N-S demand (5) >= E-W (2): switch
+1767,EW,EXTENDED,HIGH,MEDIUM,LOW,MEDIUM,SWITCH,Extended green and N-S demand (5) >= E-W (3): switch
+1768,EW,EXTENDED,HIGH,MEDIUM,LOW,HIGH,SWITCH,Extended green and N-S demand (5) >= E-W (4): switch
+1769,EW,EXTENDED,HIGH,MEDIUM,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (5) >= E-W (2): switch
+1770,EW,EXTENDED,HIGH,MEDIUM,MEDIUM,LOW,SWITCH,Extended green and N-S demand (5) >= E-W (3): switch
+1771,EW,EXTENDED,HIGH,MEDIUM,MEDIUM,MEDIUM,SWITCH,Extended green and N-S demand (5) >= E-W (4): switch
+1772,EW,EXTENDED,HIGH,MEDIUM,MEDIUM,HIGH,SWITCH,Extended green and N-S demand (5) >= E-W (5): switch
+1773,EW,EXTENDED,HIGH,MEDIUM,HIGH,EMPTY,SWITCH,Extended green and N-S demand (5) >= E-W (3): switch
+1774,EW,EXTENDED,HIGH,MEDIUM,HIGH,LOW,SWITCH,Extended green and N-S demand (5) >= E-W (4): switch
+1775,EW,EXTENDED,HIGH,MEDIUM,HIGH,MEDIUM,SWITCH,Extended green and N-S demand (5) >= E-W (5): switch
+1776,EW,EXTENDED,HIGH,MEDIUM,HIGH,HIGH,KEEP,E-W still heavier (6 vs 5): extend green
+1777,EW,EXTENDED,HIGH,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1778,EW,EXTENDED,HIGH,HIGH,EMPTY,LOW,SWITCH,Extended green and N-S demand (6) >= E-W (1): switch
+1779,EW,EXTENDED,HIGH,HIGH,EMPTY,MEDIUM,SWITCH,Extended green and N-S demand (6) >= E-W (2): switch
+1780,EW,EXTENDED,HIGH,HIGH,EMPTY,HIGH,SWITCH,Extended green and N-S demand (6) >= E-W (3): switch
+1781,EW,EXTENDED,HIGH,HIGH,LOW,EMPTY,SWITCH,Extended green and N-S demand (6) >= E-W (1): switch
+1782,EW,EXTENDED,HIGH,HIGH,LOW,LOW,SWITCH,Extended green and N-S demand (6) >= E-W (2): switch
+1783,EW,EXTENDED,HIGH,HIGH,LOW,MEDIUM,SWITCH,Extended green and N-S demand (6) >= E-W (3): switch
+1784,EW,EXTENDED,HIGH,HIGH,LOW,HIGH,SWITCH,Extended green and N-S demand (6) >= E-W (4): switch
+1785,EW,EXTENDED,HIGH,HIGH,MEDIUM,EMPTY,SWITCH,Extended green and N-S demand (6) >= E-W (2): switch
+1786,EW,EXTENDED,HIGH,HIGH,MEDIUM,LOW,SWITCH,Extended green and N-S demand (6) >= E-W (3): switch
+1787,EW,EXTENDED,HIGH,HIGH,MEDIUM,MEDIUM,SWITCH,Extended green and N-S demand (6) >= E-W (4): switch
+1788,EW,EXTENDED,HIGH,HIGH,MEDIUM,HIGH,SWITCH,Extended green and N-S demand (6) >= E-W (5): switch
+1789,EW,EXTENDED,HIGH,HIGH,HIGH,EMPTY,SWITCH,Extended green and N-S demand (6) >= E-W (3): switch
+1790,EW,EXTENDED,HIGH,HIGH,HIGH,LOW,SWITCH,Extended green and N-S demand (6) >= E-W (4): switch
+1791,EW,EXTENDED,HIGH,HIGH,HIGH,MEDIUM,SWITCH,Extended green and N-S demand (6) >= E-W (5): switch
+1792,EW,EXTENDED,HIGH,HIGH,HIGH,HIGH,SWITCH,Extended green and N-S demand (6) >= E-W (6): switch
+1793,EW,MAX,EMPTY,EMPTY,EMPTY,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1794,EW,MAX,EMPTY,EMPTY,EMPTY,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1795,EW,MAX,EMPTY,EMPTY,EMPTY,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1796,EW,MAX,EMPTY,EMPTY,EMPTY,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1797,EW,MAX,EMPTY,EMPTY,LOW,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1798,EW,MAX,EMPTY,EMPTY,LOW,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1799,EW,MAX,EMPTY,EMPTY,LOW,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1800,EW,MAX,EMPTY,EMPTY,LOW,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1801,EW,MAX,EMPTY,EMPTY,MEDIUM,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1802,EW,MAX,EMPTY,EMPTY,MEDIUM,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1803,EW,MAX,EMPTY,EMPTY,MEDIUM,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1804,EW,MAX,EMPTY,EMPTY,MEDIUM,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1805,EW,MAX,EMPTY,EMPTY,HIGH,EMPTY,KEEP,No vehicles waiting on N-S: hold E-W green
+1806,EW,MAX,EMPTY,EMPTY,HIGH,LOW,KEEP,No vehicles waiting on N-S: hold E-W green
+1807,EW,MAX,EMPTY,EMPTY,HIGH,MEDIUM,KEEP,No vehicles waiting on N-S: hold E-W green
+1808,EW,MAX,EMPTY,EMPTY,HIGH,HIGH,KEEP,No vehicles waiting on N-S: hold E-W green
+1809,EW,MAX,EMPTY,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1810,EW,MAX,EMPTY,LOW,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1811,EW,MAX,EMPTY,LOW,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1812,EW,MAX,EMPTY,LOW,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1813,EW,MAX,EMPTY,LOW,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1814,EW,MAX,EMPTY,LOW,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1815,EW,MAX,EMPTY,LOW,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1816,EW,MAX,EMPTY,LOW,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1817,EW,MAX,EMPTY,LOW,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1818,EW,MAX,EMPTY,LOW,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1819,EW,MAX,EMPTY,LOW,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1820,EW,MAX,EMPTY,LOW,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1821,EW,MAX,EMPTY,LOW,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1822,EW,MAX,EMPTY,LOW,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1823,EW,MAX,EMPTY,LOW,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1824,EW,MAX,EMPTY,LOW,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1825,EW,MAX,EMPTY,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1826,EW,MAX,EMPTY,MEDIUM,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1827,EW,MAX,EMPTY,MEDIUM,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1828,EW,MAX,EMPTY,MEDIUM,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1829,EW,MAX,EMPTY,MEDIUM,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1830,EW,MAX,EMPTY,MEDIUM,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1831,EW,MAX,EMPTY,MEDIUM,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1832,EW,MAX,EMPTY,MEDIUM,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1833,EW,MAX,EMPTY,MEDIUM,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1834,EW,MAX,EMPTY,MEDIUM,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1835,EW,MAX,EMPTY,MEDIUM,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1836,EW,MAX,EMPTY,MEDIUM,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1837,EW,MAX,EMPTY,MEDIUM,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1838,EW,MAX,EMPTY,MEDIUM,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1839,EW,MAX,EMPTY,MEDIUM,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1840,EW,MAX,EMPTY,MEDIUM,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1841,EW,MAX,EMPTY,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1842,EW,MAX,EMPTY,HIGH,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1843,EW,MAX,EMPTY,HIGH,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1844,EW,MAX,EMPTY,HIGH,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1845,EW,MAX,EMPTY,HIGH,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1846,EW,MAX,EMPTY,HIGH,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1847,EW,MAX,EMPTY,HIGH,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1848,EW,MAX,EMPTY,HIGH,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1849,EW,MAX,EMPTY,HIGH,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1850,EW,MAX,EMPTY,HIGH,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1851,EW,MAX,EMPTY,HIGH,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1852,EW,MAX,EMPTY,HIGH,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1853,EW,MAX,EMPTY,HIGH,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1854,EW,MAX,EMPTY,HIGH,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1855,EW,MAX,EMPTY,HIGH,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1856,EW,MAX,EMPTY,HIGH,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1857,EW,MAX,LOW,EMPTY,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1858,EW,MAX,LOW,EMPTY,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1859,EW,MAX,LOW,EMPTY,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1860,EW,MAX,LOW,EMPTY,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1861,EW,MAX,LOW,EMPTY,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1862,EW,MAX,LOW,EMPTY,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1863,EW,MAX,LOW,EMPTY,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1864,EW,MAX,LOW,EMPTY,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1865,EW,MAX,LOW,EMPTY,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1866,EW,MAX,LOW,EMPTY,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1867,EW,MAX,LOW,EMPTY,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1868,EW,MAX,LOW,EMPTY,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1869,EW,MAX,LOW,EMPTY,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1870,EW,MAX,LOW,EMPTY,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1871,EW,MAX,LOW,EMPTY,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1872,EW,MAX,LOW,EMPTY,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1873,EW,MAX,LOW,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1874,EW,MAX,LOW,LOW,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1875,EW,MAX,LOW,LOW,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1876,EW,MAX,LOW,LOW,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1877,EW,MAX,LOW,LOW,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1878,EW,MAX,LOW,LOW,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1879,EW,MAX,LOW,LOW,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1880,EW,MAX,LOW,LOW,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1881,EW,MAX,LOW,LOW,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1882,EW,MAX,LOW,LOW,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1883,EW,MAX,LOW,LOW,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1884,EW,MAX,LOW,LOW,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1885,EW,MAX,LOW,LOW,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1886,EW,MAX,LOW,LOW,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1887,EW,MAX,LOW,LOW,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1888,EW,MAX,LOW,LOW,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1889,EW,MAX,LOW,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1890,EW,MAX,LOW,MEDIUM,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1891,EW,MAX,LOW,MEDIUM,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1892,EW,MAX,LOW,MEDIUM,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1893,EW,MAX,LOW,MEDIUM,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1894,EW,MAX,LOW,MEDIUM,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1895,EW,MAX,LOW,MEDIUM,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1896,EW,MAX,LOW,MEDIUM,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1897,EW,MAX,LOW,MEDIUM,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1898,EW,MAX,LOW,MEDIUM,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1899,EW,MAX,LOW,MEDIUM,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1900,EW,MAX,LOW,MEDIUM,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1901,EW,MAX,LOW,MEDIUM,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1902,EW,MAX,LOW,MEDIUM,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1903,EW,MAX,LOW,MEDIUM,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1904,EW,MAX,LOW,MEDIUM,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1905,EW,MAX,LOW,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1906,EW,MAX,LOW,HIGH,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1907,EW,MAX,LOW,HIGH,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1908,EW,MAX,LOW,HIGH,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1909,EW,MAX,LOW,HIGH,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1910,EW,MAX,LOW,HIGH,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1911,EW,MAX,LOW,HIGH,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1912,EW,MAX,LOW,HIGH,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1913,EW,MAX,LOW,HIGH,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1914,EW,MAX,LOW,HIGH,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1915,EW,MAX,LOW,HIGH,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1916,EW,MAX,LOW,HIGH,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1917,EW,MAX,LOW,HIGH,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1918,EW,MAX,LOW,HIGH,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1919,EW,MAX,LOW,HIGH,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1920,EW,MAX,LOW,HIGH,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1921,EW,MAX,MEDIUM,EMPTY,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1922,EW,MAX,MEDIUM,EMPTY,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1923,EW,MAX,MEDIUM,EMPTY,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1924,EW,MAX,MEDIUM,EMPTY,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1925,EW,MAX,MEDIUM,EMPTY,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1926,EW,MAX,MEDIUM,EMPTY,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1927,EW,MAX,MEDIUM,EMPTY,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1928,EW,MAX,MEDIUM,EMPTY,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1929,EW,MAX,MEDIUM,EMPTY,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1930,EW,MAX,MEDIUM,EMPTY,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1931,EW,MAX,MEDIUM,EMPTY,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1932,EW,MAX,MEDIUM,EMPTY,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1933,EW,MAX,MEDIUM,EMPTY,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1934,EW,MAX,MEDIUM,EMPTY,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1935,EW,MAX,MEDIUM,EMPTY,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1936,EW,MAX,MEDIUM,EMPTY,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1937,EW,MAX,MEDIUM,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1938,EW,MAX,MEDIUM,LOW,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1939,EW,MAX,MEDIUM,LOW,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1940,EW,MAX,MEDIUM,LOW,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1941,EW,MAX,MEDIUM,LOW,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1942,EW,MAX,MEDIUM,LOW,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1943,EW,MAX,MEDIUM,LOW,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1944,EW,MAX,MEDIUM,LOW,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1945,EW,MAX,MEDIUM,LOW,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1946,EW,MAX,MEDIUM,LOW,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1947,EW,MAX,MEDIUM,LOW,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1948,EW,MAX,MEDIUM,LOW,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1949,EW,MAX,MEDIUM,LOW,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1950,EW,MAX,MEDIUM,LOW,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1951,EW,MAX,MEDIUM,LOW,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1952,EW,MAX,MEDIUM,LOW,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1953,EW,MAX,MEDIUM,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1954,EW,MAX,MEDIUM,MEDIUM,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1955,EW,MAX,MEDIUM,MEDIUM,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1956,EW,MAX,MEDIUM,MEDIUM,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1957,EW,MAX,MEDIUM,MEDIUM,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1958,EW,MAX,MEDIUM,MEDIUM,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1959,EW,MAX,MEDIUM,MEDIUM,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1960,EW,MAX,MEDIUM,MEDIUM,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1961,EW,MAX,MEDIUM,MEDIUM,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1962,EW,MAX,MEDIUM,MEDIUM,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1963,EW,MAX,MEDIUM,MEDIUM,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1964,EW,MAX,MEDIUM,MEDIUM,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1965,EW,MAX,MEDIUM,MEDIUM,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1966,EW,MAX,MEDIUM,MEDIUM,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1967,EW,MAX,MEDIUM,MEDIUM,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1968,EW,MAX,MEDIUM,MEDIUM,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1969,EW,MAX,MEDIUM,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1970,EW,MAX,MEDIUM,HIGH,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1971,EW,MAX,MEDIUM,HIGH,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1972,EW,MAX,MEDIUM,HIGH,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1973,EW,MAX,MEDIUM,HIGH,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1974,EW,MAX,MEDIUM,HIGH,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1975,EW,MAX,MEDIUM,HIGH,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1976,EW,MAX,MEDIUM,HIGH,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1977,EW,MAX,MEDIUM,HIGH,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1978,EW,MAX,MEDIUM,HIGH,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1979,EW,MAX,MEDIUM,HIGH,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1980,EW,MAX,MEDIUM,HIGH,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1981,EW,MAX,MEDIUM,HIGH,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1982,EW,MAX,MEDIUM,HIGH,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1983,EW,MAX,MEDIUM,HIGH,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1984,EW,MAX,MEDIUM,HIGH,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1985,EW,MAX,HIGH,EMPTY,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+1986,EW,MAX,HIGH,EMPTY,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1987,EW,MAX,HIGH,EMPTY,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1988,EW,MAX,HIGH,EMPTY,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1989,EW,MAX,HIGH,EMPTY,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1990,EW,MAX,HIGH,EMPTY,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1991,EW,MAX,HIGH,EMPTY,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1992,EW,MAX,HIGH,EMPTY,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1993,EW,MAX,HIGH,EMPTY,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1994,EW,MAX,HIGH,EMPTY,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1995,EW,MAX,HIGH,EMPTY,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+1996,EW,MAX,HIGH,EMPTY,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+1997,EW,MAX,HIGH,EMPTY,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+1998,EW,MAX,HIGH,EMPTY,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+1999,EW,MAX,HIGH,EMPTY,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2000,EW,MAX,HIGH,EMPTY,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2001,EW,MAX,HIGH,LOW,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+2002,EW,MAX,HIGH,LOW,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2003,EW,MAX,HIGH,LOW,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2004,EW,MAX,HIGH,LOW,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2005,EW,MAX,HIGH,LOW,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+2006,EW,MAX,HIGH,LOW,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2007,EW,MAX,HIGH,LOW,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2008,EW,MAX,HIGH,LOW,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2009,EW,MAX,HIGH,LOW,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+2010,EW,MAX,HIGH,LOW,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2011,EW,MAX,HIGH,LOW,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2012,EW,MAX,HIGH,LOW,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2013,EW,MAX,HIGH,LOW,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+2014,EW,MAX,HIGH,LOW,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2015,EW,MAX,HIGH,LOW,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2016,EW,MAX,HIGH,LOW,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2017,EW,MAX,HIGH,MEDIUM,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+2018,EW,MAX,HIGH,MEDIUM,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2019,EW,MAX,HIGH,MEDIUM,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2020,EW,MAX,HIGH,MEDIUM,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2021,EW,MAX,HIGH,MEDIUM,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+2022,EW,MAX,HIGH,MEDIUM,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2023,EW,MAX,HIGH,MEDIUM,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2024,EW,MAX,HIGH,MEDIUM,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2025,EW,MAX,HIGH,MEDIUM,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+2026,EW,MAX,HIGH,MEDIUM,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2027,EW,MAX,HIGH,MEDIUM,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2028,EW,MAX,HIGH,MEDIUM,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2029,EW,MAX,HIGH,MEDIUM,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+2030,EW,MAX,HIGH,MEDIUM,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2031,EW,MAX,HIGH,MEDIUM,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2032,EW,MAX,HIGH,MEDIUM,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2033,EW,MAX,HIGH,HIGH,EMPTY,EMPTY,SWITCH,E-W empty while N-S waits: switch
+2034,EW,MAX,HIGH,HIGH,EMPTY,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2035,EW,MAX,HIGH,HIGH,EMPTY,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2036,EW,MAX,HIGH,HIGH,EMPTY,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2037,EW,MAX,HIGH,HIGH,LOW,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+2038,EW,MAX,HIGH,HIGH,LOW,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2039,EW,MAX,HIGH,HIGH,LOW,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2040,EW,MAX,HIGH,HIGH,LOW,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2041,EW,MAX,HIGH,HIGH,MEDIUM,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+2042,EW,MAX,HIGH,HIGH,MEDIUM,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2043,EW,MAX,HIGH,HIGH,MEDIUM,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2044,EW,MAX,HIGH,HIGH,MEDIUM,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
+2045,EW,MAX,HIGH,HIGH,HIGH,EMPTY,SWITCH,Maximum green reached: switch to prevent starvation
+2046,EW,MAX,HIGH,HIGH,HIGH,LOW,SWITCH,Maximum green reached: switch to prevent starvation
+2047,EW,MAX,HIGH,HIGH,HIGH,MEDIUM,SWITCH,Maximum green reached: switch to prevent starvation
+2048,EW,MAX,HIGH,HIGH,HIGH,HIGH,SWITCH,Maximum green reached: switch to prevent starvation
